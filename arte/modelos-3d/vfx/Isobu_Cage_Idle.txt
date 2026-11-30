@@ -1,0 +1,61 @@
+FICHA DE VFX — Isobu_Cage · Idle (Idle (selada))
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.00 s  Núcleo gira
+  2.00–4.00 s  Runas pulsam
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (7)
+01. anel fino (raio 1) · tipo: ring
+    cor: #2EC7E6 · mistura aditiva · opacidade máx. 0.5
+    tamanho: de (0.95, 0.95, 0.95) até (2.45, 2.45, 2.45) m · até 4 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.13, 0.00) (perto do osso Base_Sapata, a 0.07 m) → vai para (0.00, 0.13, 0.00)
+    região ocupada: de (0.00, 0.03, 0.00) a (0.00, 0.44, 0.00)
+02. esfera (raio 1) · tipo: sph
+    cor: #C2F6FF · mistura aditiva · opacidade máx. 0.849
+    tamanho: de (0.04, 0.04, 0.04) até (0.04, 0.04, 0.04) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.17, 0.29, -0.01) (perto do osso Base_Plataforma, a 0.17 m) → vai para (0.74, 0.33, 0.03)
+    região ocupada: de (-1.66, 0.02, -1.66) a (1.67, 0.74, 1.66)
+03. esfera (raio 1) · tipo: ell
+    cor: #2EC7E6 · mistura normal · opacidade máx. 0.35
+    tamanho: de (0.50, 0.27, 0.20) até (0.50, 0.43, 0.20) m · até 4 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.25, 0.00) (perto do osso Base_Plataforma, a 0.01 m) → vai para (0.00, 0.25, 0.00)
+    região ocupada: de (-1.13, 0.25, -1.13) a (1.13, 0.25, 1.13)
+04. esfera (raio 1) · tipo: sph
+    cor: #2EC7E6 · mistura aditiva · opacidade máx. 0.1
+    tamanho: de (0.58, 0.58, 0.58) até (0.66, 0.66, 0.66) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+05. texto flutuante (BillboardGui) · tipo: label · texto: "R6 · 1.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-2.45, 1.80, -0.60) (perto do osso Borla_Franja, a 1.69 m) → vai para (-2.45, 1.80, -0.60)
+    região ocupada: de (-2.45, 1.80, -0.60) a (-2.45, 1.80, -0.60)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "≈ 2.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 3.30, 0.00) (perto do osso Pinaculo_Gema, a 0.30 m) → vai para (0.00, 3.30, 0.00)
+    região ocupada: de (0.00, 3.30, 0.00) a (0.00, 3.30, 0.00)
+07. luz pontual · tipo: light
+    cor: #2EC7E6 · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runas_chakra: intensidade emissiva de 0.45 a 1 entre 0.00 s e 4.00 s
+  material lanterna_luz: intensidade emissiva de 0.85 a 1 entre 0.00 s e 4.00 s
+  material nucleo: intensidade emissiva de 0.792 a 1.188 entre 0.00 s e 4.00 s
+  material Besta_Isobu_olhos: intensidade emissiva de 0.51 a 1.4 entre 0.00 s e 4.00 s

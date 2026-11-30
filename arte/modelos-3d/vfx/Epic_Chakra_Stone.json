@@ -1,0 +1,6575 @@
+{
+ "modelo": "Epic_Chakra_Stone",
+ "fichas": [
+  {
+   "animacao": "Epic_Chakra_Stone_Idle",
+   "duracao_s": 4,
+   "loop": true,
+   "impacto_s": null,
+   "impactoFonte": null,
+   "etapas": [
+    {
+     "nome": "Cristais flutuando",
+     "inicio_s": 0,
+     "fim_s": 4
+    }
+   ],
+   "materiaisAnimados": [
+    {
+     "material": "runa_anel",
+     "prop": "intensidade emissiva",
+     "min": 0.25,
+     "max": 0.5,
+     "t0": 0,
+     "t1": 4
+    }
+   ],
+   "efeitos": [
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 4,
+     "duracao_s": 4,
+     "intervalos_s": [
+      [
+       0,
+       4
+      ]
+     ],
+     "quantidadeSimultaneaMax": 22,
+     "opacidadeMax": 0.8,
+     "escalaMin_m": [
+      0.03,
+      0.03,
+      0.03
+     ],
+     "escalaMax_m": [
+      0.03,
+      0.03,
+      0.03
+     ],
+     "nasceEm_m": [
+      -0.262,
+      1.016,
+      0.375
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.114
+     },
+     "terminaEm_m": [
+      -0.262,
+      1.151,
+      0.375
+     ],
+     "regiaoMin_m": [
+      -1.097,
+      0.3,
+      -1.022
+     ],
+     "regiaoMax_m": [
+      0.976,
+      1.9,
+      1.097
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 4,
+     "duracao_s": 4,
+     "intervalos_s": [
+      [
+       0,
+       4
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      5,
+      5,
+      5
+     ],
+     "escalaMax_m": [
+      5,
+      5,
+      5
+     ],
+     "nasceEm_m": [
+      0,
+      1.6,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.6
+     },
+     "terminaEm_m": [
+      0,
+      1.6,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      1.6,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      1.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "Epic_Chakra_Stone_Channel",
+   "duracao_s": 9,
+   "loop": false,
+   "impacto_s": null,
+   "impactoFonte": null,
+   "etapas": [
+    {
+     "nome": "Entra no centro",
+     "inicio_s": 0,
+     "fim_s": 1
+    },
+    {
+     "nome": "Enchendo",
+     "inicio_s": 1,
+     "fim_s": 7
+    },
+    {
+     "nome": "Compressão",
+     "inicio_s": 7,
+     "fim_s": 7.25
+    },
+    {
+     "nome": "Explosão",
+     "inicio_s": 7.25,
+     "fim_s": 7.9
+    },
+    {
+     "nome": "Resíduo",
+     "inicio_s": 7.9,
+     "fim_s": 9
+    }
+   ],
+   "materiaisAnimados": [
+    {
+     "material": "runa_anel",
+     "prop": "intensidade emissiva",
+     "min": 0.3,
+     "max": 5.354,
+     "t0": 1.0333333333333334,
+     "t1": 9
+    },
+    {
+     "material": "veio",
+     "prop": "intensidade emissiva",
+     "min": 0.2,
+     "max": 1.7,
+     "t0": 1.0333333333333334,
+     "t1": 7.233333333333333
+    },
+    {
+     "material": "cristal_chakra",
+     "prop": "intensidade emissiva",
+     "min": 0.5,
+     "max": 3,
+     "t0": 1.0333333333333334,
+     "t1": 7.233333333333333
+    }
+   ],
+   "efeitos": [
+    {
+     "etapa": null,
+     "metodo": "zig",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 7.233,
+     "duracao_s": 6.217,
+     "intervalos_s": [
+      [
+       1.017,
+       7.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 30,
+     "opacidadeMax": 0.85,
+     "escalaMin_m": [
+      0.025,
+      0.025,
+      0.238
+     ],
+     "escalaMax_m": [
+      0.055,
+      0.055,
+      0.705
+     ],
+     "nasceEm_m": [
+      -0.003,
+      1.559,
+      0.005
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.559
+     },
+     "terminaEm_m": [
+      -0.017,
+      1.696,
+      -0.017
+     ],
+     "regiaoMin_m": [
+      -1.982,
+      1.29,
+      -1.729
+     ],
+     "regiaoMax_m": [
+      1.99,
+      1.94,
+      1.736
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 8.533,
+     "duracao_s": 7.517,
+     "intervalos_s": [
+      [
+       1.017,
+       8.533
+      ]
+     ],
+     "quantidadeSimultaneaMax": 50,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0,
+      0,
+      0
+     ],
+     "escalaMax_m": [
+      0.65,
+      0.65,
+      0.65
+     ],
+     "nasceEm_m": [
+      0.037,
+      1.719,
+      -0.019
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.719
+     },
+     "terminaEm_m": [
+      -3.174,
+      3.178,
+      2.209
+     ],
+     "regiaoMin_m": [
+      -4.058,
+      1.281,
+      -4.332
+     ],
+     "regiaoMax_m": [
+      4.263,
+      5.325,
+      4.048
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 9,
+     "duracao_s": 7.983,
+     "intervalos_s": [
+      [
+       1.017,
+       9
+      ]
+     ],
+     "quantidadeSimultaneaMax": 46,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0,
+      0,
+      0
+     ],
+     "escalaMax_m": [
+      3.9,
+      3.9,
+      3.9
+     ],
+     "nasceEm_m": [
+      0.015,
+      1.486,
+      -0.027
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.487
+     },
+     "terminaEm_m": [
+      0.142,
+      1.157,
+      -0.062
+     ],
+     "regiaoMin_m": [
+      -3.357,
+      0.306,
+      -4.547
+     ],
+     "regiaoMax_m": [
+      3.127,
+      4.809,
+      4.953
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "tube",
+     "forma": "tube",
+     "formaDescricao": "cilindro aberto (raio 1, altura 1)",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 8.633,
+     "duracao_s": 7.617,
+     "intervalos_s": [
+      [
+       1.017,
+       8.633
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.494,
+     "escalaMin_m": [
+      0.285,
+      1.204,
+      0.285
+     ],
+     "escalaMax_m": [
+      0.695,
+      14,
+      0.695
+     ],
+     "nasceEm_m": [
+      0,
+      0.28,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.28
+     },
+     "terminaEm_m": [
+      0,
+      0.3,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.28,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "tube",
+     "forma": "tube",
+     "formaDescricao": "cilindro aberto (raio 1, altura 1)",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 7.233,
+     "duracao_s": 6.217,
+     "intervalos_s": [
+      [
+       1.017,
+       7.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.08,
+     "escalaMin_m": [
+      0.62,
+      0.606,
+      0.62
+     ],
+     "escalaMax_m": [
+      0.62,
+      2.6,
+      0.62
+     ],
+     "nasceEm_m": [
+      0,
+      0.28,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.28
+     },
+     "terminaEm_m": [
+      0,
+      0.28,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.28,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.28,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "ring",
+     "forma": "ring",
+     "formaDescricao": "anel plano (raio externo 1, interno 0,8)",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 8.4,
+     "duracao_s": 7.383,
+     "intervalos_s": [
+      [
+       1.017,
+       8.4
+      ]
+     ],
+     "quantidadeSimultaneaMax": 2,
+     "opacidadeMax": 0.993,
+     "escalaMin_m": [
+      0.55,
+      0.55,
+      0.55
+     ],
+     "escalaMax_m": [
+      6,
+      6,
+      6
+     ],
+     "nasceEm_m": [
+      0,
+      0.3,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.3
+     },
+     "terminaEm_m": [
+      0,
+      0.4,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.3,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.4,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "ring",
+     "forma": "thin",
+     "formaDescricao": "anel fino (raio 1)",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 7.233,
+     "duracao_s": 6.217,
+     "intervalos_s": [
+      [
+       1.017,
+       7.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.4,
+     "escalaMin_m": [
+      0.613,
+      0.613,
+      0.613
+     ],
+     "escalaMax_m": [
+      1.6,
+      1.6,
+      1.6
+     ],
+     "nasceEm_m": [
+      0,
+      0.3,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.3
+     },
+     "terminaEm_m": [
+      0,
+      0.3,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.3,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "bolt",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 7.233,
+     "duracao_s": 6.217,
+     "intervalos_s": [
+      [
+       1.017,
+       7.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.6,
+     "escalaMin_m": [
+      0.04,
+      0.04,
+      1.62
+     ],
+     "escalaMax_m": [
+      0.1,
+      0.1,
+      1.92
+     ],
+     "nasceEm_m": [
+      0,
+      2.24,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 1.3
+     },
+     "terminaEm_m": [
+      0,
+      2.39,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.24,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.39,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "0%",
+     "inicio_s": 1.017,
+     "fim_s": 1.05,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.017,
+       1.05
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.91
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.017,
+     "fim_s": 7.233,
+     "duracao_s": 6.217,
+     "intervalos_s": [
+      [
+       1.017,
+       7.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      5,
+      5,
+      5
+     ],
+     "escalaMax_m": [
+      5,
+      5,
+      5
+     ],
+     "nasceEm_m": [
+      0,
+      1.28,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.28
+     },
+     "terminaEm_m": [
+      0,
+      1.58,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      1.28,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      1.58,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "1%",
+     "inicio_s": 1.067,
+     "fim_s": 1.117,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.067,
+       1.117
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.912
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "box",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#FFFFFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.133,
+     "fim_s": 7.233,
+     "duracao_s": 6.1,
+     "intervalos_s": [
+      [
+       1.133,
+       7.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.13,
+      0.02,
+      0.07
+     ],
+     "escalaMax_m": [
+      0.13,
+      0.02,
+      0.07
+     ],
+     "nasceEm_m": [
+      0,
+      0.29,
+      -1.115
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.152
+     },
+     "terminaEm_m": [
+      0.146,
+      0.29,
+      -1.105
+     ],
+     "regiaoMin_m": [
+      -1.115,
+      0.29,
+      -1.115
+     ],
+     "regiaoMax_m": [
+      1.115,
+      0.29,
+      1.115
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "2%",
+     "inicio_s": 1.133,
+     "fim_s": 1.167,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.133,
+       1.167
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.915
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "3%",
+     "inicio_s": 1.183,
+     "fim_s": 1.233,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.183,
+       1.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.916
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "box",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#A35CFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.25,
+     "fim_s": 8.383,
+     "duracao_s": 7.133,
+     "intervalos_s": [
+      [
+       1.25,
+       8.383
+      ]
+     ],
+     "quantidadeSimultaneaMax": 48,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.13,
+      0.02,
+      0.07
+     ],
+     "escalaMax_m": [
+      0.13,
+      0.02,
+      0.07
+     ],
+     "nasceEm_m": [
+      0,
+      0.29,
+      -1.115
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.152
+     },
+     "terminaEm_m": [
+      0,
+      0.29,
+      0
+     ],
+     "regiaoMin_m": [
+      -1.115,
+      0.29,
+      -1.115
+     ],
+     "regiaoMax_m": [
+      1.115,
+      0.29,
+      1.115
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "4%",
+     "inicio_s": 1.25,
+     "fim_s": 1.283,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.25,
+       1.283
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.918
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "5%",
+     "inicio_s": 1.3,
+     "fim_s": 1.35,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.3,
+       1.35
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.919
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "6%",
+     "inicio_s": 1.367,
+     "fim_s": 1.417,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.367,
+       1.417
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.92
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "7%",
+     "inicio_s": 1.433,
+     "fim_s": 1.467,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.433,
+       1.467
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.92
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "8%",
+     "inicio_s": 1.483,
+     "fim_s": 1.533,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.483,
+       1.533
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.92
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "9%",
+     "inicio_s": 1.55,
+     "fim_s": 1.583,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.55,
+       1.583
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.919
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "10%",
+     "inicio_s": 1.6,
+     "fim_s": 1.65,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.6,
+       1.65
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.918
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "11%",
+     "inicio_s": 1.667,
+     "fim_s": 1.717,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.667,
+       1.717
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.917
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "12%",
+     "inicio_s": 1.733,
+     "fim_s": 1.767,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.733,
+       1.767
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.914
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "13%",
+     "inicio_s": 1.783,
+     "fim_s": 1.833,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.783,
+       1.833
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.912
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "14%",
+     "inicio_s": 1.85,
+     "fim_s": 1.883,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       1.85,
+       1.883
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.909
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "15%",
+     "inicio_s": 1.9,
+     "fim_s": 1.95,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.9,
+       1.95
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.907
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "16%",
+     "inicio_s": 1.967,
+     "fim_s": 2.017,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       1.967,
+       2.017
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.903
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "17%",
+     "inicio_s": 2.033,
+     "fim_s": 2.067,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.033,
+       2.067
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.899
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "18%",
+     "inicio_s": 2.083,
+     "fim_s": 2.133,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.083,
+       2.133
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.895
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "19%",
+     "inicio_s": 2.15,
+     "fim_s": 2.183,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.15,
+       2.183
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.89
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "20%",
+     "inicio_s": 2.2,
+     "fim_s": 2.25,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.2,
+       2.25
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.886
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "21%",
+     "inicio_s": 2.267,
+     "fim_s": 2.317,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.267,
+       2.317
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.88
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "22%",
+     "inicio_s": 2.333,
+     "fim_s": 2.367,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.333,
+       2.367
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.874
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "23%",
+     "inicio_s": 2.383,
+     "fim_s": 2.433,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.383,
+       2.433
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.87
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "24%",
+     "inicio_s": 2.45,
+     "fim_s": 2.483,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.45,
+       2.483
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.863
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "25%",
+     "inicio_s": 2.5,
+     "fim_s": 2.55,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.5,
+       2.55
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.858
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "26%",
+     "inicio_s": 2.567,
+     "fim_s": 2.617,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.567,
+       2.617
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.851
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "27%",
+     "inicio_s": 2.633,
+     "fim_s": 2.667,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.633,
+       2.667
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.844
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "28%",
+     "inicio_s": 2.683,
+     "fim_s": 2.733,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.683,
+       2.733
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.839
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "29%",
+     "inicio_s": 2.75,
+     "fim_s": 2.783,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.75,
+       2.783
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.832
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "30%",
+     "inicio_s": 2.8,
+     "fim_s": 2.85,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.8,
+       2.85
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.826
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "zig",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#F3E6FF",
+     "mistura": "aditiva",
+     "inicio_s": 2.817,
+     "fim_s": 7.733,
+     "duracao_s": 4.917,
+     "intervalos_s": [
+      [
+       2.817,
+       2.983
+      ],
+      [
+       3.167,
+       3.483
+      ],
+      [
+       3.667,
+       4.817
+      ],
+      [
+       5,
+       5.65
+      ],
+      [
+       6,
+       6.15
+      ],
+      [
+       6.333,
+       7.733
+      ]
+     ],
+     "quantidadeSimultaneaMax": 35,
+     "opacidadeMax": 0.967,
+     "escalaMin_m": [
+      0.03,
+      0.03,
+      0.027
+     ],
+     "escalaMax_m": [
+      0.04,
+      0.04,
+      1.016
+     ],
+     "nasceEm_m": [
+      -0.23,
+      1.351,
+      1.036
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_0",
+      "distancia_m": 1.255
+     },
+     "terminaEm_m": [
+      -0.004,
+      0.822,
+      -0.003
+     ],
+     "regiaoMin_m": [
+      -2.893,
+      0.082,
+      -2.899
+     ],
+     "regiaoMax_m": [
+      2.835,
+      2.472,
+      2.746
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "31%",
+     "inicio_s": 2.867,
+     "fim_s": 2.917,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.867,
+       2.917
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.819
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "32%",
+     "inicio_s": 2.933,
+     "fim_s": 2.967,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       2.933,
+       2.967
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.812
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "33%",
+     "inicio_s": 2.983,
+     "fim_s": 3.033,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       2.983,
+       3.033
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.806
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "34%",
+     "inicio_s": 3.05,
+     "fim_s": 3.083,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.05,
+       3.083
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.799
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "35%",
+     "inicio_s": 3.1,
+     "fim_s": 3.15,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.1,
+       3.15
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.793
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "36%",
+     "inicio_s": 3.167,
+     "fim_s": 3.217,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.167,
+       3.217
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.786
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "37%",
+     "inicio_s": 3.233,
+     "fim_s": 3.267,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.233,
+       3.267
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.78
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "38%",
+     "inicio_s": 3.283,
+     "fim_s": 3.333,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.283,
+       3.333
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.775
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "39%",
+     "inicio_s": 3.35,
+     "fim_s": 3.383,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.35,
+       3.383
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.768
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "40%",
+     "inicio_s": 3.4,
+     "fim_s": 3.45,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.4,
+       3.45
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.764
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "41%",
+     "inicio_s": 3.467,
+     "fim_s": 3.517,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.467,
+       3.517
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.758
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "42%",
+     "inicio_s": 3.533,
+     "fim_s": 3.567,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.533,
+       3.567
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.752
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "43%",
+     "inicio_s": 3.583,
+     "fim_s": 3.633,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.583,
+       3.633
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.748
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "44%",
+     "inicio_s": 3.65,
+     "fim_s": 3.683,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.65,
+       3.683
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.743
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "45%",
+     "inicio_s": 3.7,
+     "fim_s": 3.75,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.7,
+       3.75
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.74
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "46%",
+     "inicio_s": 3.767,
+     "fim_s": 3.817,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.767,
+       3.817
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.736
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "47%",
+     "inicio_s": 3.833,
+     "fim_s": 3.867,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.833,
+       3.867
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.732
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "48%",
+     "inicio_s": 3.883,
+     "fim_s": 3.933,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       3.883,
+       3.933
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.73
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "49%",
+     "inicio_s": 3.95,
+     "fim_s": 3.983,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       3.95,
+       3.983
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.727
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "50%",
+     "inicio_s": 4,
+     "fim_s": 4.05,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4,
+       4.05
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.725
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "51%",
+     "inicio_s": 4.067,
+     "fim_s": 4.117,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.067,
+       4.117
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.723
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "52%",
+     "inicio_s": 4.133,
+     "fim_s": 4.167,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       4.133,
+       4.167
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.721
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "53%",
+     "inicio_s": 4.183,
+     "fim_s": 4.233,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.183,
+       4.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.721
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "54%",
+     "inicio_s": 4.25,
+     "fim_s": 4.3,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.25,
+       4.3
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.72
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "55%",
+     "inicio_s": 4.317,
+     "fim_s": 4.35,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       4.317,
+       4.35
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.72
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "56%",
+     "inicio_s": 4.367,
+     "fim_s": 4.417,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.367,
+       4.417
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.72
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "57%",
+     "inicio_s": 4.433,
+     "fim_s": 4.467,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       4.433,
+       4.467
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.721
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "58%",
+     "inicio_s": 4.483,
+     "fim_s": 4.533,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.483,
+       4.533
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.722
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "59%",
+     "inicio_s": 4.55,
+     "fim_s": 4.583,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       4.55,
+       4.583
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.724
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "60%",
+     "inicio_s": 4.6,
+     "fim_s": 4.65,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.6,
+       4.65
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.726
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "61%",
+     "inicio_s": 4.667,
+     "fim_s": 4.717,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.667,
+       4.717
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.729
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "62%",
+     "inicio_s": 4.733,
+     "fim_s": 4.767,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       4.733,
+       4.767
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.732
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "63%",
+     "inicio_s": 4.783,
+     "fim_s": 4.833,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.783,
+       4.833
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.735
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "64%",
+     "inicio_s": 4.85,
+     "fim_s": 4.883,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       4.85,
+       4.883
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.739
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "65%",
+     "inicio_s": 4.9,
+     "fim_s": 4.95,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.9,
+       4.95
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.742
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "66%",
+     "inicio_s": 4.967,
+     "fim_s": 5.017,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       4.967,
+       5.017
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.747
+     },
+     "terminaEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.63,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "67%",
+     "inicio_s": 5.033,
+     "fim_s": 5.067,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.033,
+       5.067
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.63,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.752
+     },
+     "terminaEm_m": [
+      0,
+      2.631,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.63,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.631,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "68%",
+     "inicio_s": 5.083,
+     "fim_s": 5.133,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.083,
+       5.133
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.632,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.755
+     },
+     "terminaEm_m": [
+      0,
+      2.634,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.632,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.634,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "69%",
+     "inicio_s": 5.15,
+     "fim_s": 5.183,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.15,
+       5.183
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.635,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.757
+     },
+     "terminaEm_m": [
+      0,
+      2.637,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.635,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.637,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "70%",
+     "inicio_s": 5.2,
+     "fim_s": 5.25,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.2,
+       5.25
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.638,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.758
+     },
+     "terminaEm_m": [
+      0,
+      2.643,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.638,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.643,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "71%",
+     "inicio_s": 5.267,
+     "fim_s": 5.317,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.267,
+       5.317
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.645,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Halo_2",
+      "distancia_m": 0.758
+     },
+     "terminaEm_m": [
+      0,
+      2.65,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.645,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.65,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "72%",
+     "inicio_s": 5.333,
+     "fim_s": 5.367,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.333,
+       5.367
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.652,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.757
+     },
+     "terminaEm_m": [
+      0,
+      2.657,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.652,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.657,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "73%",
+     "inicio_s": 5.383,
+     "fim_s": 5.433,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.383,
+       5.433
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.659,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.756
+     },
+     "terminaEm_m": [
+      0,
+      2.666,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.659,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.666,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "74%",
+     "inicio_s": 5.45,
+     "fim_s": 5.483,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.45,
+       5.483
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.669,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.753
+     },
+     "terminaEm_m": [
+      0,
+      2.674,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.669,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.674,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "75%",
+     "inicio_s": 5.5,
+     "fim_s": 5.55,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.5,
+       5.55
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.677,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.75
+     },
+     "terminaEm_m": [
+      0,
+      2.686,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.677,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.686,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "76%",
+     "inicio_s": 5.567,
+     "fim_s": 5.617,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.567,
+       5.617
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.689,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.745
+     },
+     "terminaEm_m": [
+      0,
+      2.698,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.689,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.698,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "77%",
+     "inicio_s": 5.633,
+     "fim_s": 5.667,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.633,
+       5.667
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.701,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.74
+     },
+     "terminaEm_m": [
+      0,
+      2.708,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.701,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.708,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "78%",
+     "inicio_s": 5.683,
+     "fim_s": 5.733,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.683,
+       5.733
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.711,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.736
+     },
+     "terminaEm_m": [
+      0,
+      2.721,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.711,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.721,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "79%",
+     "inicio_s": 5.75,
+     "fim_s": 5.783,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.75,
+       5.783
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.725,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.729
+     },
+     "terminaEm_m": [
+      0,
+      2.732,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.725,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.732,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "80%",
+     "inicio_s": 5.8,
+     "fim_s": 5.85,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.8,
+       5.85
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.736,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.724
+     },
+     "terminaEm_m": [
+      0,
+      2.747,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.736,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.747,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "81%",
+     "inicio_s": 5.867,
+     "fim_s": 5.917,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.867,
+       5.917
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.75,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.717
+     },
+     "terminaEm_m": [
+      0,
+      2.761,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.75,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.761,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "82%",
+     "inicio_s": 5.933,
+     "fim_s": 5.967,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       5.933,
+       5.967
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.765,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.709
+     },
+     "terminaEm_m": [
+      0,
+      2.773,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.765,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.773,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "83%",
+     "inicio_s": 5.983,
+     "fim_s": 6.033,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       5.983,
+       6.033
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.776,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.703
+     },
+     "terminaEm_m": [
+      0,
+      2.787,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.776,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.787,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "84%",
+     "inicio_s": 6.05,
+     "fim_s": 6.083,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.05,
+       6.083
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.791,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.695
+     },
+     "terminaEm_m": [
+      0,
+      2.799,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.791,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.799,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "85%",
+     "inicio_s": 6.1,
+     "fim_s": 6.15,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.1,
+       6.15
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.802,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.689
+     },
+     "terminaEm_m": [
+      0,
+      2.813,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.802,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.813,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "86%",
+     "inicio_s": 6.167,
+     "fim_s": 6.217,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.167,
+       6.217
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.817,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.681
+     },
+     "terminaEm_m": [
+      0,
+      2.828,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.817,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.828,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "87%",
+     "inicio_s": 6.233,
+     "fim_s": 6.267,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.233,
+       6.267
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.832,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.673
+     },
+     "terminaEm_m": [
+      0,
+      2.839,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.832,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.839,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "88%",
+     "inicio_s": 6.283,
+     "fim_s": 6.333,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.283,
+       6.333
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.842,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.667
+     },
+     "terminaEm_m": [
+      0,
+      2.852,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.842,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.852,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "89%",
+     "inicio_s": 6.35,
+     "fim_s": 6.383,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.35,
+       6.383
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.856,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.659
+     },
+     "terminaEm_m": [
+      0,
+      2.862,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.856,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.862,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "90%",
+     "inicio_s": 6.4,
+     "fim_s": 6.45,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.4,
+       6.45
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.865,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.653
+     },
+     "terminaEm_m": [
+      0,
+      2.874,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.865,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.874,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "91%",
+     "inicio_s": 6.467,
+     "fim_s": 6.517,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.467,
+       6.517
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.877,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.646
+     },
+     "terminaEm_m": [
+      0,
+      2.886,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.877,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.886,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "92%",
+     "inicio_s": 6.533,
+     "fim_s": 6.567,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.533,
+       6.567
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.889,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.64
+     },
+     "terminaEm_m": [
+      0,
+      2.894,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.889,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.894,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "93%",
+     "inicio_s": 6.583,
+     "fim_s": 6.633,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.583,
+       6.633
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.896,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.635
+     },
+     "terminaEm_m": [
+      0,
+      2.903,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.896,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.903,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "94%",
+     "inicio_s": 6.65,
+     "fim_s": 6.683,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.65,
+       6.683
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.906,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.63
+     },
+     "terminaEm_m": [
+      0,
+      2.91,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.906,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.91,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "95%",
+     "inicio_s": 6.7,
+     "fim_s": 6.75,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.7,
+       6.75
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.912,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.627
+     },
+     "terminaEm_m": [
+      0,
+      2.917,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.912,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.917,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "96%",
+     "inicio_s": 6.767,
+     "fim_s": 6.817,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.767,
+       6.817
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.919,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.623
+     },
+     "terminaEm_m": [
+      0,
+      2.923,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.919,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.923,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "97%",
+     "inicio_s": 6.833,
+     "fim_s": 6.867,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.833,
+       6.867
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.924,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.62
+     },
+     "terminaEm_m": [
+      0,
+      2.926,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.924,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.926,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "98%",
+     "inicio_s": 6.883,
+     "fim_s": 6.933,
+     "duracao_s": 0.05,
+     "intervalos_s": [
+      [
+       6.883,
+       6.933
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.927,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.619
+     },
+     "terminaEm_m": [
+      0,
+      2.929,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.927,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.929,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "99%",
+     "inicio_s": 6.95,
+     "fim_s": 6.983,
+     "duracao_s": 0.033,
+     "intervalos_s": [
+      [
+       6.95,
+       6.983
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.929,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.618
+     },
+     "terminaEm_m": [
+      0,
+      2.93,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.929,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.93,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "100%",
+     "inicio_s": 7,
+     "fim_s": 7.633,
+     "duracao_s": 0.633,
+     "intervalos_s": [
+      [
+       7,
+       7.633
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.93,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.619
+     },
+     "terminaEm_m": [
+      0,
+      2.92,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.92,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      2.93,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFFFFF",
+     "mistura": "aditiva",
+     "inicio_s": 7.267,
+     "fim_s": 7.85,
+     "duracao_s": 0.583,
+     "intervalos_s": [
+      [
+       7.267,
+       7.85
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.875,
+     "escalaMin_m": [
+      0.478,
+      0.478,
+      0.478
+     ],
+     "escalaMax_m": [
+      2.5,
+      2.5,
+      2.5
+     ],
+     "nasceEm_m": [
+      0,
+      1.58,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.58
+     },
+     "terminaEm_m": [
+      0,
+      1.505,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      1.505,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      1.58,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "tube",
+     "forma": "tube",
+     "formaDescricao": "cilindro aberto (raio 1, altura 1)",
+     "cor": "#FFFFFF",
+     "mistura": "aditiva",
+     "inicio_s": 7.267,
+     "fim_s": 8.633,
+     "duracao_s": 1.367,
+     "intervalos_s": [
+      [
+       7.267,
+       8.633
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.593,
+     "escalaMin_m": [
+      0.004,
+      15,
+      0.004
+     ],
+     "escalaMax_m": [
+      0.316,
+      15,
+      0.316
+     ],
+     "nasceEm_m": [
+      0,
+      0.3,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.3
+     },
+     "terminaEm_m": [
+      0,
+      0.3,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.3,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.3,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 7.267,
+     "fim_s": 9,
+     "duracao_s": 1.733,
+     "intervalos_s": [
+      [
+       7.267,
+       9
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      9,
+      9,
+      9
+     ],
+     "escalaMax_m": [
+      9,
+      9,
+      9
+     ],
+     "nasceEm_m": [
+      0,
+      1.58,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 1.58
+     },
+     "terminaEm_m": [
+      0,
+      1.28,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      1.28,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      1.58,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "ring",
+     "forma": "ring",
+     "formaDescricao": "anel plano (raio externo 1, interno 0,8)",
+     "cor": "#E2C8FF",
+     "mistura": "aditiva",
+     "inicio_s": 7.383,
+     "fim_s": 8.267,
+     "duracao_s": 0.883,
+     "intervalos_s": [
+      [
+       7.383,
+       8.267
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.985,
+     "escalaMin_m": [
+      0.697,
+      0.697,
+      0.697
+     ],
+     "escalaMax_m": [
+      5,
+      5,
+      5
+     ],
+     "nasceEm_m": [
+      0,
+      0.35,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.35
+     },
+     "terminaEm_m": [
+      0,
+      0.35,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.35,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.35,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "+8 Chakra",
+     "inicio_s": 7.567,
+     "fim_s": 8.983,
+     "duracao_s": 1.417,
+     "intervalos_s": [
+      [
+       7.567,
+       8.983
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.995,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Cristal_Mestre",
+      "distancia_m": 0.544
+     },
+     "terminaEm_m": [
+      0,
+      3.08,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      2.995,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      3.153,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

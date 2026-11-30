@@ -1,0 +1,24 @@
+FICHA DE VFX — Rare_Chakra_Stone · Idle (Idle)
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–4.00 s  Cristais flutuando
+
+EFEITOS MEDIDOS QUADRO A QUADRO (2)
+01. esfera (raio 1) · tipo: sph
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 18 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.38, 1.03, 0.56) (perto do osso Base, a 1.24 m) → vai para (-0.38, 1.18, 0.56)
+    região ocupada: de (-1.10, 0.30, -1.02) a (0.98, 1.90, 1.10)
+02. luz pontual · tipo: light
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.60, 0.00) (perto do osso Base, a 1.60 m) → vai para (0.00, 1.60, 0.00)
+    região ocupada: de (0.00, 1.60, 0.00) a (0.00, 1.60, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runa_anel: intensidade emissiva de 0.25 a 0.5 entre 0.00 s e 4.00 s

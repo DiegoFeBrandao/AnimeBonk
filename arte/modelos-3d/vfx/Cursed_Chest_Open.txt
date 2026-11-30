@@ -1,0 +1,133 @@
+FICHA DE VFX — Cursed_Chest · Open (Abrir (quebrar correntes))
+Duração: 5.20 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.30 s  Resiste
+  1.30–1.55 s  Correntes estouram
+  1.55–2.00 s  Tampa explode
+  2.00–3.40 s  Almas escapam
+  3.40–5.20 s  Relíquia
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (19)
+01. luz pontual · tipo: light
+    cor: #B04BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (7.00, 7.00, 7.00) até (7.00, 7.00, 7.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.20 s (dura 5.20 s)
+    nasce em (0.00, 1.30, -0.40) (perto do osso Cadeado_Olho, a 0.86 m) → vai para (0.00, 1.30, -0.40)
+    região ocupada: de (0.00, 1.30, -0.40) a (0.00, 1.30, -0.40)
+02. luz pontual · tipo: light
+    cor: #FF2A6A · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.00, 3.00, 3.00) até (3.00, 3.00, 3.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.20 s (dura 5.20 s)
+    nasce em (0.00, 0.40, -0.50) (perto do osso Iris, a 0.06 m) → vai para (0.00, 0.40, -0.50)
+    região ocupada: de (0.00, 0.40, -0.50) a (0.00, 0.40, -0.50)
+03. esfera (raio 1) · tipo: sph
+    cor: #FF6AC9 · mistura aditiva · opacidade máx. 0.917
+    tamanho: de (0.28, 0.28, 0.28) até (1.02, 1.02, 1.02) m · até 1 ao mesmo tempo
+    tempo: começa em 1.32 s, termina em 1.48 s (dura 0.17 s)
+    nasce em (0.00, 0.40, -0.45) (perto do osso Esclera, a 0.03 m) → vai para (0.00, 0.40, -0.45)
+    região ocupada: de (0.00, 0.40, -0.45) a (0.00, 0.40, -0.45)
+04. esfera (raio 1) · tipo: sph
+    cor: #C04BFF · mistura aditiva · opacidade máx. 0.967
+    tamanho: de (0.47, 0.47, 0.47) até (2.10, 2.10, 2.10) m · até 1 ao mesmo tempo
+    tempo: começa em 1.57 s, termina em 2.03 s (dura 0.47 s)
+    nasce em (0.00, 0.70, 0.00) (perto do osso Tampa_Pivo, a 0.39 m) → vai para (0.00, 0.70, 0.00)
+    região ocupada: de (0.00, 0.70, 0.00) a (0.00, 0.70, 0.00)
+05. esfera (raio 1) · tipo: sph
+    cor: #FFE0FF · mistura aditiva · opacidade máx. 0.967
+    tamanho: de (0.29, 0.29, 0.29) até (1.10, 1.10, 1.10) m · até 1 ao mesmo tempo
+    tempo: começa em 1.57 s, termina em 2.03 s (dura 0.47 s)
+    nasce em (0.00, 0.70, 0.00) (perto do osso Tampa_Pivo, a 0.39 m) → vai para (0.00, 0.70, 0.00)
+    região ocupada: de (0.00, 0.70, 0.00) a (0.00, 0.70, 0.00)
+06. esfera (raio 1) · tipo: sph
+    cor: #1E0C28 · mistura normal · opacidade máx. 0.55
+    tamanho: de (0.25, 0.25, 0.25) até (0.75, 0.75, 0.75) m · até 18 ao mesmo tempo
+    tempo: começa em 1.60 s, termina em 4.92 s (dura 3.32 s)
+    nasce em (-0.14, 0.59, 0.21) (perto do osso Tampa_Pivo, a 0.22 m) → vai para (1.95, 1.47, -1.01)
+    região ocupada: de (-2.19, 0.38, -2.04) a (1.95, 1.78, 2.19)
+07. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #B54BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.35, 0.35, 0.35) até (4.40, 4.40, 4.40) m · até 3 ao mesmo tempo
+    tempo: começa em 1.62 s, termina em 3.35 s (dura 1.73 s) · aparições: 1.62–2.53, 2.82–2.95, 3.22–3.35
+    nasce em (0.00, 0.03, 0.00) (perto do osso Corpo, a 0.03 m) → vai para (1.46, 0.03, 1.65)
+    região ocupada: de (-1.46, 0.03, -2.19) a (2.20, 0.03, 1.65)
+08. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #7A1FCF · mistura aditiva · opacidade máx. 0.4
+    tamanho: de (0.50, 0.94, 0.50) até (0.50, 6.00, 0.50) m · até 1 ao mesmo tempo
+    tempo: começa em 1.62 s, termina em 4.60 s (dura 2.98 s)
+    nasce em (0.00, 0.50, 0.00) (perto do osso Tampa_Pivo, a 0.39 m) → vai para (0.00, 0.50, 0.00)
+    região ocupada: de (0.00, 0.50, 0.00) a (0.00, 0.50, 0.00)
+09. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #F0C8FF · mistura aditiva · opacidade máx. 0.45
+    tamanho: de (0.22, 1.02, 0.22) até (0.22, 6.50, 0.22) m · até 1 ao mesmo tempo
+    tempo: começa em 1.62 s, termina em 4.60 s (dura 2.98 s)
+    nasce em (0.00, 0.50, 0.00) (perto do osso Tampa_Pivo, a 0.39 m) → vai para (0.00, 0.50, 0.00)
+    região ocupada: de (0.00, 0.50, 0.00) a (0.00, 0.50, 0.00)
+10. caixa (1×1×1) · tipo: zig
+    cor: #E6A6FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.04, 0.04, 0.07) até (0.04, 0.04, 0.78) m · até 7 ao mesmo tempo
+    tempo: começa em 1.67 s, termina em 3.35 s (dura 1.68 s) · aparições: 1.67–1.80, 1.97–2.10, 2.37–2.50, 2.82–2.95, 3.22–3.35
+    nasce em (0.13, 0.35, -1.08) (perto do osso Corrente_B_8, a 0.41 m) → vai para (0.76, 0.35, 0.79)
+    região ocupada: de (-1.42, -0.03, -2.10) a (2.13, 0.74, 1.63)
+11. esfera (raio 1) · tipo: sph
+    cor: #E9B8FF · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.06, 0.06, 0.06) até (0.12, 0.12, 0.12) m · até 16 ao mesmo tempo
+    tempo: começa em 1.70 s, termina em 3.62 s (dura 1.92 s)
+    nasce em (0.00, 0.70, 0.00) (perto do osso Tampa_Pivo, a 0.39 m) → vai para (-1.54, 3.90, -0.40)
+    região ocupada: de (-1.57, 0.70, -1.58) a (1.57, 3.90, 1.58)
+12. esfera (raio 1) · tipo: ell
+    cor: #9B3BFF · mistura aditiva · opacidade máx. 0.5
+    tamanho: de (0.06, 0.25, 0.06) até (0.06, 0.25, 0.06) m · até 16 ao mesmo tempo
+    tempo: começa em 1.70 s, termina em 3.62 s (dura 1.92 s)
+    nasce em (0.00, 0.52, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (-1.54, 3.72, -0.40)
+    região ocupada: de (-1.57, 0.52, -1.58) a (1.57, 3.72, 1.58)
+13. octaedro (gema) · tipo: gem
+    cor: #3A0F55 · mistura normal · opacidade máx. 1
+    tamanho: de (0.22, 0.35, 0.22) até (0.22, 0.35, 0.22) m · até 1 ao mesmo tempo
+    tempo: começa em 2.02 s, termina em 5.20 s (dura 3.18 s)
+    nasce em (0.00, 0.65, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (0.00, 1.90, 0.00)
+    região ocupada: de (0.00, 0.65, 0.00) a (0.00, 2.01, 0.00)
+14. esfera (raio 1) · tipo: sph
+    cor: #B54BFF · mistura aditiva · opacidade máx. 0.45
+    tamanho: de (0.42, 0.42, 0.42) até (0.42, 0.42, 0.42) m · até 1 ao mesmo tempo
+    tempo: começa em 2.02 s, termina em 5.20 s (dura 3.18 s)
+    nasce em (0.00, 0.65, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (0.00, 1.90, 0.00)
+    região ocupada: de (0.00, 0.65, 0.00) a (0.00, 2.01, 0.00)
+15. esfera (raio 1) · tipo: sph
+    cor: #7A1FCF · mistura aditiva · opacidade máx. 0.12
+    tamanho: de (0.80, 0.80, 0.80) até (0.80, 0.80, 0.80) m · até 1 ao mesmo tempo
+    tempo: começa em 2.02 s, termina em 5.20 s (dura 3.18 s)
+    nasce em (0.00, 0.65, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (0.00, 1.90, 0.00)
+    região ocupada: de (0.00, 0.65, 0.00) a (0.00, 2.01, 0.00)
+16. anel fino (raio 1) · tipo: ring
+    cor: #E6A6FF · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (0.55, 0.55, 0.55) até (0.55, 0.55, 0.55) m · até 1 ao mesmo tempo
+    tempo: começa em 2.02 s, termina em 5.20 s (dura 3.18 s)
+    nasce em (0.00, 0.65, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (0.00, 1.90, 0.00)
+    região ocupada: de (0.00, 0.65, 0.00) a (0.00, 2.01, 0.00)
+17. anel fino (raio 1) · tipo: ring
+    cor: #B54BFF · mistura aditiva · opacidade máx. 0.5
+    tamanho: de (0.65, 0.65, 0.65) até (0.65, 0.65, 0.65) m · até 1 ao mesmo tempo
+    tempo: começa em 2.02 s, termina em 5.20 s (dura 3.18 s)
+    nasce em (0.00, 0.65, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (0.00, 1.90, 0.00)
+    região ocupada: de (0.00, 0.65, 0.00) a (0.00, 2.01, 0.00)
+18. esfera (raio 1) · tipo: sph
+    cor: #F0A8FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.05, 0.05, 0.05) até (0.05, 0.05, 0.05) m · até 6 ao mesmo tempo
+    tempo: começa em 2.02 s, termina em 5.20 s (dura 3.18 s)
+    nasce em (0.00, 0.68, 0.00) (perto do osso Tampa_Pivo, a 0.38 m) → vai para (0.00, 1.87, 0.00)
+    região ocupada: de (-0.75, 0.51, -0.75) a (0.75, 2.16, 0.75)
+19. texto flutuante (BillboardGui) · tipo: label · texto: "Relíquia Amaldiçoada"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.02 s, termina em 5.20 s (dura 2.18 s)
+    nasce em (0.00, 2.80, 0.00) (perto do osso Tampa_Pivo, a 2.23 m) → vai para (0.00, 2.80, 0.00)
+    região ocupada: de (0.00, 2.80, 0.00) a (0.00, 2.80, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runa_maldita: intensidade emissiva de 0.8 a 3.8 entre 0.03 s e 4.97 s
+  material corrente: intensidade emissiva de 0 a 2.5 entre 0.43 s e 5.20 s

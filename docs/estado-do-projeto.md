@@ -1561,6 +1561,19 @@ stones, estruturas) e personagens com animações e VFX. Nada importado ainda; f
 regras do Roblox conferidas e o prompt de exportação estão em `docs/importacao-modelos-3d.md`. Próximo passo: testar com um
 baú e um personagem antes do resto.
 
+**Baú pago com modelo 3D (2026-11-30, implementado, falta teste do Diego)**: export do Claude Design chegou (23 objetos, sem
+personagens; GLBs fora do repo em `C:\dev\Pessoal\games\AnimeBonk-modelos\`, manifesto e fichas de VFX em `arte/modelos-3d/`).
+`Chest` importado em "medidor", poses corrigidas (deslocamento + giro de 180° do importador, ver doc de importação) e animações
+publicadas no grupo (`Chest_Idle` 77005340340094, `Chest_Open` 84430508734957). Partida: molde `ReplicatedStorage/Modelos/Baus/Pago`
+(GiroY 180, Atomic); `Shared/Definicoes/Baus` (novo, nos 2 places: modelo/animações por tipo, Part de fallback do grátis/especial);
+`Config.BauAberturaMax = 6` (nos 2 places); `BauSystem` clona o modelo, toca o Idle em loop no servidor e, ao abrir, recompensa na
+hora + animação de abrir em `workspace.BausAbrindo` e destrói no fim (ou no teto); `DescobertaSystem`/`ZonaHudController` usam
+`GetPivot` (baú virou Model); `ObjetoSystem.pontoLivre` exclui `BausAbrindo`; `Qa "bau"` cria um baú pago ao lado do herói.
+Revisão: 1 importante (teto cortava a abertura) corrigido, menores em `.superpowers/sdd/2026-11-30-bau-modelo/review.md`.
+Pendente: teste do Diego; apagar os 2 `Chest` extras do Workspace e `ServerStorage/RBX_ANIMSAVES` depois do teste; especial =
+`Cursed_Chest` (importar), grátis = Part até o Diego criar o modelo; achatar/esticar e VFX das fichas; nomes de terceiros em
+`docs/antes-do-lancamento.md`.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;

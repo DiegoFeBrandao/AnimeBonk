@@ -1,0 +1,40 @@
+FICHA DE VFX — Challenge_Totem · Idle (Idle)
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–4.00 s  Olhos + bandeiras
+
+EFEITOS MEDIDOS QUADRO A QUADRO (4)
+01. esfera (raio 1) · tipo: sph
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.12
+    tamanho: de (0.50, 0.50, 0.50) até (0.50, 0.50, 0.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 5.60, 0.00) (perto do osso Emblema, a 0.00 m) → vai para (0.00, 5.61, 0.00)
+    região ocupada: de (0.00, 5.50, 0.00) a (0.00, 5.70, 0.00)
+02. esfera (raio 1) · tipo: sph
+    cor: #FF8A3A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 10 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.30, 2.32, 0.20) (perto do osso Bandeira_1, a 1.15 m) → vai para (0.30, 2.32, 0.20)
+    região ocupada: de (-0.59, 0.40, -0.68) a (0.69, 4.90, 0.65)
+03. anel fino (raio 1) · tipo: ring
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.25
+    tamanho: de (1.30, 1.30, 1.30) até (1.30, 1.30, 1.30) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.02, 0.00) (perto do osso Totem, a 0.02 m) → vai para (0.00, 0.02, 0.00)
+    região ocupada: de (0.00, 0.02, 0.00) a (0.00, 0.02, 0.00)
+04. luz pontual · tipo: light
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 3.00, -1.20) (perto do osso Bandeira_1, a 1.74 m) → vai para (0.00, 3.00, -1.20)
+    região ocupada: de (0.00, 3.00, -1.20) a (0.00, 3.00, -1.20)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material olho_totem_0: intensidade emissiva de 0.4 a 1 entre 0.00 s e 4.00 s
+  material olho_totem_1: intensidade emissiva de 0.4 a 1 entre 0.00 s e 4.00 s
+  material olho_totem_3: intensidade emissiva de 0.4 a 1 entre 0.00 s e 4.00 s
+  material olho_totem_4: intensidade emissiva de 0.4 a 1 entre 0.00 s e 4.00 s
+  material olho_totem_2: intensidade emissiva de 0.4 a 1 entre 0.03 s e 3.93 s

@@ -1,0 +1,61 @@
+FICHA DE VFX — Forgetful_Monk · Forget (Esquecer)
+Duração: 6.80 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.30–1.00 s  Olha esquerda
+  1.00–1.60 s  Olha direita
+  1.60–3.40 s  Coça a cabeça
+  3.40–4.60 s  Lembrou!
+  4.80–6.80 s  …esqueceu
+
+EFEITOS MEDIDOS QUADRO A QUADRO (8)
+01. texto flutuante (BillboardGui) · tipo: label · texto: "?"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 3 ao mesmo tempo
+    tempo: começa em 1.87 s, termina em 3.38 s (dura 1.52 s)
+    nasce em (0.25, 1.87, 0.00) (perto do osso Sobrancelha_1, a 0.48 m) → vai para (0.00, 2.10, 0.00)
+    região ocupada: de (-0.25, 1.87, 0.00) a (0.25, 2.27, 0.00)
+02. esfera (raio 1) · tipo: star
+    cor: #FFE48A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.35, 0.35, 0.06) m · até 2 ao mesmo tempo
+    tempo: começa em 3.42 s, termina em 4.68 s (dura 1.27 s)
+    nasce em (0.00, 2.15, 0.00) (perto do osso Sobrancelha_1_2, a 0.70 m) → vai para (0.00, 2.15, 0.00)
+    região ocupada: de (0.00, 2.15, 0.00) a (0.00, 2.15, 0.00)
+03. esfera (raio 1) · tipo: star
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.09, 0.09, 0.09) m · até 1 ao mesmo tempo
+    tempo: começa em 3.42 s, termina em 4.68 s (dura 1.27 s)
+    nasce em (0.00, 2.15, 0.00) (perto do osso Sobrancelha_1_2, a 0.70 m) → vai para (0.00, 2.15, 0.00)
+    região ocupada: de (0.00, 2.15, 0.00) a (0.00, 2.15, 0.00)
+04. texto flutuante (BillboardGui) · tipo: label · texto: "!"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.42 s, termina em 4.68 s (dura 1.27 s)
+    nasce em (0.00, 2.20, 0.00) (perto do osso Sobrancelha_1_2, a 0.75 m) → vai para (0.00, 2.20, 0.00)
+    região ocupada: de (0.00, 2.20, 0.00) a (0.00, 2.20, 0.00)
+05. texto flutuante (BillboardGui) · tipo: label · texto: "Ah! Lembrei!"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.52 s, termina em 4.68 s (dura 1.17 s)
+    nasce em (-0.65, 1.80, 0.00) (perto do osso Sobrancelha_1_2, a 0.66 m) → vai para (-0.65, 1.80, 0.00)
+    região ocupada: de (-0.65, 1.80, 0.00) a (-0.65, 1.80, 0.00)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "…o que era mesmo?"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.92 s, termina em 6.78 s (dura 1.87 s)
+    nasce em (-0.75, 1.75, 0.00) (perto do osso Sobrancelha_1_2, a 0.75 m) → vai para (-0.75, 1.75, 0.00)
+    região ocupada: de (-0.75, 1.75, 0.00) a (-0.75, 1.75, 0.00)
+07. esfera (raio 1) · tipo: ell
+    cor: #7CC8FF · mistura normal · opacidade máx. 0.9
+    tamanho: de (0.03, 0.05, 0.03) até (0.03, 0.05, 0.03) m · até 1 ao mesmo tempo
+    tempo: começa em 4.92 s, termina em 5.88 s (dura 0.97 s)
+    nasce em (0.24, 1.55, -0.10) (perto do osso Sobrancelha_1, a 0.21 m) → vai para (0.24, 1.21, -0.10)
+    região ocupada: de (0.24, 1.21, -0.10) a (0.24, 1.55, -0.10)
+08. texto flutuante (BillboardGui) · tipo: label · texto: "…"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.12 s, termina em 6.80 s (dura 1.68 s)
+    nasce em (0.00, 2.00, 0.00) (perto do osso Sobrancelha_1, a 0.66 m) → vai para (0.00, 2.00, 0.00)
+    região ocupada: de (0.00, 2.00, 0.00) a (0.00, 2.00, 0.00)

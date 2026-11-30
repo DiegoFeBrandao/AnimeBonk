@@ -1,0 +1,38 @@
+FICHA DE VFX — Gold_Vein · Idle (Idle cintilante)
+Duração: 3.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–3.00 s  Brilhos no ouro
+
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (4)
+01. esfera (raio 1) · tipo: star
+    cor: #FFF1B0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.20, 0.20, 0.03) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.01, 0.85, -0.52) (perto do osso Rocha, a 0.99 m) → vai para (-0.13, 0.97, -0.42)
+    região ocupada: de (-0.85, 0.45, -0.77) a (0.85, 1.30, -0.15)
+02. esfera (raio 1) · tipo: star
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.05, 0.05, 0.05) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.01, 0.85, -0.52) (perto do osso Rocha, a 0.99 m) → vai para (-0.13, 0.97, -0.42)
+    região ocupada: de (-0.85, 0.45, -0.77) a (0.85, 1.30, -0.15)
+03. esfera (raio 1) · tipo: sph
+    cor: #FFE38A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.04, 0.88, -0.03) (perto do osso Rocha, a 0.88 m) → vai para (0.04, 0.88, -0.03)
+    região ocupada: de (-1.10, 0.20, -0.82) a (1.09, 1.60, 0.86)
+04. luz pontual · tipo: light
+    cor: #FFC94A · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.00, 3.00, 3.00) até (3.00, 3.00, 3.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 1.30, -0.80) (perto do osso Rocha, a 1.53 m) → vai para (0.00, 1.30, -0.80)
+    região ocupada: de (0.00, 1.30, -0.80) a (0.00, 1.30, -0.80)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material ouro_bruto: intensidade emissiva de 0.3 a 0.55 entre 0.00 s e 3.00 s

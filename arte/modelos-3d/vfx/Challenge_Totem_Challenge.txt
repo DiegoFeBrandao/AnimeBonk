@@ -1,0 +1,105 @@
+FICHA DE VFX — Challenge_Totem · Challenge (Aceitar desafio)
+Duração: 8.20 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–0.80 s  Toque
+  0.80–2.20 s  Olhos acendem
+  2.20–2.70 s  Rugido
+  2.70–4.40 s  Arena fecha
+  4.40–6.60 s  Contagem
+  6.60–8.20 s  LUTE!
+
+EFEITOS MEDIDOS QUADRO A QUADRO (14)
+01. luz pontual · tipo: light
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 1
+    tamanho: de (9.00, 9.00, 9.00) até (9.00, 9.00, 9.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 8.20 s (dura 8.20 s)
+    nasce em (0.00, 3.00, -1.20) (perto do osso Bandeira_1, a 1.74 m) → vai para (0.00, 3.00, -1.20)
+    região ocupada: de (0.00, 3.00, -1.20) a (0.00, 3.00, -1.20)
+02. esfera (raio 1) · tipo: sph
+    cor: #FFB08A · mistura aditiva · opacidade máx. 0.993
+    tamanho: de (0.10, 0.10, 0.10) até (2.90, 2.90, 2.90) m · até 6 ao mesmo tempo
+    tempo: começa em 0.82 s, termina em 7.48 s (dura 6.67 s) · aparições: 0.82–2.78, 6.52–7.48
+    nasce em (0.00, 0.80, -0.48) (perto do osso Base, a 0.93 m) → vai para (-2.90, 0.60, 1.77)
+    região ocupada: de (-2.98, 0.60, -3.40) a (2.98, 5.60, 3.40)
+03. esfera (raio 1) · tipo: sph
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.12, 0.12, 0.12) até (0.12, 0.12, 0.12) m · até 10 ao mesmo tempo
+    tempo: começa em 0.97 s, termina em 8.20 s (dura 7.23 s)
+    nasce em (0.00, 0.80, -0.48) (perto do osso Base, a 0.93 m) → vai para (0.00, 2.49, -0.49)
+    região ocupada: de (-0.20, 0.80, -0.53) a (0.20, 4.21, -0.48)
+04. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.995
+    tamanho: de (0.00, 0.00, 0.00) até (6.80, 6.80, 6.80) m · até 7 ao mesmo tempo
+    tempo: começa em 2.22 s, termina em 8.20 s (dura 5.98 s)
+    nasce em (0.00, 0.05, 0.00) (perto do osso Base, a 0.05 m) → vai para (0.00, 0.03, 0.00)
+    região ocupada: de (-2.98, 0.03, -3.40) a (2.98, 0.05, 3.40)
+05. anel fino (raio 1) · tipo: ring
+    cor: #FFB08A · mistura aditiva · opacidade máx. 0.972
+    tamanho: de (0.74, 0.74, 0.74) até (3.50, 3.50, 3.50) m · até 1 ao mesmo tempo
+    tempo: começa em 2.22 s, termina em 2.78 s (dura 0.57 s)
+    nasce em (0.00, 4.30, -0.50) (perto do osso Emblema, a 1.63 m) → vai para (0.00, 4.30, -0.50)
+    região ocupada: de (0.00, 4.30, -0.50) a (0.00, 4.30, -0.50)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "DESAFIO ACEITO"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.27 s, termina em 3.98 s (dura 1.72 s)
+    nasce em (0.00, 6.60, 0.00) (perto do osso Emblema, a 0.70 m) → vai para (0.00, 6.60, 0.00)
+    região ocupada: de (0.00, 6.60, 0.00) a (0.00, 6.60, 0.00)
+07. anel fino (raio 1) · tipo: ring
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.00, 0.00, 0.00) até (4.50, 4.50, 4.50) m · até 7 ao mesmo tempo
+    tempo: começa em 2.62 s, termina em 8.20 s (dura 5.58 s)
+    nasce em (0.00, 0.03, 0.00) (perto do osso Base, a 0.03 m) → vai para (0.00, 0.03, 0.00)
+    região ocupada: de (-2.98, 0.03, -3.40) a (2.98, 0.03, 3.40)
+08. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.995
+    tamanho: de (0.00, 0.00, 0.00) até (4.50, 3.50, 4.50) m · até 7 ao mesmo tempo
+    tempo: começa em 2.62 s, termina em 8.20 s (dura 5.58 s)
+    nasce em (0.00, 0.00, 0.00) (perto do osso Base, a 0.00 m) → vai para (0.00, 0.00, 0.00)
+    região ocupada: de (-2.98, 0.00, -3.40) a (2.98, 0.00, 3.40)
+09. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #FFB08A · mistura aditiva · opacidade máx. 0.25
+    tamanho: de (0.00, 0.00, 0.00) até (4.48, 0.40, 4.48) m · até 1 ao mesmo tempo
+    tempo: começa em 2.62 s, termina em 8.20 s (dura 5.58 s)
+    nasce em (0.00, 0.00, 0.00) (perto do osso Base, a 0.00 m) → vai para (0.00, 0.00, 0.00)
+    região ocupada: de (0.00, 0.00, 0.00) a (0.00, 0.00, 0.00)
+10. caixa (1×1×1) · tipo: box
+    cor: #FF3B2E · mistura aditiva · opacidade máx. 0.5
+    tamanho: de (0.05, 0.00, 0.05) até (0.05, 2.40, 0.05) m · até 36 ao mesmo tempo
+    tempo: começa em 2.62 s, termina em 8.20 s (dura 5.58 s)
+    nasce em (0.00, 0.00, 0.00) (perto do osso Base, a 0.00 m) → vai para (0.00, 0.96, 0.00)
+    região ocupada: de (-4.50, 0.00, -4.50) a (4.50, 1.20, 4.50)
+11. texto flutuante (BillboardGui) · tipo: label · texto: "3"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.42 s, termina em 5.08 s (dura 0.67 s)
+    nasce em (0.00, 5.00, 0.00) (perto do osso Emblema, a 0.60 m) → vai para (0.00, 5.00, 0.00)
+    região ocupada: de (0.00, 5.00, 0.00) a (0.00, 5.00, 0.00)
+12. texto flutuante (BillboardGui) · tipo: label · texto: "2"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.12 s, termina em 5.78 s (dura 0.67 s)
+    nasce em (0.00, 5.00, 0.00) (perto do osso Emblema, a 0.60 m) → vai para (0.00, 5.00, 0.00)
+    região ocupada: de (0.00, 5.00, 0.00) a (0.00, 5.00, 0.00)
+13. texto flutuante (BillboardGui) · tipo: label · texto: "1"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.82 s, termina em 6.48 s (dura 0.67 s)
+    nasce em (0.00, 5.00, 0.00) (perto do osso Emblema, a 0.60 m) → vai para (0.00, 5.00, 0.00)
+    região ocupada: de (0.00, 5.00, 0.00) a (0.00, 5.00, 0.00)
+14. texto flutuante (BillboardGui) · tipo: label · texto: "LUTE!"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.52 s, termina em 8.18 s (dura 1.67 s)
+    nasce em (0.00, 5.00, 0.00) (perto do osso Emblema, a 0.60 m) → vai para (0.00, 5.00, 0.00)
+    região ocupada: de (0.00, 5.00, 0.00) a (0.00, 5.00, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material olho_totem_0: intensidade emissiva de 0.4 a 4.4 entre 0.83 s e 8.20 s
+  material olho_totem_1: intensidade emissiva de 0.4 a 4.4 entre 1.10 s e 8.20 s
+  material olho_totem_2: intensidade emissiva de 0.4 a 4.4 entre 1.37 s e 8.20 s
+  material olho_totem_3: intensidade emissiva de 0.4 a 4.4 entre 1.67 s e 8.20 s
+  material olho_totem_4: intensidade emissiva de 0.4 a 4.4 entre 1.93 s e 8.20 s

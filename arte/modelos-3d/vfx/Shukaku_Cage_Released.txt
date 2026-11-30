@@ -1,0 +1,76 @@
+FICHA DE VFX — Shukaku_Cage · Released (Released (besta livre))
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.40 s  Besta solta
+  2.40–4.00 s  Rugido
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (10)
+01. cone aberto (raio 1, altura 1) · tipo: cone
+    cor: #FFE69A · mistura aditiva · opacidade máx. 0.399
+    tamanho: de (0.09, 0.30, 0.09) até (0.18, 1.20, 0.18) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.89, 0.00, -0.67) (perto do osso Joelho_1, a 0.48 m) → vai para (1.54, 0.00, 0.21)
+    região ocupada: de (-2.51, 0.00, -2.70) a (2.76, 0.00, 2.60)
+02. cone aberto (raio 1, altura 1) · tipo: cone
+    cor: #F6B832 · mistura aditiva · opacidade máx. 0.4
+    tamanho: de (0.09, 0.30, 0.09) até (0.18, 1.20, 0.18) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.37, 0.00, -0.53) (perto do osso Besta_Shukaku, a 0.64 m) → vai para (0.11, 0.00, 0.46)
+    região ocupada: de (-2.76, 0.00, -2.98) a (2.70, 0.00, 2.76)
+03. disco (raio 1) · tipo: disc
+    cor: #F6B832 · mistura aditiva · opacidade máx. 0.12
+    tamanho: de (1.25, 1.25, 1.25) até (3.20, 3.20, 3.20) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.01, 0.00) (perto do osso Besta_Shukaku, a 0.01 m) → vai para (0.00, 0.01, 0.00)
+    região ocupada: de (0.00, 0.01, 0.00) a (0.00, 0.01, 0.00)
+04. anel fino (raio 1) · tipo: ring
+    cor: #F6B832 · mistura aditiva · opacidade máx. 0.55
+    tamanho: de (0.85, 0.85, 0.85) até (3.20, 3.20, 3.20) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.02, 0.00) (perto do osso Besta_Shukaku, a 0.02 m) → vai para (0.00, 0.02, 0.00)
+    região ocupada: de (0.00, 0.02, 0.00) a (0.00, 0.03, 0.00)
+05. luz pontual · tipo: light
+    cor: #F6B832 · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.00, 3.00, 3.00) até (9.00, 9.00, 9.00) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.50, -0.75) (perto do osso Mandibula, a 0.68 m) → vai para (0.00, 1.50, -0.75)
+    região ocupada: de (0.00, 0.60, -1.50) a (0.00, 2.40, 0.00)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "Shukaku"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 5.20, 0.00) (perto do osso Cauda_1_Seg_5, a 3.45 m) → vai para (0.00, 5.20, 0.00)
+    região ocupada: de (0.00, 5.20, 0.00) a (0.00, 5.20, 0.00)
+07. texto flutuante (BillboardGui) · tipo: label · texto: "1 Cauda · Areia / Deserto"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 4.70, 0.00) (perto do osso Cabeca, a 3.03 m) → vai para (0.00, 4.70, 0.00)
+    região ocupada: de (0.00, 4.70, 0.00) a (0.00, 4.70, 0.00)
+08. esfera (raio 1) · tipo: sph
+    cor: #FFE69A · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 10 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.01, 0.34, -0.27) (perto do osso Besta_Shukaku, a 0.44 m) → vai para (-0.31, 0.50, -0.20)
+    região ocupada: de (-1.05, 0.00, -1.09) a (1.04, 0.80, 1.08)
+09. anel fino (raio 1) · tipo: ring
+    cor: #FFE69A · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (2.00, 2.00, 2.00) até (6.93, 6.93, 6.93) m · até 3 ao mesmo tempo
+    tempo: começa em 2.42 s, termina em 3.98 s (dura 1.57 s)
+    nasce em (0.00, 0.05, 0.00) (perto do osso Besta_Shukaku, a 0.05 m) → vai para (0.00, 0.05, 0.00)
+    região ocupada: de (0.00, 0.05, 0.00) a (0.00, 0.05, 0.00)
+10. anel fino (raio 1) · tipo: vring
+    cor: #F6B832 · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.40, 0.40, 0.40) até (1.98, 1.98, 1.98) m · até 3 ao mesmo tempo
+    tempo: começa em 2.42 s, termina em 3.98 s (dura 1.57 s)
+    nasce em (0.00, 2.10, -3.47) (perto do osso Mandibula, a 2.10 m) → vai para (0.00, 2.10, -3.15)
+    região ocupada: de (0.00, 2.10, -4.37) a (0.00, 2.10, -2.40)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material Besta_Shukaku_olhos: intensidade emissiva de 1.276 a 2.999 entre 0.00 s e 4.00 s

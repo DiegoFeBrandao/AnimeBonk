@@ -1,0 +1,59 @@
+FICHA DE VFX — Chest · Idle (Idle chamativo)
+Duração: 3.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.35 s  Repouso brilhando
+  1.35–1.55 s  Agacha
+  1.55–2.15 s  Pulinho + espiada
+  2.15–3.00 s  Assenta
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (7)
+01. caixa (1×1×1) · tipo: box
+    cor: #FFE6A0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.95, 0.03, 0.03) até (0.95, 0.08, 0.03) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 0.63, -0.34) (perto do osso Tampa_Pivo, a 0.72 m) → vai para (0.00, 0.63, -0.34)
+    região ocupada: de (0.00, 0.63, -0.34) a (0.00, 0.77, -0.34)
+02. caixa (1×1×1) · tipo: bolt
+    cor: #FFD25A · mistura aditiva · opacidade máx. 0.326
+    tamanho: de (0.04, 0.04, 1.07) até (0.04, 0.04, 1.54) m · até 5 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 1.09, -0.53) (perto do osso Tampa_Pivo, a 1.02 m) → vai para (0.00, 1.09, -0.53)
+    região ocupada: de (-0.66, 1.09, -0.53) a (0.66, 1.36, -0.53)
+03. esfera (raio 1) · tipo: star
+    cor: #FFE08A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.13, 0.13, 0.02) m · até 16 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.16, 0.89, -0.07) (perto do osso Tampa_Pivo, a 0.55 m) → vai para (0.23, 0.77, 0.19)
+    região ocupada: de (-0.99, 0.40, -1.04) a (0.94, 1.24, 0.97)
+04. esfera (raio 1) · tipo: star
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.03, 0.03, 0.03) m · até 8 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.16, 0.89, -0.07) (perto do osso Tampa_Pivo, a 0.55 m) → vai para (0.23, 0.77, 0.19)
+    região ocupada: de (-0.99, 0.40, -1.04) a (0.94, 1.24, 0.97)
+05. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #FFC94A · mistura aditiva · opacidade máx. 0.34
+    tamanho: de (0.89, 0.89, 0.89) até (1.01, 1.01, 1.01) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 0.01, 0.00) (perto do osso Corpo, a 0.01 m) → vai para (0.00, 0.01, 0.00)
+    região ocupada: de (0.00, 0.01, 0.00) a (0.00, 0.01, 0.00)
+06. disco (raio 1) · tipo: disc
+    cor: #FFB21F · mistura aditiva · opacidade máx. 0.08
+    tamanho: de (0.90, 0.90, 0.90) até (0.90, 0.90, 0.90) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 0.01, 0.00) (perto do osso Corpo, a 0.01 m) → vai para (0.00, 0.01, 0.00)
+    região ocupada: de (0.00, 0.01, 0.00) a (0.00, 0.01, 0.00)
+07. luz pontual · tipo: light
+    cor: #FFC94A · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.50, 3.50, 3.50) até (3.50, 3.50, 3.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 0.90, -0.50) (perto do osso Tampa_Pivo, a 0.93 m) → vai para (0.00, 0.90, -0.50)
+    região ocupada: de (0.00, 0.90, -0.50) a (0.00, 0.90, -0.50)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material ferragem_dourada: intensidade emissiva de 0.08 a 1 entre 0.00 s e 3.00 s

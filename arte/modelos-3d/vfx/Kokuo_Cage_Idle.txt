@@ -1,0 +1,61 @@
+FICHA DE VFX — Kokuo_Cage · Idle (Idle (selada))
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.00 s  Núcleo gira
+  2.00–4.00 s  Runas pulsam
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (7)
+01. esfera (raio 1) · tipo: sph
+    cor: #E8EEF5 · mistura normal · opacidade máx. 0.4
+    tamanho: de (0.18, 0.18, 0.18) até (0.68, 0.68, 0.68) m · até 14 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.14, 1.37, -0.23) (perto do osso Mandibula, a 0.14 m) → vai para (-0.59, 1.84, 0.62)
+    região ocupada: de (-1.90, 0.25, -1.59) a (1.34, 2.85, 1.50)
+02. esfera (raio 1) · tipo: sph
+    cor: #FFFFFF · mistura normal · opacidade máx. 0.35
+    tamanho: de (0.15, 0.15, 0.15) até (0.50, 0.50, 0.50) m · até 5 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.00, 3.32, -0.24) (perto do osso Pinaculo_Gema, a 0.40 m) → vai para (-0.10, 3.15, 0.09)
+    região ocupada: de (-0.29, 2.90, -0.29) a (0.18, 4.10, 0.17)
+03. esfera (raio 1) · tipo: sph
+    cor: #C9D4E2 · mistura aditiva · opacidade máx. 0.1
+    tamanho: de (0.58, 0.58, 0.58) até (0.66, 0.66, 0.66) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+04. anel fino (raio 1) · tipo: ring
+    cor: #C9D4E2 · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.95, 0.95, 0.95) até (1.01, 1.01, 1.01) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.44, 0.00) (perto do osso Base_Selo_Centro, a 0.01 m) → vai para (0.00, 0.44, 0.00)
+    região ocupada: de (0.00, 0.44, 0.00) a (0.00, 0.44, 0.00)
+05. texto flutuante (BillboardGui) · tipo: label · texto: "R6 · 1.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-2.45, 1.80, -0.60) (perto do osso Borla_Franja, a 1.69 m) → vai para (-2.45, 1.80, -0.60)
+    região ocupada: de (-2.45, 1.80, -0.60) a (-2.45, 1.80, -0.60)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "≈ 2.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 3.30, 0.00) (perto do osso Pinaculo_Gema, a 0.30 m) → vai para (0.00, 3.30, 0.00)
+    região ocupada: de (0.00, 3.30, 0.00) a (0.00, 3.30, 0.00)
+07. luz pontual · tipo: light
+    cor: #C9D4E2 · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runas_chakra: intensidade emissiva de 0.45 a 1 entre 0.00 s e 4.00 s
+  material lanterna_luz: intensidade emissiva de 0.85 a 1 entre 0.00 s e 4.00 s
+  material nucleo: intensidade emissiva de 0.792 a 1.188 entre 0.00 s e 4.00 s
+  material Besta_Kokuo_olhos: intensidade emissiva de 0.51 a 1.4 entre 0.00 s e 4.00 s

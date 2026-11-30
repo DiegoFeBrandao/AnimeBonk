@@ -1,0 +1,169 @@
+FICHA DE VFX — Invocar_Guardiao · Summon (Invocar)
+Duração: 10.50 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.20 s  Oferenda
+  1.20–3.20 s  Círculo acende
+  3.20–5.00 s  Vórtice
+  5.00–7.40 s  Guardião emerge
+  7.40–8.60 s  Rugido
+  8.60–10.50 s  Encara
+
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (24)
+01. esfera (raio 1) · tipo: ell
+    cor: #FF6A1F · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (0.24, 0.19, 0.24) até (0.60, 0.88, 0.60) m · até 4 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 10.50 s (dura 10.50 s)
+    nasce em (0.00, 2.60, 0.00) (perto do osso Base_2, a 2.60 m) → vai para (0.00, 2.60, 0.00)
+    região ocupada: de (-1.73, 2.60, -1.73) a (1.73, 2.60, 1.73)
+02. esfera (raio 1) · tipo: ell
+    cor: #FFE0A0 · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.13, 0.13, 0.13) até (0.33, 0.60, 0.33) m · até 4 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 10.50 s (dura 10.50 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Base_2, a 2.63 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (-1.73, 2.63, -1.73) a (1.73, 2.63, 1.73)
+03. esfera (raio 1) · tipo: sph
+    cor: #FFC04A · mistura aditiva · opacidade máx. 0.799
+    tamanho: de (0.00, 0.00, 0.00) até (0.28, 0.28, 0.28) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 10.50 s (dura 10.50 s)
+    nasce em (-0.01, 3.08, 0.01) (perto do osso Base_2, a 3.08 m) → vai para (-0.01, 3.74, 0.01)
+    região ocupada: de (-1.81, 2.65, -1.81) a (1.81, 4.40, 1.81)
+04. esfera (raio 1) · tipo: sph
+    cor: #FF8A2A · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.00, 0.00, 0.00) até (0.28, 0.28, 0.28) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 10.50 s (dura 10.50 s)
+    nasce em (-0.00, 3.08, -0.03) (perto do osso Base_2, a 3.08 m) → vai para (-0.00, 3.72, -0.03)
+    região ocupada: de (-1.81, 2.65, -1.81) a (1.81, 4.39, 1.81)
+05. luz pontual · tipo: light
+    cor: #FF8A3A · mistura aditiva · opacidade máx. 1
+    tamanho: de (6.00, 6.00, 6.00) até (6.00, 6.00, 6.00) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 10.50 s (dura 10.50 s)
+    nasce em (0.00, 3.00, 0.00) (perto do osso Base_2, a 3.00 m) → vai para (0.00, 3.00, 0.00)
+    região ocupada: de (-1.73, 3.00, -1.73) a (1.73, 3.00, 1.73)
+06. luz pontual · tipo: light
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 1
+    tamanho: de (10.00, 10.00, 10.00) até (10.00, 10.00, 10.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 10.50 s (dura 10.50 s)
+    nasce em (0.00, 2.50, -0.80) (perto do osso Base_2, a 2.63 m) → vai para (0.00, 2.50, -0.80)
+    região ocupada: de (0.00, 2.50, -0.80) a (0.00, 2.50, -0.80)
+07. esfera (raio 1) · tipo: sph
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 0.998
+    tamanho: de (0.06, 0.06, 0.06) até (0.30, 0.30, 0.30) m · até 31 ao mesmo tempo
+    tempo: começa em 0.42 s, termina em 10.50 s (dura 10.08 s)
+    nasce em (0.00, 1.52, -2.55) (perto do osso Base_2, a 2.97 m) → vai para (0.00, 1.52, -2.55)
+    região ocupada: de (-2.29, 0.60, -2.55) a (2.29, 3.10, 2.27)
+08. esfera (raio 1) · tipo: sph
+    cor: #FFC09A · mistura aditiva · opacidade máx. 0.958
+    tamanho: de (0.25, 0.25, 0.25) até (1.35, 1.35, 1.35) m · até 1 ao mesmo tempo
+    tempo: começa em 1.12 s, termina em 1.48 s (dura 0.37 s)
+    nasce em (0.00, 1.52, -2.55) (perto do osso Base_2, a 2.97 m) → vai para (0.00, 1.52, -2.55)
+    região ocupada: de (0.00, 1.52, -2.55) a (0.00, 1.52, -2.55)
+09. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (8.00, 8.00, 8.00) m · até 3 ao mesmo tempo
+    tempo: começa em 1.12 s, termina em 8.95 s (dura 7.83 s) · aparições: 1.12–1.48, 3.02–5.60, 7.52–8.95
+    nasce em (0.00, 0.60, -2.55) (perto do osso Base_2, a 2.62 m) → vai para (0.00, 0.60, 0.00)
+    região ocupada: de (0.00, 0.58, -2.55) a (0.00, 0.60, 0.00)
+10. caixa (1×1×1) · tipo: bolt
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.05, 0.05, 1.00) até (0.05, 0.05, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.22 s, termina em 10.50 s (dura 9.28 s)
+    nasce em (0.00, 1.06, -2.35) (perto do osso Base_2, a 2.58 m) → vai para (0.00, 1.06, -2.35)
+    região ocupada: de (0.00, 1.06, -2.35) a (0.00, 1.06, -2.35)
+11. caixa (1×1×1) · tipo: box
+    cor: #FFE0C0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.21, 0.01, 0.12) até (0.21, 0.01, 0.12) m · até 1 ao mesmo tempo
+    tempo: começa em 1.23 s, termina em 3.18 s (dura 1.95 s)
+    nasce em (0.00, 0.56, -2.15) (perto do osso Base_2, a 2.22 m) → vai para (-0.42, 0.56, -2.11)
+    região ocupada: de (-2.15, 0.56, -2.15) a (2.15, 0.56, 2.15)
+12. caixa (1×1×1) · tipo: box
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.21, 0.01, 0.12) até (0.21, 0.01, 0.12) m · até 64 ao mesmo tempo
+    tempo: começa em 1.27 s, termina em 10.50 s (dura 9.23 s)
+    nasce em (0.00, 0.56, -2.15) (perto do osso Base_2, a 2.22 m) → vai para (0.00, 0.56, 0.00)
+    região ocupada: de (-2.15, 0.56, -2.15) a (2.15, 0.56, 2.15)
+13. caixa (1×1×1) · tipo: zig
+    cor: #FFB08A · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.05, 0.05, 0.21) até (0.05, 0.05, 0.94) m · até 24 ao mesmo tempo
+    tempo: começa em 1.92 s, termina em 5.18 s (dura 3.27 s)
+    nasce em (-0.86, 1.68, -0.89) (perto do osso Base_2, a 2.09 m) → vai para (0.01, 1.70, -0.01)
+    região ocupada: de (-1.66, 0.71, -1.66) a (1.66, 2.64, 1.66)
+14. esfera (raio 1) · tipo: sph
+    cor: #2A0A06 · mistura normal · opacidade máx. 0.987
+    tamanho: de (0.06, 0.06, 0.06) até (0.12, 0.12, 0.12) m · até 16 ao mesmo tempo
+    tempo: começa em 3.02 s, termina em 5.60 s (dura 2.58 s)
+    nasce em (-0.41, 1.00, -0.33) (perto do osso Base_2, a 1.14 m) → vai para (0.38, 1.30, -0.23)
+    região ocupada: de (-2.27, 0.60, -2.13) a (2.27, 3.09, 2.26)
+15. disco (raio 1) · tipo: disc
+    cor: #1A0503 · mistura normal · opacidade máx. 0.7
+    tamanho: de (0.00, 0.00, 0.00) até (1.60, 1.60, 1.60) m · até 1 ao mesmo tempo
+    tempo: começa em 3.02 s, termina em 5.60 s (dura 2.58 s)
+    nasce em (0.00, 0.57, 0.00) (perto do osso Base_2, a 0.57 m) → vai para (0.00, 0.57, 0.00)
+    região ocupada: de (0.00, 0.57, 0.00) a (0.00, 0.57, 0.00)
+16. caixa (1×1×1) · tipo: zig
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.05, 0.05, 0.06) até (0.05, 0.05, 0.66) m · até 42 ao mesmo tempo
+    tempo: começa em 3.32 s, termina em 5.60 s (dura 2.28 s)
+    nasce em (-0.61, 0.61, -0.21) (perto do osso Base_2, a 0.89 m) → vai para (0.01, 0.58, 0.00)
+    região ocupada: de (-2.48, 0.51, -2.35) a (2.54, 0.64, 2.60)
+17. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #FF4A2E · mistura aditiva · opacidade máx. 0.445
+    tamanho: de (0.97, 3.22, 0.97) até (1.59, 14.00, 1.59) m · até 1 ao mesmo tempo
+    tempo: começa em 5.02 s, termina em 6.58 s (dura 1.57 s)
+    nasce em (0.00, 0.50, 0.00) (perto do osso Base_2, a 0.50 m) → vai para (0.00, 0.50, 0.00)
+    região ocupada: de (0.00, 0.50, 0.00) a (0.00, 0.50, 0.00)
+18. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #FFD0B0 · mistura aditiva · opacidade máx. 0.495
+    tamanho: de (0.80, 15.00, 0.80) até (0.80, 15.00, 0.80) m · até 1 ao mesmo tempo
+    tempo: começa em 5.02 s, termina em 6.58 s (dura 1.57 s)
+    nasce em (0.00, 0.50, 0.00) (perto do osso Base_2, a 0.50 m) → vai para (0.00, 0.50, 0.00)
+    região ocupada: de (0.00, 0.50, 0.00) a (0.00, 0.50, 0.00)
+19. esfera (raio 1) · tipo: sph
+    cor: #FFC0A0 · mistura aditiva · opacidade máx. 0.967
+    tamanho: de (0.79, 0.79, 0.79) até (3.50, 3.50, 3.50) m · até 1 ao mesmo tempo
+    tempo: começa em 5.02 s, termina em 6.58 s (dura 1.57 s)
+    nasce em (0.00, 1.00, 0.00) (perto do osso Base_2, a 1.00 m) → vai para (0.00, 1.00, 0.00)
+    região ocupada: de (0.00, 1.00, 0.00) a (0.00, 1.00, 0.00)
+20. fragmento (dodecaedro) · tipo: chunk
+    cor: #4A4540 · mistura normal · opacidade máx. 1
+    tamanho: de (0.10, 0.10, 0.10) até (0.20, 0.20, 0.20) m · até 20 ao mesmo tempo
+    tempo: começa em 5.02 s, termina em 7.58 s (dura 2.57 s)
+    nasce em (-0.37, 0.61, -0.09) (perto do osso Base_2, a 0.73 m) → vai para (-0.14, 0.60, -1.36)
+    região ocupada: de (-1.36, 0.60, -1.73) a (0.97, 1.00, 0.46)
+21. esfera (raio 1) · tipo: sph
+    cor: #FF8A3A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.13, 0.13, 0.13) até (0.13, 0.13, 0.13) m · até 2 ao mesmo tempo
+    tempo: começa em 7.22 s, termina em 10.50 s (dura 3.28 s)
+    nasce em (0.00, 3.96, -0.50) (perto do osso Cabeca, a 0.65 m) → vai para (0.00, 3.96, -0.50)
+    região ocupada: de (-0.20, 3.96, -0.50) a (0.20, 3.96, -0.50)
+22. esfera (raio 1) · tipo: sph
+    cor: #6B6158 · mistura normal · opacidade máx. 0.5
+    tamanho: de (0.30, 0.30, 0.30) até (0.90, 0.90, 0.90) m · até 14 ao mesmo tempo
+    tempo: começa em 7.25 s, termina em 8.83 s (dura 1.58 s)
+    nasce em (0.00, 0.70, 0.00) (perto do osso Guardiao, a 0.16 m) → vai para (3.69, 1.10, 0.00)
+    região ocupada: de (-3.69, 0.70, -3.58) a (3.69, 1.10, 3.59)
+23. anel fino (raio 1) · tipo: ring
+    cor: #FFB08A · mistura aditiva · opacidade máx. 0.598
+    tamanho: de (0.53, 0.53, 0.53) até (3.50, 3.50, 3.50) m · até 3 ao mesmo tempo
+    tempo: começa em 7.52 s, termina em 8.95 s (dura 1.43 s)
+    nasce em (0.00, 2.40, -0.60) (perto do osso Tronco, a 0.75 m) → vai para (0.00, 3.48, -0.60)
+    região ocupada: de (0.00, 2.40, -0.60) a (0.00, 3.48, -0.60)
+24. texto flutuante (BillboardGui) · tipo: label · texto: "O GUARDIÃO DESPERTOU"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 7.62 s, termina em 10.48 s (dura 2.87 s)
+    nasce em (0.00, 5.60, 0.00) (perto do osso Cabeca, a 2.06 m) → vai para (0.00, 5.60, 0.00)
+    região ocupada: de (0.00, 5.60, 0.00) a (0.00, 5.60, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material orbe_oferenda: intensidade emissiva de 0.2 a 4.3 entre 0.00 s e 10.50 s
+  material runa_invocacao: intensidade emissiva de 0.3 a 3.3 entre 1.23 s e 10.50 s
+  material runa_obelisco_0: intensidade emissiva de 0.2 a 4.2 entre 1.63 s e 10.50 s
+  material runa_obelisco_1: intensidade emissiva de 0.2 a 4.2 entre 2.03 s e 10.50 s
+  material runa_obelisco_2: intensidade emissiva de 0.2 a 4.2 entre 2.43 s e 10.50 s
+  material runa_obelisco_3: intensidade emissiva de 0.2 a 4.2 entre 2.83 s e 10.50 s
+  material guardiao_nucleo: intensidade emissiva de 0 a 5.203 entre 5.10 s e 10.50 s

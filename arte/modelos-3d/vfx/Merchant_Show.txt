@@ -1,0 +1,129 @@
+FICHA DE VFX — Merchant · Show (Mostrar itens)
+Duração: 7.50 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–0.80 s  Abre os braços
+  0.80–1.80 s  Itens flutuam
+  1.80–6.00 s  Vitrine girando
+  6.00–7.20 s  Itens voltam
+
+EFEITOS MEDIDOS QUADRO A QUADRO (19)
+01. esfera (raio 1) · tipo: sph
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.03, 0.03, 0.03) até (0.25, 0.25, 0.25) m · até 20 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (-0.57, 2.00, -0.15) (perto do osso Lanterna, a 0.28 m) → vai para (-0.58, 2.01, -0.21)
+    região ocupada: de (-0.99, 0.20, -0.80) a (0.89, 2.03, 0.80)
+02. esfera (raio 1) · tipo: sph
+    cor: #B8FFF0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.02, 0.02, 0.02) até (0.02, 0.02, 0.02) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (-0.57, 2.40, -0.14) (perto do osso Lanterna, a 0.12 m) → vai para (-0.61, 2.25, -0.23)
+    região ocupada: de (-0.83, 2.00, -0.41) a (-0.31, 2.63, 0.11)
+03. luz pontual · tipo: light
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.50, 3.50, 3.50) até (3.50, 3.50, 3.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (-0.57, 2.00, -0.15) (perto do osso Lanterna, a 0.28 m) → vai para (-0.58, 2.01, -0.21)
+    região ocupada: de (-0.63, 2.00, -0.21) a (-0.51, 2.03, -0.09)
+04. esfera (raio 1) · tipo: sph
+    cor: #FFD86B · mistura aditiva · opacidade máx. 0.35
+    tamanho: de (0.07, 0.07, 0.07) até (0.15, 0.15, 0.15) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (0.00, 1.52, -0.30) (perto do osso Olho_1, a 0.11 m) → vai para (0.00, 1.53, -0.30)
+    região ocupada: de (-0.11, 1.52, -0.30) a (0.11, 1.58, -0.23)
+05. luz pontual · tipo: light
+    cor: #FFD86B · mistura aditiva · opacidade máx. 0.88
+    tamanho: de (1.50, 1.50, 1.50) até (1.50, 1.50, 1.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (0.00, 1.90, -0.60) (perto do osso Olho_1, a 0.50 m) → vai para (0.00, 1.90, -0.60)
+    região ocupada: de (0.00, 1.90, -0.60) a (0.00, 1.90, -0.60)
+06. esfera (raio 1) · tipo: sph
+    cor: #2A1F48 · mistura normal · opacidade máx. 0.35
+    tamanho: de (0.12, 0.12, 0.12) até (0.27, 0.27, 0.27) m · até 18 ao mesmo tempo
+    tempo: começa em 0.02 s, termina em 7.18 s (dura 7.17 s)
+    nasce em (-0.38, 0.82, -0.01) (perto do osso Left_Shoulder, a 0.24 m) → vai para (-0.43, 0.87, -0.00)
+    região ocupada: de (-0.99, 0.20, -0.80) a (0.89, 1.60, 0.80)
+07. esfera (raio 1) · tipo: sph
+    cor: #FF3B5C · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.20, 0.20, 0.20) até (0.20, 0.20, 0.20) m · até 1 ao mesmo tempo
+    tempo: começa em 0.90 s, termina em 6.90 s (dura 6.00 s)
+    nasce em (0.66, 0.20, -1.30) (perto do osso Pocao_Vermelha, a 0.14 m) → vai para (0.64, 0.20, -1.31)
+    região ocupada: de (-0.72, 0.20, -1.45) a (0.72, 1.37, -0.73)
+08. anel fino (raio 1) · tipo: ring
+    cor: #FF3B5C · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.18, 0.18, 0.18) até (0.18, 0.18, 0.18) m · até 1 ao mesmo tempo
+    tempo: começa em 0.90 s, termina em 6.90 s (dura 6.00 s)
+    nasce em (0.66, 0.20, -1.30) (perto do osso Pocao_Vermelha, a 0.14 m) → vai para (0.64, 0.20, -1.31)
+    região ocupada: de (-0.72, 0.20, -1.45) a (0.72, 1.37, -0.73)
+09. esfera (raio 1) · tipo: sph
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.20, 0.20, 0.20) até (0.20, 0.20, 0.20) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.00 s (dura 5.98 s)
+    nasce em (0.23, 0.20, -1.40) (perto do osso Pocao_Azul, a 0.14 m) → vai para (0.23, 0.20, -1.41)
+    região ocupada: de (-0.72, 0.20, -1.57) a (0.55, 1.37, -0.73)
+10. anel fino (raio 1) · tipo: ring
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.18, 0.18, 0.18) até (0.18, 0.18, 0.18) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.00 s (dura 5.98 s)
+    nasce em (0.23, 0.20, -1.40) (perto do osso Pocao_Azul, a 0.14 m) → vai para (0.23, 0.20, -1.41)
+    região ocupada: de (-0.72, 0.20, -1.57) a (0.55, 1.37, -0.73)
+11. esfera (raio 1) · tipo: sph
+    cor: #E8D9B5 · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.20, 0.20, 0.20) até (0.20, 0.20, 0.20) m · até 1 ao mesmo tempo
+    tempo: começa em 1.13 s, termina em 7.10 s (dura 5.97 s)
+    nasce em (-0.23, 0.20, -1.29) (perto do osso Pergaminho_Raro, a 0.14 m) → vai para (-0.22, 0.20, -1.28)
+    região ocupada: de (-0.70, 0.20, -1.57) a (0.72, 1.37, -0.82)
+12. anel fino (raio 1) · tipo: ring
+    cor: #E8D9B5 · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.18, 0.18, 0.18) até (0.18, 0.18, 0.18) m · até 1 ao mesmo tempo
+    tempo: começa em 1.13 s, termina em 7.10 s (dura 5.97 s)
+    nasce em (-0.23, 0.20, -1.29) (perto do osso Pergaminho_Raro, a 0.14 m) → vai para (-0.22, 0.20, -1.28)
+    região ocupada: de (-0.70, 0.20, -1.57) a (0.72, 1.37, -0.82)
+13. esfera (raio 1) · tipo: sph
+    cor: #B57CFF · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.20, 0.20, 0.20) até (0.20, 0.20, 0.20) m · até 1 ao mesmo tempo
+    tempo: começa em 1.25 s, termina em 7.20 s (dura 5.95 s)
+    nasce em (-0.65, 0.20, -1.42) (perto do osso Gema_Mistica, a 0.14 m) → vai para (-0.66, 0.20, -1.42)
+    região ocupada: de (-0.69, 0.20, -1.55) a (0.72, 1.37, -0.73)
+14. anel fino (raio 1) · tipo: ring
+    cor: #B57CFF · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.18, 0.18, 0.18) até (0.18, 0.18, 0.18) m · até 1 ao mesmo tempo
+    tempo: começa em 1.25 s, termina em 7.20 s (dura 5.95 s)
+    nasce em (-0.65, 0.20, -1.42) (perto do osso Gema_Mistica, a 0.14 m) → vai para (-0.66, 0.20, -1.42)
+    região ocupada: de (-0.69, 0.20, -1.55) a (0.72, 1.37, -0.73)
+15. texto flutuante (BillboardGui) · tipo: label · texto: "80 Ouro"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.62 s, termina em 6.18 s (dura 4.57 s)
+    nasce em (0.71, 1.45, -1.21) (perto do osso Pocao_Vermelha, a 0.45 m) → vai para (-0.37, 1.56, -1.45)
+    região ocupada: de (-0.72, 1.45, -1.45) a (0.72, 1.68, -0.73)
+16. texto flutuante (BillboardGui) · tipo: label · texto: "120 Ouro"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.73 s, termina em 6.28 s (dura 4.55 s)
+    nasce em (0.03, 1.43, -0.79) (perto do osso Pocao_Azul, a 0.45 m) → vai para (0.55, 1.47, -1.40)
+    região ocupada: de (-0.72, 1.43, -1.57) a (0.55, 1.68, -0.73)
+17. anel fino (raio 1) · tipo: ring
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (0.90, 0.90, 0.90) até (0.90, 0.90, 0.90) m · até 1 ao mesmo tempo
+    tempo: começa em 1.82 s, termina em 5.98 s (dura 4.17 s)
+    nasce em (0.00, 0.04, -1.15) (perto do osso Gema_Mistica, a 0.95 m) → vai para (0.00, 0.04, -1.15)
+    região ocupada: de (0.00, 0.04, -1.15) a (0.00, 0.04, -1.15)
+18. texto flutuante (BillboardGui) · tipo: label · texto: "300 Ouro"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.85 s, termina em 6.38 s (dura 4.53 s)
+    nasce em (-0.67, 1.50, -1.20) (perto do osso Pergaminho_Raro, a 0.45 m) → vai para (0.32, 1.43, -0.83)
+    região ocupada: de (-0.70, 1.43, -1.57) a (0.72, 1.68, -0.82)
+19. texto flutuante (BillboardGui) · tipo: label · texto: "???"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.97 s, termina em 6.48 s (dura 4.52 s)
+    nasce em (0.06, 1.56, -1.55) (perto do osso Gema_Mistica, a 0.45 m) → vai para (-0.65, 1.48, -1.01)
+    região ocupada: de (-0.65, 1.48, -1.55) a (0.72, 1.68, -0.73)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material lanterna_chama: intensidade emissiva de 1.175 a 3.624 entre 0.00 s e 7.50 s

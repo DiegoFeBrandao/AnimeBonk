@@ -1,0 +1,33 @@
+FICHA DE VFX — Sealed_Ruins · Idle (Idle selado)
+Duração: 6.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–6.00 s  Selo girando
+
+EFEITOS MEDIDOS QUADRO A QUADRO (4)
+01. anel fino (raio 1) · tipo: vring
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 0.55
+    tamanho: de (0.55, 0.55, 0.55) até (1.12, 1.12, 1.12) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 1.75, 0.20) (perto do osso Talisma_Selo, a 0.07 m) → vai para (0.00, 1.75, 0.20)
+    região ocupada: de (0.00, 1.75, 0.20) a (0.00, 1.75, 0.20)
+02. caixa (1×1×1) · tipo: box
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.04, 0.04, 0.02) até (0.15, 1.00, 0.02) m · até 17 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 1.75, 0.18) (perto do osso Talisma_Selo, a 0.09 m) → vai para (0.00, 1.75, 0.18)
+    região ocupada: de (-0.86, 0.89, 0.17) a (0.86, 2.61, 0.18)
+03. esfera (raio 1) · tipo: sph
+    cor: #BFF6FF · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 14 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (-0.92, 2.32, -0.57) (perto do osso Talisma_4, a 0.82 m) → vai para (-0.92, 1.68, -0.57)
+    região ocupada: de (-1.76, 0.50, -1.06) a (1.68, 3.50, -0.05)
+04. luz pontual · tipo: light
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 1.75, 0.20) (perto do osso Talisma_Selo, a 0.07 m) → vai para (0.00, 1.75, 0.20)
+    região ocupada: de (0.00, 1.75, 0.20) a (0.00, 1.75, 0.20)

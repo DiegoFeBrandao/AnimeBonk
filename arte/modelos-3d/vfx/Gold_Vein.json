@@ -1,0 +1,1016 @@
+{
+ "modelo": "Gold_Vein",
+ "fichas": [
+  {
+   "animacao": "Gold_Vein_Idle",
+   "duracao_s": 3,
+   "loop": true,
+   "impacto_s": null,
+   "impactoFonte": null,
+   "etapas": [
+    {
+     "nome": "Brilhos no ouro",
+     "inicio_s": 0,
+     "fim_s": 3
+    }
+   ],
+   "materiaisAnimados": [
+    {
+     "material": "ouro_bruto",
+     "prop": "intensidade emissiva",
+     "min": 0.3,
+     "max": 0.55,
+     "t0": 0,
+     "t1": 3
+    }
+   ],
+   "efeitos": [
+    {
+     "etapa": null,
+     "metodo": "star",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFF1B0",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 3,
+     "duracao_s": 3,
+     "intervalos_s": [
+      [
+       0,
+       3
+      ]
+     ],
+     "quantidadeSimultaneaMax": 12,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0,
+      0,
+      0
+     ],
+     "escalaMax_m": [
+      0.2,
+      0.2,
+      0.032
+     ],
+     "nasceEm_m": [
+      -0.008,
+      0.85,
+      -0.517
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 0.995
+     },
+     "terminaEm_m": [
+      -0.125,
+      0.967,
+      -0.425
+     ],
+     "regiaoMin_m": [
+      -0.85,
+      0.45,
+      -0.77
+     ],
+     "regiaoMax_m": [
+      0.85,
+      1.3,
+      -0.15
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "star",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFFFFF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 3,
+     "duracao_s": 3,
+     "intervalos_s": [
+      [
+       0,
+       3
+      ]
+     ],
+     "quantidadeSimultaneaMax": 6,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0,
+      0,
+      0
+     ],
+     "escalaMax_m": [
+      0.05,
+      0.05,
+      0.05
+     ],
+     "nasceEm_m": [
+      -0.008,
+      0.85,
+      -0.517
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 0.995
+     },
+     "terminaEm_m": [
+      -0.125,
+      0.967,
+      -0.425
+     ],
+     "regiaoMin_m": [
+      -0.85,
+      0.45,
+      -0.77
+     ],
+     "regiaoMax_m": [
+      0.85,
+      1.3,
+      -0.15
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFE38A",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 3,
+     "duracao_s": 3,
+     "intervalos_s": [
+      [
+       0,
+       3
+      ]
+     ],
+     "quantidadeSimultaneaMax": 6,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.025,
+      0.025,
+      0.025
+     ],
+     "escalaMax_m": [
+      0.025,
+      0.025,
+      0.025
+     ],
+     "nasceEm_m": [
+      0.043,
+      0.881,
+      -0.026
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 0.882
+     },
+     "terminaEm_m": [
+      0.043,
+      0.881,
+      -0.026
+     ],
+     "regiaoMin_m": [
+      -1.1,
+      0.201,
+      -0.818
+     ],
+     "regiaoMax_m": [
+      1.089,
+      1.599,
+      0.863
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#FFC94A",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 3,
+     "duracao_s": 3,
+     "intervalos_s": [
+      [
+       0,
+       3
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      3,
+      3,
+      3
+     ],
+     "escalaMax_m": [
+      3,
+      3,
+      3
+     ],
+     "nasceEm_m": [
+      0,
+      1.3,
+      -0.8
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.526
+     },
+     "terminaEm_m": [
+      0,
+      1.3,
+      -0.8
+     ],
+     "regiaoMin_m": [
+      0,
+      1.3,
+      -0.8
+     ],
+     "regiaoMax_m": [
+      0,
+      1.3,
+      -0.8
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "Gold_Vein_Hit",
+   "duracao_s": 4.2,
+   "loop": false,
+   "impacto_s": null,
+   "impactoFonte": null,
+   "etapas": [
+    {
+     "nome": "Golpe 1",
+     "inicio_s": 0.2,
+     "fim_s": 1
+    },
+    {
+     "nome": "Golpe 2",
+     "inicio_s": 1,
+     "fim_s": 1.9
+    },
+    {
+     "nome": "Golpe pesado",
+     "inicio_s": 1.9,
+     "fim_s": 3.1
+    },
+    {
+     "nome": "Ouro atraído",
+     "inicio_s": 3.1,
+     "fim_s": 4.2
+    }
+   ],
+   "materiaisAnimados": [
+    {
+     "material": "ouro_bruto",
+     "prop": "intensidade emissiva",
+     "min": 0.35,
+     "max": 4.046,
+     "t0": 0.5666666666666667,
+     "t1": 4
+    }
+   ],
+   "efeitos": [
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#FFD25A",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 4.2,
+     "duracao_s": 4.2,
+     "intervalos_s": [
+      [
+       0,
+       4.2
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      4,
+      4,
+      4
+     ],
+     "escalaMax_m": [
+      4,
+      4,
+      4
+     ],
+     "nasceEm_m": [
+      0,
+      1.1,
+      -0.9
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.421
+     },
+     "terminaEm_m": [
+      0,
+      1.1,
+      -0.9
+     ],
+     "regiaoMin_m": [
+      0,
+      1.1,
+      -0.9
+     ],
+     "regiaoMax_m": [
+      0,
+      1.1,
+      -0.9
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFF4C2",
+     "mistura": "aditiva",
+     "inicio_s": 0.55,
+     "fim_s": 2.583,
+     "duracao_s": 2.033,
+     "intervalos_s": [
+      [
+       0.55,
+       0.783
+      ],
+      [
+       1.4,
+       1.633
+      ],
+      [
+       2.35,
+       2.583
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.15,
+      0.15,
+      0.15
+     ],
+     "escalaMax_m": [
+      2.95,
+      2.95,
+      2.95
+     ],
+     "nasceEm_m": [
+      0,
+      0.75,
+      -0.75
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.061
+     },
+     "terminaEm_m": [
+      0,
+      0.75,
+      -0.75
+     ],
+     "regiaoMin_m": [
+      0,
+      0.75,
+      -0.75
+     ],
+     "regiaoMax_m": [
+      0,
+      0.75,
+      -0.75
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "ring",
+     "forma": "thin",
+     "formaDescricao": "anel fino (raio 1)",
+     "cor": "#FFE38A",
+     "mistura": "aditiva",
+     "inicio_s": 0.55,
+     "fim_s": 2.583,
+     "duracao_s": 2.033,
+     "intervalos_s": [
+      [
+       0.55,
+       0.783
+      ],
+      [
+       1.4,
+       1.633
+      ],
+      [
+       2.35,
+       2.583
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "escalaMax_m": [
+      1.227,
+      1.227,
+      1.227
+     ],
+     "nasceEm_m": [
+      0,
+      0.75,
+      -0.78
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.082
+     },
+     "terminaEm_m": [
+      0,
+      0.75,
+      -0.78
+     ],
+     "regiaoMin_m": [
+      0,
+      0.75,
+      -0.78
+     ],
+     "regiaoMax_m": [
+      0,
+      0.75,
+      -0.78
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "bolt",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#FFF4C2",
+     "mistura": "aditiva",
+     "inicio_s": 0.55,
+     "fim_s": 2.567,
+     "duracao_s": 2.017,
+     "intervalos_s": [
+      [
+       0.55,
+       0.767
+      ],
+      [
+       1.4,
+       1.617
+      ],
+      [
+       2.35,
+       2.567
+      ]
+     ],
+     "quantidadeSimultaneaMax": 9,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.03,
+      0.03,
+      0.316
+     ],
+     "escalaMax_m": [
+      0.03,
+      0.03,
+      1.191
+     ],
+     "nasceEm_m": [
+      0,
+      0.75,
+      -0.85
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.134
+     },
+     "terminaEm_m": [
+      0,
+      0.75,
+      -0.85
+     ],
+     "regiaoMin_m": [
+      -1.384,
+      -0.63,
+      -0.85
+     ],
+     "regiaoMax_m": [
+      1.383,
+      2.123,
+      -0.85
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "chunk",
+     "forma": "chunk",
+     "formaDescricao": "fragmento (dodecaedro)",
+     "cor": "#5A4E46",
+     "mistura": "normal",
+     "inicio_s": 0.55,
+     "fim_s": 3.183,
+     "duracao_s": 2.633,
+     "intervalos_s": [
+      [
+       0.55,
+       2.2
+      ],
+      [
+       2.35,
+       3.183
+      ]
+     ],
+     "quantidadeSimultaneaMax": 10,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.067,
+      0.067,
+      0.067
+     ],
+     "escalaMax_m": [
+      0.086,
+      0.086,
+      0.086
+     ],
+     "nasceEm_m": [
+      0,
+      0.7,
+      -0.7
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 0.99
+     },
+     "terminaEm_m": [
+      0.441,
+      0.094,
+      -1.916
+     ],
+     "regiaoMin_m": [
+      -1.292,
+      0.042,
+      -1.916
+     ],
+     "regiaoMax_m": [
+      1.293,
+      1.422,
+      -0.7
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "+12 Ouro",
+     "inicio_s": 0.55,
+     "fim_s": 2.283,
+     "duracao_s": 1.733,
+     "intervalos_s": [
+      [
+       0.55,
+       2.283
+      ]
+     ],
+     "quantidadeSimultaneaMax": 2,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0.4,
+      1.75,
+      -0.6
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.893
+     },
+     "terminaEm_m": [
+      0,
+      2.35,
+      -0.6
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      -0.6
+     ],
+     "regiaoMax_m": [
+      0.4,
+      2.35,
+      -0.6
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "coin",
+     "forma": "coin",
+     "formaDescricao": "moeda (raio 1)",
+     "cor": "#F4C430",
+     "mistura": "normal",
+     "inicio_s": 0.567,
+     "fim_s": 4.1,
+     "duracao_s": 3.533,
+     "intervalos_s": [
+      [
+       0.567,
+       4.1
+      ]
+     ],
+     "quantidadeSimultaneaMax": 32,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.038,
+      0.038,
+      0.038
+     ],
+     "escalaMax_m": [
+      0.075,
+      0.075,
+      0.075
+     ],
+     "nasceEm_m": [
+      0.007,
+      0.93,
+      -0.509
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.061
+     },
+     "terminaEm_m": [
+      0.109,
+      1.126,
+      -1.42
+     ],
+     "regiaoMin_m": [
+      -2.795,
+      0.03,
+      -2.598
+     ],
+     "regiaoMax_m": [
+      2.396,
+      2.455,
+      1.158
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFE38A",
+     "mistura": "aditiva",
+     "inicio_s": 0.567,
+     "fim_s": 2.933,
+     "duracao_s": 2.367,
+     "intervalos_s": [
+      [
+       0.567,
+       1.1
+      ],
+      [
+       1.417,
+       1.983
+      ],
+      [
+       2.367,
+       2.933
+      ]
+     ],
+     "quantidadeSimultaneaMax": 18,
+     "opacidadeMax": 0.349,
+     "escalaMin_m": [
+      0.098,
+      0.098,
+      0.098
+     ],
+     "escalaMax_m": [
+      0.098,
+      0.098,
+      0.098
+     ],
+     "nasceEm_m": [
+      0.007,
+      0.93,
+      -0.509
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.061
+     },
+     "terminaEm_m": [
+      0.162,
+      1.989,
+      -1.154
+     ],
+     "regiaoMin_m": [
+      -1.147,
+      0.903,
+      -1.355
+     ],
+     "regiaoMax_m": [
+      1.068,
+      2.434,
+      0.236
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "+40 Ouro",
+     "inicio_s": 2.35,
+     "fim_s": 3.233,
+     "duracao_s": 0.883,
+     "intervalos_s": [
+      [
+       2.35,
+       3.233
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      -0.4,
+      1.75,
+      -0.6
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.893
+     },
+     "terminaEm_m": [
+      -0.4,
+      2.35,
+      -0.6
+     ],
+     "regiaoMin_m": [
+      -0.4,
+      1.75,
+      -0.6
+     ],
+     "regiaoMax_m": [
+      -0.4,
+      2.35,
+      -0.6
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "ring",
+     "forma": "ring",
+     "formaDescricao": "anel plano (raio externo 1, interno 0,8)",
+     "cor": "#FFD45A",
+     "mistura": "aditiva",
+     "inicio_s": 2.35,
+     "fim_s": 4.2,
+     "duracao_s": 1.85,
+     "intervalos_s": [
+      [
+       2.35,
+       3.05
+      ],
+      [
+       3.617,
+       4.2
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "escalaMax_m": [
+      3.8,
+      3.8,
+      3.8
+     ],
+     "nasceEm_m": [
+      0,
+      0.03,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 0.03
+     },
+     "terminaEm_m": [
+      0,
+      0.03,
+      -1.35
+     ],
+     "regiaoMin_m": [
+      0,
+      0.03,
+      -1.35
+     ],
+     "regiaoMax_m": [
+      0,
+      0.03,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#8A7B6E",
+     "mistura": "normal",
+     "inicio_s": 2.35,
+     "fim_s": 3.05,
+     "duracao_s": 0.7,
+     "intervalos_s": [
+      [
+       2.35,
+       3.05
+      ]
+     ],
+     "quantidadeSimultaneaMax": 10,
+     "opacidadeMax": 0.45,
+     "escalaMin_m": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "escalaMax_m": [
+      0.544,
+      0.544,
+      0.544
+     ],
+     "nasceEm_m": [
+      0,
+      0.15,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 0.15
+     },
+     "terminaEm_m": [
+      0.169,
+      0.394,
+      -0.124
+     ],
+     "regiaoMin_m": [
+      -1.975,
+      0.15,
+      -2.106
+     ],
+     "regiaoMax_m": [
+      2.02,
+      0.445,
+      1.99
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFD45A",
+     "mistura": "aditiva",
+     "inicio_s": 3.217,
+     "fim_s": 4.1,
+     "duracao_s": 0.883,
+     "intervalos_s": [
+      [
+       3.217,
+       4.1
+      ]
+     ],
+     "quantidadeSimultaneaMax": 31,
+     "opacidadeMax": 0.596,
+     "escalaMin_m": [
+      0.09,
+      0.09,
+      0.09
+     ],
+     "escalaMax_m": [
+      0.09,
+      0.09,
+      0.09
+     ],
+     "nasceEm_m": [
+      -1.364,
+      0.111,
+      -0.46
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 1.444
+     },
+     "terminaEm_m": [
+      0.109,
+      1.126,
+      -1.42
+     ],
+     "regiaoMin_m": [
+      -2.795,
+      0.046,
+      -2.598
+     ],
+     "regiaoMax_m": [
+      2.396,
+      1.577,
+      1.158
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "Total +64 Ouro",
+     "inicio_s": 3.617,
+     "fim_s": 4.183,
+     "duracao_s": 0.567,
+     "intervalos_s": [
+      [
+       3.617,
+       4.183
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      2.35,
+      -1.35
+     ],
+     "nascePertoDe": {
+      "osso": "Rocha",
+      "distancia_m": 2.71
+     },
+     "terminaEm_m": [
+      0,
+      2.35,
+      -1.35
+     ],
+     "regiaoMin_m": [
+      0,
+      2.35,
+      -1.35
+     ],
+     "regiaoMax_m": [
+      0,
+      2.35,
+      -1.35
+     ]
+    }
+   ]
+  }
+ ]
+}

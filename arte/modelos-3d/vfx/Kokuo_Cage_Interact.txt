@@ -1,0 +1,49 @@
+FICHA DE VFX — Kokuo_Cage · Interact (Interact (ativação))
+Duração: 3.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–0.60 s  Jogador pressiona E
+  0.60–3.00 s  Energia intensifica
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (5)
+01. esfera (raio 1) · tipo: sph
+    cor: #E8EEF5 · mistura normal · opacidade máx. 0.4
+    tamanho: de (0.18, 0.18, 0.18) até (0.68, 0.68, 0.68) m · até 14 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.14, 1.37, -0.23) (perto do osso Mandibula, a 0.14 m) → vai para (0.12, 1.31, 0.31)
+    região ocupada: de (-1.90, 0.25, -1.59) a (1.44, 2.85, 1.50)
+02. esfera (raio 1) · tipo: sph
+    cor: #FFFFFF · mistura normal · opacidade máx. 0.35
+    tamanho: de (0.15, 0.15, 0.15) até (0.50, 0.50, 0.50) m · até 5 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.00, 3.32, -0.24) (perto do osso Pinaculo_Gema, a 0.40 m) → vai para (-0.13, 3.49, -0.10)
+    região ocupada: de (-0.29, 2.90, -0.29) a (0.18, 4.10, 0.04)
+03. esfera (raio 1) · tipo: sph
+    cor: #C9D4E2 · mistura aditiva · opacidade máx. 0.23
+    tamanho: de (0.58, 0.58, 0.58) até (0.66, 0.66, 0.66) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+04. anel fino (raio 1) · tipo: ring
+    cor: #C9D4E2 · mistura aditiva · opacidade máx. 0.779
+    tamanho: de (0.30, 0.30, 0.30) até (1.20, 1.20, 1.20) m · até 4 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 0.51, 0.00) (perto do osso Base_Selo_Centro, a 0.08 m) → vai para (0.00, 0.51, 0.00)
+    região ocupada: de (0.00, 0.44, 0.00) a (0.00, 0.53, 0.00)
+05. luz pontual · tipo: light
+    cor: #C9D4E2 · mistura aditiva · opacidade máx. 1
+    tamanho: de (6.00, 6.00, 6.00) até (6.00, 6.00, 6.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runas_chakra: intensidade emissiva de 0.6 a 2.3 entre 0.00 s e 3.00 s
+  material lanterna_luz: intensidade emissiva de 0.85 a 1 entre 0.00 s e 3.00 s
+  material nucleo: intensidade emissiva de 0.9 a 1.609 entre 0.00 s e 3.00 s
+  material Besta_Kokuo_olhos: intensidade emissiva de 0.51 a 1.4 entre 0.00 s e 3.00 s

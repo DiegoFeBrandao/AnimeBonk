@@ -1,0 +1,82 @@
+FICHA DE VFX — Merchant · Idle (Idle)
+Duração: 5.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–3.40 s  Gira a moeda
+  3.40–3.70 s  Pisca
+  3.70–5.00 s  Balança
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (11)
+01. esfera (raio 1) · tipo: sph
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 0.45
+    tamanho: de (0.12, 0.12, 0.12) até (0.25, 0.25, 0.25) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (-0.57, 2.00, -0.15) (perto do osso Lanterna, a 0.28 m) → vai para (-0.62, 2.01, -0.15)
+    região ocupada: de (-0.66, 1.98, -0.21) a (-0.52, 2.04, -0.15)
+02. esfera (raio 1) · tipo: sph
+    cor: #B8FFF0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.02, 0.02, 0.02) até (0.02, 0.02, 0.02) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (-0.57, 2.40, -0.14) (perto do osso Lanterna, a 0.12 m) → vai para (-0.62, 2.30, -0.18)
+    região ocupada: de (-0.85, 1.98, -0.41) a (-0.32, 2.64, 0.05)
+03. luz pontual · tipo: light
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.50, 3.50, 3.50) até (3.50, 3.50, 3.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (-0.57, 2.00, -0.15) (perto do osso Lanterna, a 0.28 m) → vai para (-0.62, 2.01, -0.15)
+    região ocupada: de (-0.66, 1.98, -0.21) a (-0.52, 2.04, -0.15)
+04. moeda (raio 1) · tipo: coin
+    cor: #F4C430 · mistura normal · opacidade máx. 1
+    tamanho: de (0.06, 0.06, 0.06) até (0.06, 0.06, 0.06) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.47, 0.78, -0.28) (perto do osso Right_Shoulder, a 0.39 m) → vai para (0.47, 0.78, -0.28)
+    região ocupada: de (0.47, 0.78, -0.28) a (0.47, 1.23, -0.28)
+05. esfera (raio 1) · tipo: star
+    cor: #FF3B5C · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.00, 0.00, 0.00) até (0.10, 0.10, 0.02) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 2.48 s (dura 2.48 s)
+    nasce em (0.66, 0.30, -1.30) (perto do osso Pocao_Vermelha, a 0.27 m) → vai para (0.66, 0.30, -1.30)
+    região ocupada: de (0.66, 0.30, -1.30) a (0.66, 0.30, -1.30)
+06. esfera (raio 1) · tipo: star
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.00, 0.00, 0.00) até (0.03, 0.03, 0.03) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.22, 0.30, -1.34) (perto do osso Pocao_Azul, a 0.28 m) → vai para (-0.22, 0.30, -1.38)
+    região ocupada: de (-0.66, 0.30, -1.42) a (0.66, 0.30, -1.30)
+07. esfera (raio 1) · tipo: star
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.00, 0.00, 0.00) até (0.10, 0.10, 0.02) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.22, 0.30, -1.42) (perto do osso Pocao_Azul, a 0.27 m) → vai para (0.22, 0.30, -1.42)
+    região ocupada: de (0.22, 0.30, -1.42) a (0.22, 0.30, -1.42)
+08. esfera (raio 1) · tipo: star
+    cor: #E8D9B5 · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.00, 0.00, 0.00) até (0.10, 0.10, 0.02) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s) · aparições: 0.00–1.23, 2.50–5.00
+    nasce em (-0.22, 0.30, -1.30) (perto do osso Pergaminho_Raro, a 0.27 m) → vai para (-0.22, 0.30, -1.30)
+    região ocupada: de (-0.22, 0.30, -1.30) a (-0.22, 0.30, -1.30)
+09. esfera (raio 1) · tipo: sph
+    cor: #FFD86B · mistura aditiva · opacidade máx. 0.35
+    tamanho: de (0.07, 0.07, 0.07) até (0.07, 0.07, 0.07) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 1.52, -0.30) (perto do osso Olho_1, a 0.11 m) → vai para (-0.01, 1.52, -0.30)
+    região ocupada: de (-0.14, 1.51, -0.32) a (0.14, 1.53, -0.28)
+10. luz pontual · tipo: light
+    cor: #FFD86B · mistura aditiva · opacidade máx. 0.4
+    tamanho: de (1.50, 1.50, 1.50) até (1.50, 1.50, 1.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 1.90, -0.60) (perto do osso Olho_1, a 0.50 m) → vai para (0.00, 1.90, -0.60)
+    região ocupada: de (0.00, 1.90, -0.60) a (0.00, 1.90, -0.60)
+11. esfera (raio 1) · tipo: star
+    cor: #B57CFF · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.00, 0.00, 0.00) até (0.10, 0.10, 0.02) m · até 2 ao mesmo tempo
+    tempo: começa em 1.25 s, termina em 5.00 s (dura 3.75 s) · aparições: 1.25–3.73, 5.00–5.00
+    nasce em (-0.66, 0.30, -1.42) (perto do osso Gema_Mistica, a 0.27 m) → vai para (-0.66, 0.30, -1.42)
+    região ocupada: de (-0.66, 0.30, -1.42) a (-0.66, 0.30, -1.42)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material lanterna_chama: intensidade emissiva de 1.15 a 1.6 entre 0.00 s e 5.00 s

@@ -1,0 +1,720 @@
+FICHA DE VFX — Rare_Chakra_Stone · Channel (Canalizar 0 → 100%)
+Duração: 9.00 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.00 s  Entra no centro
+  1.00–7.00 s  Enchendo
+  7.00–7.25 s  Compressão
+  7.25–7.90 s  Explosão
+  7.90–9.00 s  Resíduo
+
+EFEITOS MEDIDOS QUADRO A QUADRO (117)
+01. caixa (1×1×1) · tipo: zig
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 0.85
+    tamanho: de (0.03, 0.03, 0.23) até (0.06, 0.06, 0.68) m · até 20 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.23 s (dura 6.22 s)
+    nasce em (0.00, 1.56, 0.01) (perto do osso Base, a 1.56 m) → vai para (-0.01, 1.71, -0.02)
+    região ocupada: de (-1.42, 1.29, -1.42) a (1.43, 1.94, 1.43)
+02. esfera (raio 1) · tipo: sph
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.65, 0.65, 0.65) m · até 28 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 8.53 s (dura 7.52 s)
+    nasce em (0.04, 1.72, -0.00) (perto do osso Base, a 1.72 m) → vai para (-3.17, 3.18, 2.21)
+    região ocupada: de (-4.06, 1.28, -4.33) a (4.26, 5.33, 3.87)
+03. esfera (raio 1) · tipo: sph
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (3.90, 3.90, 3.90) m · até 42 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 9.00 s (dura 7.98 s)
+    nasce em (-0.00, 1.40, 0.04) (perto do osso Base, a 1.40 m) → vai para (0.14, 1.16, -0.06)
+    região ocupada: de (-3.36, 0.31, -3.53) a (3.13, 4.81, 4.95)
+04. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 0.494
+    tamanho: de (0.28, 1.20, 0.28) até (0.69, 14.00, 0.69) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 8.63 s (dura 7.62 s)
+    nasce em (0.00, 0.28, 0.00) (perto do osso Base, a 0.28 m) → vai para (0.00, 0.30, 0.00)
+    região ocupada: de (0.00, 0.28, 0.00) a (0.00, 0.30, 0.00)
+05. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 0.08
+    tamanho: de (0.62, 0.61, 0.62) até (0.62, 2.60, 0.62) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.23 s (dura 6.22 s)
+    nasce em (0.00, 0.28, 0.00) (perto do osso Base, a 0.28 m) → vai para (0.00, 0.28, 0.00)
+    região ocupada: de (0.00, 0.28, 0.00) a (0.00, 0.28, 0.00)
+06. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 0.993
+    tamanho: de (0.55, 0.55, 0.55) até (6.00, 6.00, 6.00) m · até 2 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 8.40 s (dura 7.38 s)
+    nasce em (0.00, 0.30, 0.00) (perto do osso Base, a 0.30 m) → vai para (0.00, 0.40, 0.00)
+    região ocupada: de (0.00, 0.30, 0.00) a (0.00, 0.40, 0.00)
+07. anel fino (raio 1) · tipo: ring
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 0.4
+    tamanho: de (0.61, 0.61, 0.61) até (1.60, 1.60, 1.60) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.23 s (dura 6.22 s)
+    nasce em (0.00, 0.30, 0.00) (perto do osso Base, a 0.30 m) → vai para (0.00, 0.30, 0.00)
+    região ocupada: de (0.00, 0.30, 0.00) a (0.00, 0.30, 0.00)
+08. caixa (1×1×1) · tipo: bolt
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.04, 0.04, 1.62) até (0.10, 0.10, 1.92) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.23 s (dura 6.22 s)
+    nasce em (0.00, 2.24, 0.00) (perto do osso Cristal_Mestre, a 1.30 m) → vai para (0.00, 2.39, 0.00)
+    região ocupada: de (0.00, 2.24, 0.00) a (0.00, 2.39, 0.00)
+09. texto flutuante (BillboardGui) · tipo: label · texto: "0%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 1.05 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.91 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+10. luz pontual · tipo: light
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 7.23 s (dura 6.22 s)
+    nasce em (0.00, 1.28, 0.00) (perto do osso Base, a 1.28 m) → vai para (0.00, 1.58, 0.00)
+    região ocupada: de (0.00, 1.28, 0.00) a (0.00, 1.58, 0.00)
+11. texto flutuante (BillboardGui) · tipo: label · texto: "1%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.07 s, termina em 1.12 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.91 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+12. caixa (1×1×1) · tipo: box
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.13, 0.02, 0.07) até (0.13, 0.02, 0.07) m · até 1 ao mesmo tempo
+    tempo: começa em 1.13 s, termina em 7.23 s (dura 6.10 s)
+    nasce em (0.00, 0.29, -1.11) (perto do osso Base, a 1.15 m) → vai para (0.15, 0.29, -1.10)
+    região ocupada: de (-1.11, 0.29, -1.11) a (1.11, 0.29, 1.11)
+13. texto flutuante (BillboardGui) · tipo: label · texto: "2%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.13 s, termina em 1.17 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+14. texto flutuante (BillboardGui) · tipo: label · texto: "3%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.18 s, termina em 1.23 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+15. caixa (1×1×1) · tipo: box
+    cor: #3D8BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.13, 0.02, 0.07) até (0.13, 0.02, 0.07) m · até 48 ao mesmo tempo
+    tempo: começa em 1.25 s, termina em 8.38 s (dura 7.13 s)
+    nasce em (0.00, 0.29, -1.11) (perto do osso Base, a 1.15 m) → vai para (0.00, 0.29, 0.00)
+    região ocupada: de (-1.11, 0.29, -1.11) a (1.11, 0.29, 1.11)
+16. texto flutuante (BillboardGui) · tipo: label · texto: "4%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.25 s, termina em 1.28 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+17. texto flutuante (BillboardGui) · tipo: label · texto: "5%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.30 s, termina em 1.35 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+18. texto flutuante (BillboardGui) · tipo: label · texto: "6%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.37 s, termina em 1.42 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+19. texto flutuante (BillboardGui) · tipo: label · texto: "7%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.43 s, termina em 1.47 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+20. texto flutuante (BillboardGui) · tipo: label · texto: "8%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.48 s, termina em 1.53 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+21. texto flutuante (BillboardGui) · tipo: label · texto: "9%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.55 s, termina em 1.58 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+22. texto flutuante (BillboardGui) · tipo: label · texto: "10%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.60 s, termina em 1.65 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+23. texto flutuante (BillboardGui) · tipo: label · texto: "11%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.67 s, termina em 1.72 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.92 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+24. texto flutuante (BillboardGui) · tipo: label · texto: "12%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.73 s, termina em 1.77 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.91 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+25. texto flutuante (BillboardGui) · tipo: label · texto: "13%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.78 s, termina em 1.83 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.91 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+26. texto flutuante (BillboardGui) · tipo: label · texto: "14%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.85 s, termina em 1.88 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.91 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+27. texto flutuante (BillboardGui) · tipo: label · texto: "15%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.90 s, termina em 1.95 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.91 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+28. texto flutuante (BillboardGui) · tipo: label · texto: "16%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.97 s, termina em 2.02 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.90 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+29. texto flutuante (BillboardGui) · tipo: label · texto: "17%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.03 s, termina em 2.07 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.90 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+30. texto flutuante (BillboardGui) · tipo: label · texto: "18%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.08 s, termina em 2.13 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.90 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+31. texto flutuante (BillboardGui) · tipo: label · texto: "19%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.15 s, termina em 2.18 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.89 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+32. texto flutuante (BillboardGui) · tipo: label · texto: "20%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.20 s, termina em 2.25 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.89 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+33. texto flutuante (BillboardGui) · tipo: label · texto: "21%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.27 s, termina em 2.32 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.88 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+34. texto flutuante (BillboardGui) · tipo: label · texto: "22%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.33 s, termina em 2.37 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.87 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+35. texto flutuante (BillboardGui) · tipo: label · texto: "23%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.38 s, termina em 2.43 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.87 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+36. texto flutuante (BillboardGui) · tipo: label · texto: "24%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.45 s, termina em 2.48 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.86 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+37. texto flutuante (BillboardGui) · tipo: label · texto: "25%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.50 s, termina em 2.55 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.86 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+38. texto flutuante (BillboardGui) · tipo: label · texto: "26%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.57 s, termina em 2.62 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.85 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+39. texto flutuante (BillboardGui) · tipo: label · texto: "27%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.63 s, termina em 2.67 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.84 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+40. texto flutuante (BillboardGui) · tipo: label · texto: "28%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.68 s, termina em 2.73 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.84 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+41. texto flutuante (BillboardGui) · tipo: label · texto: "29%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.75 s, termina em 2.78 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.83 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+42. texto flutuante (BillboardGui) · tipo: label · texto: "30%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.80 s, termina em 2.85 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.83 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+43. texto flutuante (BillboardGui) · tipo: label · texto: "31%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.87 s, termina em 2.92 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.82 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+44. texto flutuante (BillboardGui) · tipo: label · texto: "32%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.93 s, termina em 2.97 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.81 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+45. texto flutuante (BillboardGui) · tipo: label · texto: "33%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.98 s, termina em 3.03 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.81 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+46. texto flutuante (BillboardGui) · tipo: label · texto: "34%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.05 s, termina em 3.08 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.80 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+47. texto flutuante (BillboardGui) · tipo: label · texto: "35%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.10 s, termina em 3.15 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.79 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+48. texto flutuante (BillboardGui) · tipo: label · texto: "36%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.17 s, termina em 3.22 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.79 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+49. texto flutuante (BillboardGui) · tipo: label · texto: "37%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.23 s, termina em 3.27 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.78 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+50. texto flutuante (BillboardGui) · tipo: label · texto: "38%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.28 s, termina em 3.33 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.78 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+51. texto flutuante (BillboardGui) · tipo: label · texto: "39%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.35 s, termina em 3.38 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.77 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+52. texto flutuante (BillboardGui) · tipo: label · texto: "40%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.40 s, termina em 3.45 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+53. texto flutuante (BillboardGui) · tipo: label · texto: "41%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.47 s, termina em 3.52 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+54. texto flutuante (BillboardGui) · tipo: label · texto: "42%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.53 s, termina em 3.57 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.75 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+55. texto flutuante (BillboardGui) · tipo: label · texto: "43%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.58 s, termina em 3.63 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.75 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+56. texto flutuante (BillboardGui) · tipo: label · texto: "44%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.65 s, termina em 3.68 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+57. texto flutuante (BillboardGui) · tipo: label · texto: "45%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.70 s, termina em 3.75 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+58. texto flutuante (BillboardGui) · tipo: label · texto: "46%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.77 s, termina em 3.82 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+59. texto flutuante (BillboardGui) · tipo: label · texto: "47%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.83 s, termina em 3.87 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+60. texto flutuante (BillboardGui) · tipo: label · texto: "48%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.88 s, termina em 3.93 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+61. texto flutuante (BillboardGui) · tipo: label · texto: "49%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.95 s, termina em 3.98 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+62. texto flutuante (BillboardGui) · tipo: label · texto: "50%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.00 s, termina em 4.05 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+63. texto flutuante (BillboardGui) · tipo: label · texto: "51%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.07 s, termina em 4.12 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+64. texto flutuante (BillboardGui) · tipo: label · texto: "52%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.13 s, termina em 4.17 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+65. texto flutuante (BillboardGui) · tipo: label · texto: "53%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.18 s, termina em 4.23 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+66. texto flutuante (BillboardGui) · tipo: label · texto: "54%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.25 s, termina em 4.30 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+67. texto flutuante (BillboardGui) · tipo: label · texto: "55%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.32 s, termina em 4.35 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+68. texto flutuante (BillboardGui) · tipo: label · texto: "56%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.37 s, termina em 4.42 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+69. texto flutuante (BillboardGui) · tipo: label · texto: "57%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.43 s, termina em 4.47 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+70. texto flutuante (BillboardGui) · tipo: label · texto: "58%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.48 s, termina em 4.53 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+71. texto flutuante (BillboardGui) · tipo: label · texto: "59%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.55 s, termina em 4.58 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+72. texto flutuante (BillboardGui) · tipo: label · texto: "60%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.60 s, termina em 4.65 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+73. texto flutuante (BillboardGui) · tipo: label · texto: "61%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.67 s, termina em 4.72 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+74. texto flutuante (BillboardGui) · tipo: label · texto: "62%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.73 s, termina em 4.77 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+75. texto flutuante (BillboardGui) · tipo: label · texto: "63%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.78 s, termina em 4.83 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+76. texto flutuante (BillboardGui) · tipo: label · texto: "64%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.85 s, termina em 4.88 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+77. texto flutuante (BillboardGui) · tipo: label · texto: "65%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.90 s, termina em 4.95 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+78. texto flutuante (BillboardGui) · tipo: label · texto: "66%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 4.97 s, termina em 5.02 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.75 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+79. texto flutuante (BillboardGui) · tipo: label · texto: "67%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.03 s, termina em 5.07 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.75 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+80. texto flutuante (BillboardGui) · tipo: label · texto: "68%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.08 s, termina em 5.13 s (dura 0.05 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.63, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.63, 0.00)
+81. texto flutuante (BillboardGui) · tipo: label · texto: "69%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.15 s, termina em 5.18 s (dura 0.03 s)
+    nasce em (0.00, 2.63, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.64, 0.00)
+    região ocupada: de (0.00, 2.63, 0.00) a (0.00, 2.64, 0.00)
+82. texto flutuante (BillboardGui) · tipo: label · texto: "70%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.20 s, termina em 5.25 s (dura 0.05 s)
+    nasce em (0.00, 2.64, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.64, 0.00)
+    região ocupada: de (0.00, 2.64, 0.00) a (0.00, 2.64, 0.00)
+83. texto flutuante (BillboardGui) · tipo: label · texto: "71%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.27 s, termina em 5.32 s (dura 0.05 s)
+    nasce em (0.00, 2.65, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.65, 0.00)
+    região ocupada: de (0.00, 2.65, 0.00) a (0.00, 2.65, 0.00)
+84. texto flutuante (BillboardGui) · tipo: label · texto: "72%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.33 s, termina em 5.37 s (dura 0.03 s)
+    nasce em (0.00, 2.65, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.66, 0.00)
+    região ocupada: de (0.00, 2.65, 0.00) a (0.00, 2.66, 0.00)
+85. texto flutuante (BillboardGui) · tipo: label · texto: "73%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.38 s, termina em 5.43 s (dura 0.05 s)
+    nasce em (0.00, 2.66, 0.00) (perto do osso Cristal_Mestre, a 0.76 m) → vai para (0.00, 2.67, 0.00)
+    região ocupada: de (0.00, 2.66, 0.00) a (0.00, 2.67, 0.00)
+86. texto flutuante (BillboardGui) · tipo: label · texto: "74%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.45 s, termina em 5.48 s (dura 0.03 s)
+    nasce em (0.00, 2.67, 0.00) (perto do osso Cristal_Mestre, a 0.75 m) → vai para (0.00, 2.67, 0.00)
+    região ocupada: de (0.00, 2.67, 0.00) a (0.00, 2.67, 0.00)
+87. texto flutuante (BillboardGui) · tipo: label · texto: "75%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.50 s, termina em 5.55 s (dura 0.05 s)
+    nasce em (0.00, 2.68, 0.00) (perto do osso Cristal_Mestre, a 0.75 m) → vai para (0.00, 2.69, 0.00)
+    região ocupada: de (0.00, 2.68, 0.00) a (0.00, 2.69, 0.00)
+88. texto flutuante (BillboardGui) · tipo: label · texto: "76%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.57 s, termina em 5.62 s (dura 0.05 s)
+    nasce em (0.00, 2.69, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.70, 0.00)
+    região ocupada: de (0.00, 2.69, 0.00) a (0.00, 2.70, 0.00)
+89. texto flutuante (BillboardGui) · tipo: label · texto: "77%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.63 s, termina em 5.67 s (dura 0.03 s)
+    nasce em (0.00, 2.70, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.71, 0.00)
+    região ocupada: de (0.00, 2.70, 0.00) a (0.00, 2.71, 0.00)
+90. texto flutuante (BillboardGui) · tipo: label · texto: "78%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.68 s, termina em 5.73 s (dura 0.05 s)
+    nasce em (0.00, 2.71, 0.00) (perto do osso Cristal_Mestre, a 0.74 m) → vai para (0.00, 2.72, 0.00)
+    região ocupada: de (0.00, 2.71, 0.00) a (0.00, 2.72, 0.00)
+91. texto flutuante (BillboardGui) · tipo: label · texto: "79%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.75 s, termina em 5.78 s (dura 0.03 s)
+    nasce em (0.00, 2.73, 0.00) (perto do osso Cristal_Mestre, a 0.73 m) → vai para (0.00, 2.73, 0.00)
+    região ocupada: de (0.00, 2.73, 0.00) a (0.00, 2.73, 0.00)
+92. texto flutuante (BillboardGui) · tipo: label · texto: "80%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.80 s, termina em 5.85 s (dura 0.05 s)
+    nasce em (0.00, 2.74, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.75, 0.00)
+    região ocupada: de (0.00, 2.74, 0.00) a (0.00, 2.75, 0.00)
+93. texto flutuante (BillboardGui) · tipo: label · texto: "81%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.87 s, termina em 5.92 s (dura 0.05 s)
+    nasce em (0.00, 2.75, 0.00) (perto do osso Cristal_Mestre, a 0.72 m) → vai para (0.00, 2.76, 0.00)
+    região ocupada: de (0.00, 2.75, 0.00) a (0.00, 2.76, 0.00)
+94. texto flutuante (BillboardGui) · tipo: label · texto: "82%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.93 s, termina em 5.97 s (dura 0.03 s)
+    nasce em (0.00, 2.77, 0.00) (perto do osso Cristal_Mestre, a 0.71 m) → vai para (0.00, 2.77, 0.00)
+    região ocupada: de (0.00, 2.77, 0.00) a (0.00, 2.77, 0.00)
+95. texto flutuante (BillboardGui) · tipo: label · texto: "83%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.98 s, termina em 6.03 s (dura 0.05 s)
+    nasce em (0.00, 2.78, 0.00) (perto do osso Cristal_Mestre, a 0.70 m) → vai para (0.00, 2.79, 0.00)
+    região ocupada: de (0.00, 2.78, 0.00) a (0.00, 2.79, 0.00)
+96. texto flutuante (BillboardGui) · tipo: label · texto: "84%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.05 s, termina em 6.08 s (dura 0.03 s)
+    nasce em (0.00, 2.79, 0.00) (perto do osso Cristal_Mestre, a 0.69 m) → vai para (0.00, 2.80, 0.00)
+    região ocupada: de (0.00, 2.79, 0.00) a (0.00, 2.80, 0.00)
+97. texto flutuante (BillboardGui) · tipo: label · texto: "85%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.10 s, termina em 6.15 s (dura 0.05 s)
+    nasce em (0.00, 2.80, 0.00) (perto do osso Cristal_Mestre, a 0.69 m) → vai para (0.00, 2.81, 0.00)
+    região ocupada: de (0.00, 2.80, 0.00) a (0.00, 2.81, 0.00)
+98. texto flutuante (BillboardGui) · tipo: label · texto: "86%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.17 s, termina em 6.22 s (dura 0.05 s)
+    nasce em (0.00, 2.82, 0.00) (perto do osso Cristal_Mestre, a 0.68 m) → vai para (0.00, 2.83, 0.00)
+    região ocupada: de (0.00, 2.82, 0.00) a (0.00, 2.83, 0.00)
+99. texto flutuante (BillboardGui) · tipo: label · texto: "87%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.23 s, termina em 6.27 s (dura 0.03 s)
+    nasce em (0.00, 2.83, 0.00) (perto do osso Cristal_Mestre, a 0.67 m) → vai para (0.00, 2.84, 0.00)
+    região ocupada: de (0.00, 2.83, 0.00) a (0.00, 2.84, 0.00)
+100. texto flutuante (BillboardGui) · tipo: label · texto: "88%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.28 s, termina em 6.33 s (dura 0.05 s)
+    nasce em (0.00, 2.84, 0.00) (perto do osso Cristal_Mestre, a 0.67 m) → vai para (0.00, 2.85, 0.00)
+    região ocupada: de (0.00, 2.84, 0.00) a (0.00, 2.85, 0.00)
+101. texto flutuante (BillboardGui) · tipo: label · texto: "89%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.35 s, termina em 6.38 s (dura 0.03 s)
+    nasce em (0.00, 2.86, 0.00) (perto do osso Cristal_Mestre, a 0.66 m) → vai para (0.00, 2.86, 0.00)
+    região ocupada: de (0.00, 2.86, 0.00) a (0.00, 2.86, 0.00)
+102. texto flutuante (BillboardGui) · tipo: label · texto: "90%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.40 s, termina em 6.45 s (dura 0.05 s)
+    nasce em (0.00, 2.87, 0.00) (perto do osso Cristal_Mestre, a 0.65 m) → vai para (0.00, 2.87, 0.00)
+    região ocupada: de (0.00, 2.87, 0.00) a (0.00, 2.87, 0.00)
+103. texto flutuante (BillboardGui) · tipo: label · texto: "91%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.47 s, termina em 6.52 s (dura 0.05 s)
+    nasce em (0.00, 2.88, 0.00) (perto do osso Cristal_Mestre, a 0.65 m) → vai para (0.00, 2.89, 0.00)
+    região ocupada: de (0.00, 2.88, 0.00) a (0.00, 2.89, 0.00)
+104. texto flutuante (BillboardGui) · tipo: label · texto: "92%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.53 s, termina em 6.57 s (dura 0.03 s)
+    nasce em (0.00, 2.89, 0.00) (perto do osso Cristal_Mestre, a 0.64 m) → vai para (0.00, 2.89, 0.00)
+    região ocupada: de (0.00, 2.89, 0.00) a (0.00, 2.89, 0.00)
+105. texto flutuante (BillboardGui) · tipo: label · texto: "93%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.58 s, termina em 6.63 s (dura 0.05 s)
+    nasce em (0.00, 2.90, 0.00) (perto do osso Cristal_Mestre, a 0.64 m) → vai para (0.00, 2.90, 0.00)
+    região ocupada: de (0.00, 2.90, 0.00) a (0.00, 2.90, 0.00)
+106. texto flutuante (BillboardGui) · tipo: label · texto: "94%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.65 s, termina em 6.68 s (dura 0.03 s)
+    nasce em (0.00, 2.91, 0.00) (perto do osso Cristal_Mestre, a 0.63 m) → vai para (0.00, 2.91, 0.00)
+    região ocupada: de (0.00, 2.91, 0.00) a (0.00, 2.91, 0.00)
+107. texto flutuante (BillboardGui) · tipo: label · texto: "95%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.70 s, termina em 6.75 s (dura 0.05 s)
+    nasce em (0.00, 2.91, 0.00) (perto do osso Cristal_Mestre, a 0.63 m) → vai para (0.00, 2.92, 0.00)
+    região ocupada: de (0.00, 2.91, 0.00) a (0.00, 2.92, 0.00)
+108. texto flutuante (BillboardGui) · tipo: label · texto: "96%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.77 s, termina em 6.82 s (dura 0.05 s)
+    nasce em (0.00, 2.92, 0.00) (perto do osso Cristal_Mestre, a 0.62 m) → vai para (0.00, 2.92, 0.00)
+    região ocupada: de (0.00, 2.92, 0.00) a (0.00, 2.92, 0.00)
+109. texto flutuante (BillboardGui) · tipo: label · texto: "97%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.83 s, termina em 6.87 s (dura 0.03 s)
+    nasce em (0.00, 2.92, 0.00) (perto do osso Cristal_Mestre, a 0.62 m) → vai para (0.00, 2.93, 0.00)
+    região ocupada: de (0.00, 2.92, 0.00) a (0.00, 2.93, 0.00)
+110. texto flutuante (BillboardGui) · tipo: label · texto: "98%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.88 s, termina em 6.93 s (dura 0.05 s)
+    nasce em (0.00, 2.93, 0.00) (perto do osso Cristal_Mestre, a 0.62 m) → vai para (0.00, 2.93, 0.00)
+    região ocupada: de (0.00, 2.93, 0.00) a (0.00, 2.93, 0.00)
+111. texto flutuante (BillboardGui) · tipo: label · texto: "99%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 6.95 s, termina em 6.98 s (dura 0.03 s)
+    nasce em (0.00, 2.93, 0.00) (perto do osso Cristal_Mestre, a 0.62 m) → vai para (0.00, 2.93, 0.00)
+    região ocupada: de (0.00, 2.93, 0.00) a (0.00, 2.93, 0.00)
+112. texto flutuante (BillboardGui) · tipo: label · texto: "100%"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 7.00 s, termina em 7.63 s (dura 0.63 s)
+    nasce em (0.00, 2.93, 0.00) (perto do osso Cristal_Mestre, a 0.62 m) → vai para (0.00, 2.92, 0.00)
+    região ocupada: de (0.00, 2.92, 0.00) a (0.00, 2.93, 0.00)
+113. esfera (raio 1) · tipo: sph
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 0.875
+    tamanho: de (0.48, 0.48, 0.48) até (2.50, 2.50, 2.50) m · até 1 ao mesmo tempo
+    tempo: começa em 7.27 s, termina em 7.85 s (dura 0.58 s)
+    nasce em (0.00, 1.58, 0.00) (perto do osso Base, a 1.58 m) → vai para (0.00, 1.50, 0.00)
+    região ocupada: de (0.00, 1.50, 0.00) a (0.00, 1.58, 0.00)
+114. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 0.593
+    tamanho: de (0.00, 15.00, 0.00) até (0.32, 15.00, 0.32) m · até 1 ao mesmo tempo
+    tempo: começa em 7.27 s, termina em 8.63 s (dura 1.37 s)
+    nasce em (0.00, 0.30, 0.00) (perto do osso Base, a 0.30 m) → vai para (0.00, 0.30, 0.00)
+    região ocupada: de (0.00, 0.30, 0.00) a (0.00, 0.30, 0.00)
+115. luz pontual · tipo: light
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (9.00, 9.00, 9.00) até (9.00, 9.00, 9.00) m · até 1 ao mesmo tempo
+    tempo: começa em 7.27 s, termina em 9.00 s (dura 1.73 s)
+    nasce em (0.00, 1.58, 0.00) (perto do osso Base, a 1.58 m) → vai para (0.00, 1.28, 0.00)
+    região ocupada: de (0.00, 1.28, 0.00) a (0.00, 1.58, 0.00)
+116. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #A9D2FF · mistura aditiva · opacidade máx. 0.985
+    tamanho: de (0.70, 0.70, 0.70) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 7.38 s, termina em 8.27 s (dura 0.88 s)
+    nasce em (0.00, 0.35, 0.00) (perto do osso Base, a 0.35 m) → vai para (0.00, 0.35, 0.00)
+    região ocupada: de (0.00, 0.35, 0.00) a (0.00, 0.35, 0.00)
+117. texto flutuante (BillboardGui) · tipo: label · texto: "+3 Chakra"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 7.57 s, termina em 8.98 s (dura 1.42 s)
+    nasce em (0.00, 3.00, 0.00) (perto do osso Cristal_Mestre, a 0.54 m) → vai para (0.00, 3.08, 0.00)
+    região ocupada: de (0.00, 3.00, 0.00) a (0.00, 3.15, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runa_anel: intensidade emissiva de 0.3 a 5.354 entre 1.03 s e 9.00 s
+  material veio: intensidade emissiva de 0.2 a 1.7 entre 1.03 s e 7.23 s
+  material cristal_chakra: intensidade emissiva de 0.5 a 3 entre 1.03 s e 7.23 s

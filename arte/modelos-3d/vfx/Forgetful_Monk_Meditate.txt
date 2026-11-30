@@ -1,0 +1,52 @@
+FICHA DE VFX — Forgetful_Monk · Meditate (Meditar (levitar))
+Duração: 6.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–3.00 s  Inspira
+  3.00–6.00 s  Expira
+
+EFEITOS MEDIDOS QUADRO A QUADRO (7)
+01. esfera (raio 1) · tipo: sph
+    cor: #FFE6A8 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.04, 0.04, 0.04) até (0.04, 0.04, 0.04) m · até 8 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 0.86, 0.00) (perto do osso RootJoint, a 0.01 m) → vai para (0.00, 0.85, 0.00)
+    região ocupada: de (-0.75, 0.68, -0.75) a (0.75, 1.02, 0.75)
+02. esfera (raio 1) · tipo: sph
+    cor: #FFC24A · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.09, 0.09, 0.09) até (0.09, 0.09, 0.09) m · até 8 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 0.86, 0.00) (perto do osso RootJoint, a 0.01 m) → vai para (0.00, 0.85, 0.00)
+    região ocupada: de (-0.75, 0.68, -0.75) a (0.75, 1.02, 0.75)
+03. esfera (raio 1) · tipo: ell
+    cor: #FFD27A · mistura aditiva · opacidade máx. 0.4
+    tamanho: de (0.08, 0.03, 0.25) até (0.08, 0.03, 0.25) m · até 8 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 0.35, 0.00) (perto do osso Personagem, a 0.05 m) → vai para (0.00, 0.35, 0.00)
+    região ocupada: de (-0.32, 0.28, -0.32) a (0.32, 0.42, 0.32)
+04. anel fino (raio 1) · tipo: ring
+    cor: #FFD27A · mistura aditiva · opacidade máx. 0.5
+    tamanho: de (0.40, 0.40, 0.40) até (1.99, 1.99, 1.99) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 0.02, 0.00) (perto do osso Personagem, a 0.38 m) → vai para (0.00, 0.02, 0.00)
+    região ocupada: de (0.00, 0.02, 0.00) a (0.00, 0.02, 0.00)
+05. cilindro aberto (raio 1, altura 1) · tipo: tube
+    cor: #FFD27A · mistura aditiva · opacidade máx. 0.05
+    tamanho: de (0.55, 1.60, 0.55) até (0.55, 1.60, 0.55) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 0.00, 0.00) (perto do osso Personagem, a 0.40 m) → vai para (0.00, 0.00, 0.00)
+    região ocupada: de (0.00, 0.00, 0.00) a (0.00, 0.00, 0.00)
+06. luz pontual · tipo: light
+    cor: #FFC24A · mistura aditiva · opacidade máx. 1
+    tamanho: de (4.00, 4.00, 4.00) até (4.00, 4.00, 4.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (0.00, 1.00, -0.60) (perto do osso Colar_Contas, a 0.44 m) → vai para (0.00, 1.00, -0.60)
+    região ocupada: de (0.00, 1.00, -0.60) a (0.00, 1.00, -0.60)
+07. texto flutuante (BillboardGui) · tipo: label · texto: "Ommm…"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.02 s, termina em 3.38 s (dura 2.37 s)
+    nasce em (-0.60, 2.00, 0.00) (perto do osso Sobrancelha_1_2, a 0.77 m) → vai para (-0.60, 2.00, 0.00)
+    região ocupada: de (-0.60, 2.00, 0.00) a (-0.60, 2.00, 0.00)

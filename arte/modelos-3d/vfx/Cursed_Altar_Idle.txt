@@ -1,0 +1,67 @@
+FICHA DE VFX — Cursed_Altar · Idle (Idle)
+Duração: 5.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–5.00 s  Orbe pulsando + névoa
+
+EFEITOS MEDIDOS QUADRO A QUADRO (9)
+01. esfera (raio 1) · tipo: sph
+    cor: #FF2D4F · mistura aditiva · opacidade máx. 0.4
+    tamanho: de (0.32, 0.32, 0.32) até (0.60, 0.60, 0.60) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 2.10, 0.00) (perto do osso Orbe, a 0.00 m) → vai para (0.00, 2.17, 0.00)
+    região ocupada: de (0.00, 2.00, 0.00) a (0.00, 2.20, 0.00)
+02. esfera (raio 1) · tipo: sph
+    cor: #9B3BFF · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.22, 0.22, 0.22) até (0.22, 0.22, 0.22) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 2.10, 0.00) (perto do osso Orbe, a 0.00 m) → vai para (0.00, 2.17, 0.00)
+    região ocupada: de (0.00, 2.00, 0.00) a (0.00, 2.20, 0.00)
+03. esfera (raio 1) · tipo: sph
+    cor: #FF8AA0 · mistura aditiva · opacidade máx. 0.999
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 10 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (-0.10, 2.12, 0.17) (perto do osso Orbe, a 0.19 m) → vai para (-0.13, 2.18, -0.01)
+    região ocupada: de (-0.44, 1.94, -0.55) a (0.54, 2.31, 0.54)
+04. esfera (raio 1) · tipo: ell
+    cor: #FFB35A · mistura aditiva · opacidade máx. 0.95
+    tamanho: de (0.04, 0.06, 0.04) até (0.04, 0.08, 0.04) m · até 5 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.08, 1.65, 0.08) (perto do osso Orbe, a 0.46 m) → vai para (0.08, 1.65, 0.08)
+    região ocupada: de (-0.78, 1.56, -0.42) a (0.78, 1.73, 0.42)
+05. esfera (raio 1) · tipo: ell
+    cor: #FF2D4F · mistura aditiva · opacidade máx. 0.45
+    tamanho: de (0.07, 0.09, 0.07) até (0.07, 0.13, 0.07) m · até 5 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.08, 1.66, 0.08) (perto do osso Orbe, a 0.46 m) → vai para (0.08, 1.66, 0.08)
+    região ocupada: de (-0.78, 1.57, -0.42) a (0.78, 1.74, 0.42)
+06. esfera (raio 1) · tipo: sph
+    cor: #2A0A1E · mistura normal · opacidade máx. 0.45
+    tamanho: de (0.12, 0.12, 0.12) até (0.42, 0.42, 0.42) m · até 16 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (-0.37, 0.65, -0.59) (perto do osso Base, a 0.95 m) → vai para (-0.40, 0.80, -0.65)
+    região ocupada: de (-1.86, 0.20, -1.46) a (1.86, 1.25, 1.46)
+07. anel fino (raio 1) · tipo: ring
+    cor: #FF2D4F · mistura aditiva · opacidade máx. 0.55
+    tamanho: de (1.38, 1.38, 1.38) até (1.38, 1.38, 1.38) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 0.42, 0.00) (perto do osso Base, a 0.42 m) → vai para (0.00, 0.42, 0.00)
+    região ocupada: de (0.00, 0.42, 0.00) a (0.00, 0.42, 0.00)
+08. caixa (1×1×1) · tipo: box
+    cor: #FF2D4F · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.16, 0.01, 0.05) até (0.16, 0.01, 0.05) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 0.03, 0.00) (perto do osso Base, a 0.03 m) → vai para (0.00, 0.03, 0.00)
+    região ocupada: de (-1.60, 0.03, -1.60) a (1.60, 0.03, 1.60)
+09. luz pontual · tipo: light
+    cor: #FF2D4F · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 5.00 s (dura 5.00 s)
+    nasce em (0.00, 1.90, -0.30) (perto do osso Fragmento_1, a 0.32 m) → vai para (0.00, 1.90, -0.30)
+    região ocupada: de (0.00, 1.90, -0.30) a (0.00, 1.90, -0.30)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runa_altar: intensidade emissiva de 0.4 a 1.2 entre 0.00 s e 5.00 s
+  material olho_cranio: intensidade emissiva de 0.5 a 2 entre 0.00 s e 5.00 s

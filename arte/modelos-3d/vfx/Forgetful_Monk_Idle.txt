@@ -1,0 +1,30 @@
+FICHA DE VFX — Forgetful_Monk · Idle (Idle)
+Duração: 6.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.00 s  Respira
+  2.00–4.20 s  Olha ao redor
+  4.20–5.00 s  Bate o cajado
+  5.00–6.00 s  Respira
+
+EFEITOS MEDIDOS QUADRO A QUADRO (3)
+01. esfera (raio 1) · tipo: sph
+    cor: #FFD27A · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (0.02, 0.02, 0.02) até (0.02, 0.02, 0.02) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 6.00 s (dura 6.00 s)
+    nasce em (-0.49, 1.33, 0.21) (perto do osso Left_Shoulder, a 0.35 m) → vai para (-0.49, 1.33, 0.21)
+    região ocupada: de (-0.60, 0.30, -0.11) a (-0.35, 1.90, 0.41)
+02. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #D8C9A6 · mistura aditiva · opacidade máx. 0.97
+    tamanho: de (0.17, 0.17, 0.17) até (0.64, 0.64, 0.64) m · até 1 ao mesmo tempo
+    tempo: começa em 4.77 s, termina em 5.28 s (dura 0.52 s)
+    nasce em (-0.58, 0.02, -0.10) (perto do osso Cajado, a 0.02 m) → vai para (-0.58, 0.02, -0.10)
+    região ocupada: de (-0.58, 0.02, -0.10) a (-0.58, 0.02, -0.10)
+03. esfera (raio 1) · tipo: sph
+    cor: #BBAE95 · mistura normal · opacidade máx. 0.678
+    tamanho: de (0.05, 0.05, 0.05) até (0.11, 0.11, 0.11) m · até 6 ao mesmo tempo
+    tempo: começa em 4.77 s, termina em 5.27 s (dura 0.50 s)
+    nasce em (-0.58, 0.06, -0.10) (perto do osso Cajado, a 0.06 m) → vai para (-0.74, 0.20, -0.34)
+    região ocupada: de (-0.88, 0.06, -0.37) a (-0.30, 0.20, 0.18)

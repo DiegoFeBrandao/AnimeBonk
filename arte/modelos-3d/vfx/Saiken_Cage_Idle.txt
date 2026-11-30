@@ -1,0 +1,67 @@
+FICHA DE VFX — Saiken_Cage · Idle (Idle (selada))
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.00 s  Núcleo gira
+  2.00–4.00 s  Runas pulsam
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (8)
+01. esfera (raio 1) · tipo: sph
+    cor: #8CFF4A · mistura aditiva · opacidade máx. 0.7
+    tamanho: de (0.04, 0.04, 0.04) até (0.07, 0.07, 0.07) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.18, 1.40, -0.10) (perto do osso Cauda_2_Seg_5, a 0.20 m) → vai para (0.07, 1.40, 0.04)
+    região ocupada: de (-0.46, 0.55, -0.51) a (0.37, 2.44, 0.45)
+02. esfera (raio 1) · tipo: sph
+    cor: #B04CFF · mistura aditiva · opacidade máx. 0.699
+    tamanho: de (0.04, 0.04, 0.04) até (0.66, 0.66, 0.66) m · até 11 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.08, 1.43, -0.05) (perto do osso Cauda_3_Seg_5, a 0.17 m) → vai para (0.08, 1.60, 0.00)
+    região ocupada: de (-0.50, 0.55, -0.59) a (0.48, 2.45, 0.52)
+03. anel fino (raio 1) · tipo: ring
+    cor: #E7C2FF · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.10, 0.10, 0.10) até (0.10, 0.10, 0.10) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s) · aparições: 0.00–0.28, 0.48–0.80, 0.87–1.88, 2.08–2.40, 2.47–3.48, 3.68–4.00
+    nasce em (-0.04, 2.45, 0.02) (perto do osso Teto_Base, a 0.07 m) → vai para (-0.03, 2.45, -0.35)
+    região ocupada: de (-0.50, 2.45, -0.59) a (0.48, 2.45, 0.52)
+04. disco (raio 1) · tipo: disc
+    cor: #8CFF4A · mistura normal · opacidade máx. 0.18
+    tamanho: de (1.85, 1.85, 1.85) até (1.95, 1.95, 1.95) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.02, 0.00) (perto do osso Base_2, a 0.02 m) → vai para (0.00, 0.02, 0.00)
+    região ocupada: de (0.00, 0.02, 0.00) a (0.00, 0.02, 0.00)
+05. anel fino (raio 1) · tipo: ring
+    cor: #B04CFF · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.95, 0.95, 0.95) até (1.01, 1.01, 1.01) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.44, 0.00) (perto do osso Base_Selo_Centro, a 0.01 m) → vai para (0.00, 0.44, 0.00)
+    região ocupada: de (0.00, 0.44, 0.00) a (0.00, 0.44, 0.00)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "R6 · 1.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-2.45, 1.80, -0.60) (perto do osso Borla_Franja, a 1.69 m) → vai para (-2.45, 1.80, -0.60)
+    região ocupada: de (-2.45, 1.80, -0.60) a (-2.45, 1.80, -0.60)
+07. texto flutuante (BillboardGui) · tipo: label · texto: "≈ 2.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 3.30, 0.00) (perto do osso Pinaculo_Gema, a 0.30 m) → vai para (0.00, 3.30, 0.00)
+    região ocupada: de (0.00, 3.30, 0.00) a (0.00, 3.30, 0.00)
+08. luz pontual · tipo: light
+    cor: #B04CFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runas_chakra: intensidade emissiva de 0.45 a 1 entre 0.00 s e 4.00 s
+  material lanterna_luz: intensidade emissiva de 0.85 a 1 entre 0.00 s e 4.00 s
+  material nucleo: intensidade emissiva de 0.792 a 1.188 entre 0.00 s e 4.00 s
+  material Besta_Saiken_olhos: intensidade emissiva de 0.51 a 1.4 entre 0.00 s e 4.00 s

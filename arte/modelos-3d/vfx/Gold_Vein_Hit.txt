@@ -1,0 +1,96 @@
+FICHA DE VFX — Gold_Vein · Hit (Bater (3 golpes))
+Duração: 4.20 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.20–1.00 s  Golpe 1
+  1.00–1.90 s  Golpe 2
+  1.90–3.10 s  Golpe pesado
+  3.10–4.20 s  Ouro atraído
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (13)
+01. luz pontual · tipo: light
+    cor: #FFD25A · mistura aditiva · opacidade máx. 1
+    tamanho: de (4.00, 4.00, 4.00) até (4.00, 4.00, 4.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (0.00, 1.10, -0.90) (perto do osso Rocha, a 1.42 m) → vai para (0.00, 1.10, -0.90)
+    região ocupada: de (0.00, 1.10, -0.90) a (0.00, 1.10, -0.90)
+02. esfera (raio 1) · tipo: sph
+    cor: #FFF4C2 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.15, 0.15, 0.15) até (2.95, 2.95, 2.95) m · até 1 ao mesmo tempo
+    tempo: começa em 0.55 s, termina em 2.58 s (dura 2.03 s) · aparições: 0.55–0.78, 1.40–1.63, 2.35–2.58
+    nasce em (0.00, 0.75, -0.75) (perto do osso Rocha, a 1.06 m) → vai para (0.00, 0.75, -0.75)
+    região ocupada: de (0.00, 0.75, -0.75) a (0.00, 0.75, -0.75)
+03. anel fino (raio 1) · tipo: ring
+    cor: #FFE38A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.20, 0.20, 0.20) até (1.23, 1.23, 1.23) m · até 1 ao mesmo tempo
+    tempo: começa em 0.55 s, termina em 2.58 s (dura 2.03 s) · aparições: 0.55–0.78, 1.40–1.63, 2.35–2.58
+    nasce em (0.00, 0.75, -0.78) (perto do osso Rocha, a 1.08 m) → vai para (0.00, 0.75, -0.78)
+    região ocupada: de (0.00, 0.75, -0.78) a (0.00, 0.75, -0.78)
+04. caixa (1×1×1) · tipo: bolt
+    cor: #FFF4C2 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.03, 0.03, 0.32) até (0.03, 0.03, 1.19) m · até 9 ao mesmo tempo
+    tempo: começa em 0.55 s, termina em 2.57 s (dura 2.02 s) · aparições: 0.55–0.77, 1.40–1.62, 2.35–2.57
+    nasce em (0.00, 0.75, -0.85) (perto do osso Rocha, a 1.13 m) → vai para (0.00, 0.75, -0.85)
+    região ocupada: de (-1.38, -0.63, -0.85) a (1.38, 2.12, -0.85)
+05. fragmento (dodecaedro) · tipo: chunk
+    cor: #5A4E46 · mistura normal · opacidade máx. 1
+    tamanho: de (0.07, 0.07, 0.07) até (0.09, 0.09, 0.09) m · até 10 ao mesmo tempo
+    tempo: começa em 0.55 s, termina em 3.18 s (dura 2.63 s) · aparições: 0.55–2.20, 2.35–3.18
+    nasce em (0.00, 0.70, -0.70) (perto do osso Rocha, a 0.99 m) → vai para (0.44, 0.09, -1.92)
+    região ocupada: de (-1.29, 0.04, -1.92) a (1.29, 1.42, -0.70)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "+12 Ouro"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 2 ao mesmo tempo
+    tempo: começa em 0.55 s, termina em 2.28 s (dura 1.73 s)
+    nasce em (0.40, 1.75, -0.60) (perto do osso Rocha, a 1.89 m) → vai para (0.00, 2.35, -0.60)
+    região ocupada: de (0.00, 1.75, -0.60) a (0.40, 2.35, -0.60)
+07. moeda (raio 1) · tipo: coin
+    cor: #F4C430 · mistura normal · opacidade máx. 1
+    tamanho: de (0.04, 0.04, 0.04) até (0.07, 0.07, 0.07) m · até 32 ao mesmo tempo
+    tempo: começa em 0.57 s, termina em 4.10 s (dura 3.53 s)
+    nasce em (0.01, 0.93, -0.51) (perto do osso Rocha, a 1.06 m) → vai para (0.11, 1.13, -1.42)
+    região ocupada: de (-2.79, 0.03, -2.60) a (2.40, 2.46, 1.16)
+08. esfera (raio 1) · tipo: sph
+    cor: #FFE38A · mistura aditiva · opacidade máx. 0.349
+    tamanho: de (0.10, 0.10, 0.10) até (0.10, 0.10, 0.10) m · até 18 ao mesmo tempo
+    tempo: começa em 0.57 s, termina em 2.93 s (dura 2.37 s) · aparições: 0.57–1.10, 1.42–1.98, 2.37–2.93
+    nasce em (0.01, 0.93, -0.51) (perto do osso Rocha, a 1.06 m) → vai para (0.16, 1.99, -1.15)
+    região ocupada: de (-1.15, 0.90, -1.35) a (1.07, 2.43, 0.24)
+09. texto flutuante (BillboardGui) · tipo: label · texto: "+40 Ouro"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.35 s, termina em 3.23 s (dura 0.88 s)
+    nasce em (-0.40, 1.75, -0.60) (perto do osso Rocha, a 1.89 m) → vai para (-0.40, 2.35, -0.60)
+    região ocupada: de (-0.40, 1.75, -0.60) a (-0.40, 2.35, -0.60)
+10. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #FFD45A · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.40, 0.40, 0.40) até (3.80, 3.80, 3.80) m · até 1 ao mesmo tempo
+    tempo: começa em 2.35 s, termina em 4.20 s (dura 1.85 s) · aparições: 2.35–3.05, 3.62–4.20
+    nasce em (0.00, 0.03, 0.00) (perto do osso Rocha, a 0.03 m) → vai para (0.00, 0.03, -1.35)
+    região ocupada: de (0.00, 0.03, -1.35) a (0.00, 0.03, 0.00)
+11. esfera (raio 1) · tipo: sph
+    cor: #8A7B6E · mistura normal · opacidade máx. 0.45
+    tamanho: de (0.20, 0.20, 0.20) até (0.54, 0.54, 0.54) m · até 10 ao mesmo tempo
+    tempo: começa em 2.35 s, termina em 3.05 s (dura 0.70 s)
+    nasce em (0.00, 0.15, 0.00) (perto do osso Rocha, a 0.15 m) → vai para (0.17, 0.39, -0.12)
+    região ocupada: de (-1.98, 0.15, -2.11) a (2.02, 0.45, 1.99)
+12. esfera (raio 1) · tipo: sph
+    cor: #FFD45A · mistura aditiva · opacidade máx. 0.596
+    tamanho: de (0.09, 0.09, 0.09) até (0.09, 0.09, 0.09) m · até 31 ao mesmo tempo
+    tempo: começa em 3.22 s, termina em 4.10 s (dura 0.88 s)
+    nasce em (-1.36, 0.11, -0.46) (perto do osso Rocha, a 1.44 m) → vai para (0.11, 1.13, -1.42)
+    região ocupada: de (-2.79, 0.05, -2.60) a (2.40, 1.58, 1.16)
+13. texto flutuante (BillboardGui) · tipo: label · texto: "Total +64 Ouro"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 3.62 s, termina em 4.18 s (dura 0.57 s)
+    nasce em (0.00, 2.35, -1.35) (perto do osso Rocha, a 2.71 m) → vai para (0.00, 2.35, -1.35)
+    região ocupada: de (0.00, 2.35, -1.35) a (0.00, 2.35, -1.35)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material ouro_bruto: intensidade emissiva de 0.35 a 4.046 entre 0.57 s e 4.00 s

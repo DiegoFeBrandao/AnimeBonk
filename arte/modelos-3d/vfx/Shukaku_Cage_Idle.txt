@@ -1,0 +1,55 @@
+FICHA DE VFX — Shukaku_Cage · Idle (Idle (selada))
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.00 s  Núcleo gira
+  2.00–4.00 s  Runas pulsam
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (6)
+01. esfera (raio 1) · tipo: sph
+    cor: #F6B832 · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.03, 0.03, 0.03) até (0.66, 0.66, 0.66) m · até 8 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.04, 1.25, 0.00) (perto do osso Nucleo_Contencao, a 0.05 m) → vai para (0.06, 1.25, 0.05)
+    região ocupada: de (-0.64, 0.91, -0.64) a (0.64, 1.54, 0.64)
+02. esfera (raio 1) · tipo: sph
+    cor: #D2AE74 · mistura normal · opacidade máx. 1
+    tamanho: de (0.02, 0.02, 0.02) até (0.32, 0.32, 0.32) m · até 26 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.04, 0.96, 0.02) (perto do osso Besta_Shukaku, a 0.12 m) → vai para (-0.04, 0.95, 0.14)
+    região ocupada: de (-1.64, 0.08, -1.69) a (1.55, 1.55, 1.60)
+03. anel fino (raio 1) · tipo: ring
+    cor: #F6B832 · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.52, 0.52, 0.52) até (1.01, 1.01, 1.01) m · até 4 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.03, 0.00) (perto do osso Besta_Shukaku, a 0.03 m) → vai para (0.00, 1.03, 0.00)
+    região ocupada: de (0.00, 0.44, 0.00) a (0.00, 1.23, 0.00)
+04. texto flutuante (BillboardGui) · tipo: label · texto: "R6 · 1.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-2.45, 1.80, -0.60) (perto do osso Borla_Franja, a 1.69 m) → vai para (-2.45, 1.80, -0.60)
+    região ocupada: de (-2.45, 1.80, -0.60) a (-2.45, 1.80, -0.60)
+05. texto flutuante (BillboardGui) · tipo: label · texto: "≈ 2.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 3.30, 0.00) (perto do osso Pinaculo_Gema, a 0.30 m) → vai para (0.00, 3.30, 0.00)
+    região ocupada: de (0.00, 3.30, 0.00) a (0.00, 3.30, 0.00)
+06. luz pontual · tipo: light
+    cor: #F6B832 · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runas_chakra: intensidade emissiva de 0.45 a 1 entre 0.00 s e 4.00 s
+  material lanterna_luz: intensidade emissiva de 0.85 a 1 entre 0.00 s e 4.00 s
+  material nucleo: intensidade emissiva de 0.194 a 0.29 entre 0.00 s e 4.00 s
+  material Besta_Shukaku_olhos: intensidade emissiva de 0.51 a 1.4 entre 0.00 s e 4.00 s

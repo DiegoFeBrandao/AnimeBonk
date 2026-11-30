@@ -1,0 +1,62 @@
+FICHA DE VFX — Matatabi_Cage · Idle (Idle (selada))
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–2.00 s  Núcleo gira
+  2.00–4.00 s  Runas pulsam
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+ATENÇÃO: peças que somem nesta animação são levadas para Y=-100 m no keyframe (osso não tem visibilidade). No Roblox, troque por Transparency.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (7)
+01. cone aberto (raio 1, altura 1) · tipo: cone
+    cor: #B8DCFF · mistura aditiva · opacidade máx. 0.55
+    tamanho: de (0.05, 0.25, 0.05) até (0.13, 0.85, 0.13) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.12, 0.30, 0.03) (perto do osso Base_Plataforma, a 0.14 m) → vai para (-0.17, 0.30, 0.04)
+    região ocupada: de (-1.21, 0.30, -1.21) a (1.08, 0.30, 1.22)
+02. cone aberto (raio 1, altura 1) · tipo: cone
+    cor: #3F8CFF · mistura aditiva · opacidade máx. 0.548
+    tamanho: de (0.05, 0.25, 0.05) até (0.32, 1.00, 0.32) m · até 11 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.07, 0.35, -0.02) (perto do osso Base_Aro_Metal, a 0.08 m) → vai para (0.10, 0.35, -0.02)
+    região ocupada: de (-1.08, 0.30, -1.22) a (1.22, 0.88, 1.21)
+03. esfera (raio 1) · tipo: sph
+    cor: #3F8CFF · mistura aditiva · opacidade máx. 0.1
+    tamanho: de (0.58, 0.58, 0.58) até (0.66, 0.66, 0.66) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+04. anel fino (raio 1) · tipo: ring
+    cor: #3F8CFF · mistura aditiva · opacidade máx. 0.3
+    tamanho: de (0.95, 0.95, 0.95) até (1.01, 1.01, 1.01) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.44, 0.00) (perto do osso Base_Selo_Centro, a 0.01 m) → vai para (0.00, 0.44, 0.00)
+    região ocupada: de (0.00, 0.44, 0.00) a (0.00, 0.44, 0.00)
+05. texto flutuante (BillboardGui) · tipo: label · texto: "R6 · 1.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-2.45, 1.80, -0.60) (perto do osso Borla_Franja, a 1.69 m) → vai para (-2.45, 1.80, -0.60)
+    região ocupada: de (-2.45, 1.80, -0.60) a (-2.45, 1.80, -0.60)
+06. texto flutuante (BillboardGui) · tipo: label · texto: "≈ 2.0×"
+    cor: texto de interface · mistura normal · opacidade máx. 0.9
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 3.30, 0.00) (perto do osso Pinaculo_Gema, a 0.30 m) → vai para (0.00, 3.30, 0.00)
+    região ocupada: de (0.00, 3.30, 0.00) a (0.00, 3.30, 0.00)
+07. luz pontual · tipo: light
+    cor: #3F8CFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (5.00, 5.00, 5.00) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 1.23, 0.00) (perto do osso Nucleo_Contencao, a 0.00 m) → vai para (0.00, 1.23, 0.00)
+    região ocupada: de (0.00, 1.23, 0.00) a (0.00, 1.23, 0.00)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runas_chakra: intensidade emissiva de 0.45 a 1 entre 0.00 s e 4.00 s
+  material lanterna_luz: intensidade emissiva de 0.85 a 1 entre 0.00 s e 4.00 s
+  material nucleo: intensidade emissiva de 0.792 a 1.188 entre 0.00 s e 4.00 s
+  material Besta_Matatabi_olhos: intensidade emissiva de 0.51 a 1.4 entre 0.00 s e 4.00 s
+  material Besta_Matatabi_energia: intensidade emissiva de 0.9 a 1.4 entre 0.00 s e 4.00 s

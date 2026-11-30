@@ -1,0 +1,64 @@
+FICHA DE VFX — Merchant · Greet (Saudação)
+Duração: 4.20 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.40 s  Reverência
+  1.40–2.00 s  Levanta
+  2.00–3.80 s  Acena
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (8)
+01. esfera (raio 1) · tipo: sph
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.12, 0.12, 0.12) até (0.25, 0.25, 0.25) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (-0.57, 2.00, -0.15) (perto do osso Lanterna, a 0.28 m) → vai para (-0.62, 2.01, -0.17)
+    região ocupada: de (-0.63, 1.79, -0.68) a (-0.51, 2.01, -0.15)
+02. esfera (raio 1) · tipo: sph
+    cor: #B8FFF0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.02, 0.02, 0.02) até (0.02, 0.02, 0.02) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (-0.57, 2.40, -0.14) (perto do osso Lanterna, a 0.12 m) → vai para (-0.59, 2.36, -0.16)
+    região ocupada: de (-0.83, 1.80, -0.88) a (-0.31, 2.61, 0.02)
+03. luz pontual · tipo: light
+    cor: #4FE0C0 · mistura aditiva · opacidade máx. 1
+    tamanho: de (3.50, 3.50, 3.50) até (3.50, 3.50, 3.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (-0.57, 2.00, -0.15) (perto do osso Lanterna, a 0.28 m) → vai para (-0.62, 2.01, -0.17)
+    região ocupada: de (-0.63, 1.79, -0.68) a (-0.51, 2.01, -0.15)
+04. esfera (raio 1) · tipo: star
+    cor: #FFD86B · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.08, 0.08, 0.01) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (-0.36, 1.63, -0.56) (perto do osso Olho_1_2, a 0.39 m) → vai para (-0.36, 1.97, -0.56)
+    região ocupada: de (-0.69, 1.20, -0.64) a (0.65, 2.20, -0.39)
+05. esfera (raio 1) · tipo: star
+    cor: #FFFFFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.00, 0.00) até (0.02, 0.02, 0.02) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (-0.36, 1.63, -0.56) (perto do osso Olho_1_2, a 0.39 m) → vai para (-0.36, 1.97, -0.56)
+    região ocupada: de (-0.69, 1.20, -0.64) a (0.65, 2.20, -0.39)
+06. esfera (raio 1) · tipo: sph
+    cor: #FFD86B · mistura aditiva · opacidade máx. 0.35
+    tamanho: de (0.07, 0.07, 0.07) até (0.14, 0.14, 0.14) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (0.00, 1.52, -0.30) (perto do osso Olho_1, a 0.11 m) → vai para (0.00, 1.52, -0.30)
+    região ocupada: de (-0.11, 1.21, -0.59) a (0.15, 1.56, -0.27)
+07. luz pontual · tipo: light
+    cor: #FFD86B · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (1.50, 1.50, 1.50) até (1.50, 1.50, 1.50) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.20 s (dura 4.20 s)
+    nasce em (0.00, 1.90, -0.60) (perto do osso Olho_1, a 0.50 m) → vai para (0.00, 1.90, -0.60)
+    região ocupada: de (0.00, 1.90, -0.60) a (0.00, 1.90, -0.60)
+08. texto flutuante (BillboardGui) · tipo: label · texto: "Hehe… procurando algo raro, viajante?"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 1.72 s, termina em 4.18 s (dura 2.47 s)
+    nasce em (-0.90, 2.10, -0.20) (perto do osso Lanterna, a 0.45 m) → vai para (-0.90, 2.10, -0.20)
+    região ocupada: de (-0.90, 2.10, -0.20) a (-0.90, 2.10, -0.20)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material lanterna_chama: intensidade emissiva de 1.15 a 2.9 entre 0.00 s e 4.20 s

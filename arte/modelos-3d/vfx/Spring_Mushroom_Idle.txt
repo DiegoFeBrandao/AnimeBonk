@@ -1,0 +1,23 @@
+FICHA DE VFX — Spring_Mushroom · Idle (Idle)
+Duração: 3.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–3.00 s  Respira + esporos
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (2)
+01. esfera (raio 1) · tipo: sph
+    cor: #FF7AB0 · mistura aditiva · opacidade máx. 0.8
+    tamanho: de (0.04, 0.04, 0.04) até (0.04, 0.04, 0.04) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (-0.28, 2.12, 0.24) (perto do osso Chapeu_G, a 1.39 m) → vai para (-0.25, 2.05, 0.24)
+    região ocupada: de (-0.76, 1.30, -0.35) a (0.34, 2.70, 0.64)
+02. texto flutuante (BillboardGui) · tipo: label · texto: "Pise para pular"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 3.00 s (dura 3.00 s)
+    nasce em (0.00, 2.15, 0.00) (perto do osso Chapeu_G, a 1.37 m) → vai para (0.00, 2.15, 0.00)
+    região ocupada: de (0.00, 2.15, 0.00) a (0.00, 2.15, 0.00)

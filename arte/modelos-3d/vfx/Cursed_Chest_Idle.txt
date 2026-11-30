@@ -1,0 +1,59 @@
+FICHA DE VFX — Cursed_Chest · Idle (Idle amaldiçoado)
+Duração: 4.00 s · Loop: sim · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.20 s  Runas pulsando
+  1.20–2.00 s  Tampa chacoalha
+  2.00–3.20 s  Olho vigia
+  3.20–4.00 s  Pisca
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (7)
+01. esfera (raio 1) · tipo: sph
+    cor: #24102F · mistura normal · opacidade máx. 0.3
+    tamanho: de (0.05, 0.05, 0.05) até (0.21, 0.21, 0.21) m · até 12 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.10, 1.48, -0.19) (perto do osso Corrente_A_12, a 1.03 m) → vai para (-0.07, 1.36, -0.19)
+    região ocupada: de (-0.56, 0.66, -0.31) a (0.38, 2.06, -0.04)
+02. esfera (raio 1) · tipo: sph
+    cor: #9B3BFF · mistura aditiva · opacidade máx. 0.41
+    tamanho: de (0.02, 0.02, 0.02) até (0.10, 0.10, 0.10) m · até 24 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (-0.05, 1.17, -0.09) (perto do osso Tampa_Pivo, a 0.74 m) → vai para (-0.04, 1.08, -0.09)
+    região ocupada: de (-0.95, 0.57, -0.95) a (0.95, 2.06, 0.95)
+03. esfera (raio 1) · tipo: sph
+    cor: #F0A8FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.07, 0.07, 0.07) até (0.07, 0.07, 0.07) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.85, 0.00) (perto do osso Tampa_Pivo, a 0.45 m) → vai para (0.00, 0.80, 0.00)
+    região ocupada: de (-0.95, 0.57, -0.95) a (0.95, 0.93, 0.95)
+04. esfera (raio 1) · tipo: sph
+    cor: #8A2BE2 · mistura aditiva · opacidade máx. 0.35
+    tamanho: de (0.17, 0.17, 0.17) até (0.17, 0.17, 0.17) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.85, 0.00) (perto do osso Tampa_Pivo, a 0.45 m) → vai para (0.00, 0.80, 0.00)
+    região ocupada: de (-0.95, 0.57, -0.95) a (0.95, 0.93, 0.95)
+05. anel fino (raio 1) · tipo: ring
+    cor: #9B3BFF · mistura aditiva · opacidade máx. 0.45
+    tamanho: de (0.98, 0.98, 0.98) até (1.18, 1.18, 1.18) m · até 2 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.01, 0.00) (perto do osso Corpo, a 0.01 m) → vai para (0.00, 0.01, 0.00)
+    região ocupada: de (0.00, 0.01, 0.00) a (0.00, 0.01, 0.00)
+06. caixa (1×1×1) · tipo: box
+    cor: #B54BFF · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.13, 0.01, 0.05) até (0.13, 0.01, 0.05) m · até 10 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.02, 0.00) (perto do osso Corpo, a 0.02 m) → vai para (0.00, 0.02, 0.00)
+    região ocupada: de (-1.08, 0.02, -1.08) a (1.08, 0.02, 1.08)
+07. luz pontual · tipo: light
+    cor: #B04BFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (4.00, 4.00, 4.00) até (4.00, 4.00, 4.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.00 s (dura 4.00 s)
+    nasce em (0.00, 0.90, -0.50) (perto do osso Iris, a 0.46 m) → vai para (0.00, 0.90, -0.50)
+    região ocupada: de (0.00, 0.90, -0.50) a (0.00, 0.90, -0.50)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runa_maldita: intensidade emissiva de 0.5 a 1.9 entre 0.00 s e 4.00 s

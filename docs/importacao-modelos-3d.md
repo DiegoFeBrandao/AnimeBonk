@@ -11,6 +11,41 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
 - O Claude Design oferece download em **GLB** ou **OBJ**. Decisão: **GLB** (OBJ não leva esqueleto,
   animação nem textura embutida), um GLB por modelo com todas as animações dentro.
 
+## Onde estão os arquivos (2026-11-30)
+
+- Export recebido: `AnimeBonk_Mapa_Todos_Roblox.zip` (só objetos do mapa, 23 modelos; personagens ainda não).
+- **GLBs fora do repositório** (pesados, ~258 MB): `C:\dev\Pessoal\games\AnimeBonk-modelos\objetos\<Modelo>\`
+  — `<Modelo>_Base.glb` (malha + esqueleto em repouso) + um `<Modelo>_<Animacao>.glb` por animação.
+- **No repositório** (`arte/modelos-3d/`): `manifest.json` (dados de cada modelo: caixa, pivô, animações),
+  `LEIA-ME.txt` do export e `vfx/` (fichas `.json` e descrições `.txt` dos efeitos, refeitos no jogo).
+- Nomes com referência a terceiros (jaulas) ficam por enquanto; lista em `docs/antes-do-lancamento.md`.
+
+## Como importar (aprendido com o Chest, 2026-11-30)
+
+- Import 3D com a unidade **"medidor" (Meter)**; em "quadrícula" (Stud) o modelo chega ~3,57× menor.
+- Cada GLB vira um `Model` próprio (o importador sempre traz a malha junto). Os `_<Animacao>.glb` servem só pra
+  trazer a animação: ela chega como `KeyframeSequence` em `ServerStorage/RBX_ANIMSAVES/<Modelo>/`, ligada ao
+  modelo pelo `ObjectValue AnimSaves`. Depois de publicar, as cópias extras são apagadas; fica só o `_Base`.
+- **O importador estraga as poses (corrigir antes de publicar):**
+  1. grava um deslocamento fixo nos ossos (no Chest: +2,68 studs em Z na tampa) → subtrair de todos os quadros
+     o deslocamento do 1º quadro (a animação começa em repouso);
+  2. gira o rig 180° em Y (frente do glTF ≠ frente do Roblox) mas não as poses → conjugar cada pose:
+     `Ry(180) * pose * Ry(180):Inverse()`.
+  Ordem: 1 depois 2. Conferido no Chest: tampa encaixada, Idle levanta até ~17°, Open abre até ~128° pra trás.
+- Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
+  `Heartbeat` chamando `Animator:StepAnimations(dt)`; no fim parar as tracks, zerar `Bone.Transform` e apagar o
+  `Animator` criado.
+- Com o giro de 180°, a frente do modelo (fechadura do baú) fica pra +Z: no jogo vai precisar de `GiroY = 180`.
+- **Animações publicadas (grupo AnimeBonk):** `Chest_Idle` = `rbxassetid://77005340340094`,
+  `Chest_Open` = `rbxassetid://84430508734957` (já com as 2 correções).
+- **Qual baú usa qual modelo (Diego, 2026-11-30):** pago = `Chest`; especial (roxo, do desafio) = `Cursed_Chest`;
+  grátis (dourado) = continua a Part até o Diego criar o modelo dele.
+- **Pendente (Diego pediu, 2026-11-30):** refazer no jogo o que não atravessa a importação: o "achatar/esticar"
+  (escala de osso, que o Roblox ignora) e os efeitos das fichas `arte/modelos-3d/vfx/` (brilho, partículas,
+  fumaça). Plano: tween de tamanho no `MeshPart` sincronizado com a animação + efeitos no cliente.
+- Publicar: botão direito na `KeyframeSequence` → "Salvar no Roblox…" com o **grupo** como dono (o Studio em
+  português não mostra "Animation Editor" na aba Avatar).
+
 ## Regras do Roblox conferidas na documentação (2026-11-26)
 
 - Cada malha: no máximo **20.000 triângulos**.

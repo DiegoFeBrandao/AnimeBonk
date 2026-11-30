@@ -1,0 +1,23 @@
+EXPORTAÇÃO PARA ROBLOX STUDIO — AnimeBonk
+
+Como importar: Studio > File > Import 3D > escolha o .glb. Para animações, importe o arquivo Nome_<Animacao>.glb (ele traz malha + esqueleto + 1 animação).
+
+O que foi seguido
+- Um arquivo por animação + Nome_Base.glb (malha e esqueleto em repouso). Objetos sem peça móvel: um único Nome.glb.
+- Cores assadas em textura PNG com UV (atlas), embutida no arquivo, junto com metal/rugosidade e emissivo quando existe. Um material por malha.
+- Transformações aplicadas, Y para cima, metros, frente em -Z, origem no chão no centro do modelo.
+- Toda animação está em ossos, com keyframes assados; ossos com rotação 0 e escala 1 no repouso; osso Root na origem sem vértices; 1 osso por vértice.
+- Malhas com no máximo 20.000 triângulos (divididas em _Part1, _Part2... quando passa).
+- Sem câmeras, luzes, partículas ou objetos auxiliares. Animações no lugar (sem deslocamento em X/Z do personagem).
+- Loop perfeito em Idle/Walk e nas animações marcadas como loop (primeiro e último quadro iguais).
+
+O que ficou diferente do pedido, e por quê
+- Formato: tudo em .glb, inclusive animados e personagens (o pedido era .fbx). O navegador não gera FBX; o Import 3D do Studio aceita glTF/GLB com rig, skin e animação.
+- Taxa: 60 fps (pedido original 30 fps), como combinado.
+- Escala de osso: achatar/esticar e piscar usam escala, que o Roblox não anima em Bone. Os keyframes de escala estão no arquivo, mas precisam virar Tween no Studio (ver vfx/).
+- Visibilidade: osso não tem "aparecer/sumir". Peças que somem são levadas para Y=-100 m no keyframe.
+- Brilho de material (emissivo/opacidade animados): não cabe em osso; está descrito nas fichas em vfx/.
+- Malhas abertas (panos, capuz, discos) receberam 12 mm de espessura para virar volume fechado.
+- Pivô: mantido na origem do design (no chão). Em modelos com peças fora do centro (ex.: tapete do Merchant), o centro da caixa não coincide com a origem; veja caixaMin/caixaMax no manifesto.
+- Texturas de VFX: nenhum efeito usa imagem, então não há PNGs de VFX; as fichas descrevem forma, cor, tamanho, origem, destino e tempos.
+- Fichas de VFX: geradas medindo quadro a quadro o que o protótipo desenha (forma, cor, tamanho, posição, tempo), mais os textos de etapas do design.

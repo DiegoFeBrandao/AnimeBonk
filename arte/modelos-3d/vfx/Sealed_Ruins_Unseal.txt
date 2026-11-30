@@ -1,0 +1,121 @@
+FICHA DE VFX — Sealed_Ruins · Unseal (Romper selo)
+Duração: 7.50 s · Loop: não · Impacto: não se aplica
+Coordenadas em metros, origem na base do modelo, Y para cima, frente em -Z (mesmo espaço do arquivo exportado).
+Tamanho = escala (X, Y, Z) em metros aplicada à forma unitária indicada. Nenhum efeito usa imagem/textura: todos são formas simples coloridas.
+
+ETAPAS DA ANIMAÇÃO
+  0.00–1.60 s  Runas acendem
+  1.60–2.80 s  Selo acelera
+  2.80–3.20 s  Estilhaça
+  3.20–4.80 s  Portas abrem
+  4.80–7.50 s  Luz e poeira
+
+ATENÇÃO: esta animação usa escala de osso (achatar/esticar/piscar). O Roblox não anima escala de osso: refaça esse trecho com Tween de Size.
+
+EFEITOS MEDIDOS QUADRO A QUADRO (17)
+01. anel fino (raio 1) · tipo: vring
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.55, 0.55, 0.55) até (1.12, 1.12, 1.12) m · até 3 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 2.83 s (dura 2.83 s)
+    nasce em (0.00, 1.75, 0.20) (perto do osso Talisma_Selo, a 0.07 m) → vai para (0.00, 1.75, 0.20)
+    região ocupada: de (0.00, 1.75, 0.20) a (0.00, 1.75, 0.20)
+02. caixa (1×1×1) · tipo: box
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.04, 0.04, 0.02) até (0.16, 1.00, 0.02) m · até 31 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 4.17 s (dura 4.17 s)
+    nasce em (0.00, 1.75, 0.18) (perto do osso Talisma_Selo, a 0.09 m) → vai para (1.25, 0.50, -0.65)
+    região ocupada: de (-3.88, 0.50, -3.11) a (3.49, 4.00, 0.18)
+03. caixa (1×1×1) · tipo: zig
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 0.6
+    tamanho: de (0.03, 0.03, 0.31) até (0.03, 0.03, 0.54) m · até 6 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 2.83 s (dura 2.83 s)
+    nasce em (0.00, 1.67, -1.06) (perto do osso Talisma_Selo, a 1.34 m) → vai para (0.00, 1.65, -1.04)
+    região ocupada: de (-0.05, 1.54, -2.12) a (0.06, 1.76, 0.02)
+04. luz pontual · tipo: light
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (6.00, 6.00, 6.00) até (6.00, 6.00, 6.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (0.00, 1.75, 0.20) (perto do osso Talisma_Selo, a 0.07 m) → vai para (0.00, 1.75, 0.20)
+    região ocupada: de (0.00, 1.75, 0.20) a (0.00, 1.75, 0.20)
+05. luz pontual · tipo: light
+    cor: #AFF5FF · mistura aditiva · opacidade máx. 1
+    tamanho: de (7.00, 7.00, 7.00) até (7.00, 7.00, 7.00) m · até 1 ao mesmo tempo
+    tempo: começa em 0.00 s, termina em 7.50 s (dura 7.50 s)
+    nasce em (0.00, 1.70, -0.40) (perto do osso Talisma_Selo, a 0.67 m) → vai para (0.00, 1.70, -0.40)
+    região ocupada: de (0.00, 1.70, -0.40) a (0.00, 1.70, -0.40)
+06. caixa (1×1×1) · tipo: box
+    cor: #E8FDFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.00, 0.08, 0.02) até (1.80, 2.50, 0.02) m · até 8 ao mesmo tempo
+    tempo: começa em 0.20 s, termina em 7.50 s (dura 7.30 s) · aparições: 0.20–2.83, 3.22–7.50
+    nasce em (-0.86, 1.82, 0.18) (perto do osso Porta_E, a 0.45 m) → vai para (0.00, 1.73, 0.52)
+    região ocupada: de (-0.86, 0.89, 0.18) a (0.86, 2.61, 0.52)
+07. esfera (raio 1) · tipo: sph
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 0.5
+    tamanho: de (0.14, 0.14, 0.14) até (0.14, 0.14, 0.14) m · até 8 ao mesmo tempo
+    tempo: começa em 0.20 s, termina em 2.83 s (dura 2.63 s)
+    nasce em (-0.86, 1.82, 0.16) (perto do osso Porta_E, a 0.46 m) → vai para (0.00, 1.75, 0.16)
+    região ocupada: de (-0.86, 0.89, 0.16) a (0.86, 2.61, 0.16)
+08. caixa (1×1×1) · tipo: zig
+    cor: #BFFAFF · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.03, 0.03, 0.17) até (0.03, 0.03, 0.45) m · até 25 ao mesmo tempo
+    tempo: começa em 1.72 s, termina em 3.38 s (dura 1.67 s)
+    nasce em (0.04, 2.24, 0.24) (perto do osso Talisma_Selo, a 0.49 m) → vai para (-0.12, 1.92, 0.26)
+    região ocupada: de (-0.60, 1.14, 0.19) a (0.18, 2.78, 0.37)
+09. esfera (raio 1) · tipo: sph
+    cor: #FF8A3A · mistura aditiva · opacidade máx. 0.9
+    tamanho: de (0.10, 0.10, 0.10) até (0.12, 0.12, 0.12) m · até 6 ao mesmo tempo
+    tempo: começa em 1.82 s, termina em 3.07 s (dura 1.25 s)
+    nasce em (0.85, 2.46, 0.00) (perto do osso Talisma_0, a 0.44 m) → vai para (-0.85, 2.89, 0.00)
+    região ocupada: de (-0.85, 1.41, 0.00) a (0.85, 2.90, 0.25)
+10. esfera (raio 1) · tipo: sph
+    cor: #FFB25A · mistura aditiva · opacidade máx. 0.997
+    tamanho: de (0.03, 0.03, 0.03) até (0.03, 0.03, 0.03) m · até 25 ao mesmo tempo
+    tempo: começa em 1.82 s, termina em 3.07 s (dura 1.25 s)
+    nasce em (0.85, 2.62, 0.00) (perto do osso Talisma_0, a 0.28 m) → vai para (-0.81, 3.47, 0.00)
+    região ocupada: de (-0.83, 2.60, 0.00) a (0.94, 3.64, 0.00)
+11. esfera (raio 1) · tipo: sph
+    cor: #DFFBFF · mistura aditiva · opacidade máx. 0.983
+    tamanho: de (0.53, 0.53, 0.53) até (3.00, 3.00, 3.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.82 s, termina em 3.78 s (dura 0.97 s)
+    nasce em (0.00, 1.75, 0.20) (perto do osso Talisma_Selo, a 0.07 m) → vai para (0.00, 1.75, 0.20)
+    região ocupada: de (0.00, 1.75, 0.20) a (0.00, 1.75, 0.20)
+12. anel plano (raio externo 1, interno 0,8) · tipo: vring
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 0.983
+    tamanho: de (1.20, 1.20, 1.20) até (5.00, 5.00, 5.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.82 s, termina em 3.78 s (dura 0.97 s)
+    nasce em (0.00, 1.75, 0.20) (perto do osso Talisma_Selo, a 0.07 m) → vai para (0.00, 1.75, 0.20)
+    região ocupada: de (0.00, 1.75, 0.20) a (0.00, 1.75, 0.20)
+13. anel plano (raio externo 1, interno 0,8) · tipo: ring
+    cor: #5FE6FF · mistura aditiva · opacidade máx. 0.983
+    tamanho: de (1.25, 1.25, 1.25) até (6.00, 6.00, 6.00) m · até 1 ao mesmo tempo
+    tempo: começa em 2.82 s, termina em 3.78 s (dura 0.97 s)
+    nasce em (0.00, 0.50, 0.00) (perto do osso Base, a 0.50 m) → vai para (0.00, 0.50, 0.00)
+    região ocupada: de (0.00, 0.50, 0.00) a (0.00, 0.50, 0.00)
+14. esfera (raio 1) · tipo: sph
+    cor: #8F8A80 · mistura normal · opacidade máx. 0.5
+    tamanho: de (0.20, 0.20, 0.20) até (0.60, 0.60, 0.60) m · até 14 ao mesmo tempo
+    tempo: começa em 3.20 s, termina em 5.43 s (dura 2.23 s)
+    nasce em (-0.56, 0.50, 0.10) (perto do osso Base, a 0.76 m) → vai para (-0.74, 1.10, -0.79)
+    região ocupada: de (-1.08, 0.50, -0.80) a (1.03, 1.10, 0.10)
+15. caixa (1×1×1) · tipo: bolt
+    cor: #AFF5FF · mistura aditiva · opacidade máx. 0.12
+    tamanho: de (0.18, 0.18, 6.50) até (0.18, 0.18, 8.54) m · até 9 ao mesmo tempo
+    tempo: começa em 3.22 s, termina em 7.50 s (dura 4.28 s)
+    nasce em (0.00, 1.35, -2.75) (perto do osso Talisma_Selo, a 3.05 m) → vai para (0.00, 1.35, -2.75)
+    região ocupada: de (-3.78, 1.08, -2.75) a (3.78, 1.61, -2.75)
+16. esfera (raio 1) · tipo: sph
+    cor: #CFFAFF · mistura aditiva · opacidade máx. 1
+    tamanho: de (0.04, 0.04, 0.04) até (0.04, 0.04, 0.04) m · até 24 ao mesmo tempo
+    tempo: começa em 4.62 s, termina em 7.50 s (dura 2.88 s)
+    nasce em (0.02, 1.59, -0.98) (perto do osso Talisma_Selo, a 1.26 m) → vai para (0.07, 1.47, -0.88)
+    região ocupada: de (-2.77, 0.08, -3.05) a (2.79, 3.42, 0.50)
+17. texto flutuante (BillboardGui) · tipo: label · texto: "Ruínas abertas"
+    cor: texto de interface · mistura normal · opacidade máx. 1
+    tamanho: de (1.00, 1.00, 1.00) até (1.00, 1.00, 1.00) m · até 1 ao mesmo tempo
+    tempo: começa em 5.02 s, termina em 7.50 s (dura 2.48 s)
+    nasce em (0.00, 4.40, 0.20) (perto do osso Talisma_2, a 1.51 m) → vai para (0.00, 4.40, 0.20)
+    região ocupada: de (0.00, 4.40, 0.20) a (0.00, 4.40, 0.20)
+
+BRILHO/OPACIDADE DE MATERIAL ANIMADOS (não vão em osso; refazer no Roblox com Tween)
+  material runa_porta: intensidade emissiva de 0.4 a 2.4 entre 0.03 s e 4.97 s
+  material portal_interior: intensidade emissiva de 0 a 2.2 entre 3.23 s e 7.50 s

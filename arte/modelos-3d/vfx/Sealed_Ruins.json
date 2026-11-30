@@ -1,0 +1,1194 @@
+{
+ "modelo": "Sealed_Ruins",
+ "fichas": [
+  {
+   "animacao": "Sealed_Ruins_Idle",
+   "duracao_s": 6,
+   "loop": true,
+   "impacto_s": null,
+   "impactoFonte": null,
+   "etapas": [
+    {
+     "nome": "Selo girando",
+     "inicio_s": 0,
+     "fim_s": 6
+    }
+   ],
+   "materiaisAnimados": [],
+   "efeitos": [
+    {
+     "etapa": null,
+     "metodo": "vring",
+     "forma": "thin",
+     "formaDescricao": "anel fino (raio 1)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 6,
+     "duracao_s": 6,
+     "intervalos_s": [
+      [
+       0,
+       6
+      ]
+     ],
+     "quantidadeSimultaneaMax": 3,
+     "opacidadeMax": 0.55,
+     "escalaMin_m": [
+      0.55,
+      0.55,
+      0.55
+     ],
+     "escalaMax_m": [
+      1.12,
+      1.12,
+      1.12
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.07
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      1.75,
+      0.2
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "box",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 6,
+     "duracao_s": 6,
+     "intervalos_s": [
+      [
+       0,
+       6
+      ]
+     ],
+     "quantidadeSimultaneaMax": 17,
+     "opacidadeMax": 0.6,
+     "escalaMin_m": [
+      0.04,
+      0.04,
+      0.02
+     ],
+     "escalaMax_m": [
+      0.15,
+      1,
+      0.02
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.178
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.092
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.178
+     ],
+     "regiaoMin_m": [
+      -0.86,
+      0.89,
+      0.17
+     ],
+     "regiaoMax_m": [
+      0.86,
+      2.61,
+      0.18
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#BFF6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 6,
+     "duracao_s": 6,
+     "intervalos_s": [
+      [
+       0,
+       6
+      ]
+     ],
+     "quantidadeSimultaneaMax": 14,
+     "opacidadeMax": 0.8,
+     "escalaMin_m": [
+      0.025,
+      0.025,
+      0.025
+     ],
+     "escalaMax_m": [
+      0.025,
+      0.025,
+      0.025
+     ],
+     "nasceEm_m": [
+      -0.922,
+      2.319,
+      -0.572
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_4",
+      "distancia_m": 0.819
+     },
+     "terminaEm_m": [
+      -0.922,
+      1.676,
+      -0.572
+     ],
+     "regiaoMin_m": [
+      -1.761,
+      0.501,
+      -1.056
+     ],
+     "regiaoMax_m": [
+      1.678,
+      3.499,
+      -0.05
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 6,
+     "duracao_s": 6,
+     "intervalos_s": [
+      [
+       0,
+       6
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      5,
+      5,
+      5
+     ],
+     "escalaMax_m": [
+      5,
+      5,
+      5
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.07
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      1.75,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "animacao": "Sealed_Ruins_Unseal",
+   "duracao_s": 7.5,
+   "loop": false,
+   "impacto_s": null,
+   "impactoFonte": null,
+   "etapas": [
+    {
+     "nome": "Runas acendem",
+     "inicio_s": 0,
+     "fim_s": 1.6
+    },
+    {
+     "nome": "Selo acelera",
+     "inicio_s": 1.6,
+     "fim_s": 2.8
+    },
+    {
+     "nome": "Estilhaça",
+     "inicio_s": 2.8,
+     "fim_s": 3.2
+    },
+    {
+     "nome": "Portas abrem",
+     "inicio_s": 3.2,
+     "fim_s": 4.8
+    },
+    {
+     "nome": "Luz e poeira",
+     "inicio_s": 4.8,
+     "fim_s": 7.5
+    }
+   ],
+   "materiaisAnimados": [
+    {
+     "material": "runa_porta",
+     "prop": "intensidade emissiva",
+     "min": 0.4,
+     "max": 2.4,
+     "t0": 0.03333333333333333,
+     "t1": 4.966666666666667
+    },
+    {
+     "material": "portal_interior",
+     "prop": "intensidade emissiva",
+     "min": 0,
+     "max": 2.2,
+     "t0": 3.2333333333333334,
+     "t1": 7.5
+    }
+   ],
+   "efeitos": [
+    {
+     "etapa": null,
+     "metodo": "vring",
+     "forma": "thin",
+     "formaDescricao": "anel fino (raio 1)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 2.833,
+     "duracao_s": 2.833,
+     "intervalos_s": [
+      [
+       0,
+       2.833
+      ]
+     ],
+     "quantidadeSimultaneaMax": 3,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.55,
+      0.55,
+      0.55
+     ],
+     "escalaMax_m": [
+      1.12,
+      1.12,
+      1.12
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.07
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      1.75,
+      0.2
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "box",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 4.167,
+     "duracao_s": 4.167,
+     "intervalos_s": [
+      [
+       0,
+       4.167
+      ]
+     ],
+     "quantidadeSimultaneaMax": 31,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.04,
+      0.04,
+      0.02
+     ],
+     "escalaMax_m": [
+      0.16,
+      1,
+      0.02
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.178
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.092
+     },
+     "terminaEm_m": [
+      1.252,
+      0.5,
+      -0.646
+     ],
+     "regiaoMin_m": [
+      -3.881,
+      0.5,
+      -3.114
+     ],
+     "regiaoMax_m": [
+      3.491,
+      4,
+      0.18
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "zig",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 2.833,
+     "duracao_s": 2.833,
+     "intervalos_s": [
+      [
+       0,
+       2.833
+      ]
+     ],
+     "quantidadeSimultaneaMax": 6,
+     "opacidadeMax": 0.6,
+     "escalaMin_m": [
+      0.03,
+      0.03,
+      0.308
+     ],
+     "escalaMax_m": [
+      0.03,
+      0.03,
+      0.538
+     ],
+     "nasceEm_m": [
+      0.003,
+      1.668,
+      -1.064
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 1.336
+     },
+     "terminaEm_m": [
+      0.003,
+      1.649,
+      -1.042
+     ],
+     "regiaoMin_m": [
+      -0.054,
+      1.539,
+      -2.12
+     ],
+     "regiaoMax_m": [
+      0.058,
+      1.762,
+      0.021
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 7.5,
+     "duracao_s": 7.5,
+     "intervalos_s": [
+      [
+       0,
+       7.5
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      6,
+      6,
+      6
+     ],
+     "escalaMax_m": [
+      6,
+      6,
+      6
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.07
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      1.75,
+      0.2
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "light",
+     "forma": "luz",
+     "formaDescricao": "luz pontual",
+     "cor": "#AFF5FF",
+     "mistura": "aditiva",
+     "inicio_s": 0,
+     "fim_s": 7.5,
+     "duracao_s": 7.5,
+     "intervalos_s": [
+      [
+       0,
+       7.5
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      7,
+      7,
+      7
+     ],
+     "escalaMax_m": [
+      7,
+      7,
+      7
+     ],
+     "nasceEm_m": [
+      0,
+      1.7,
+      -0.4
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.672
+     },
+     "terminaEm_m": [
+      0,
+      1.7,
+      -0.4
+     ],
+     "regiaoMin_m": [
+      0,
+      1.7,
+      -0.4
+     ],
+     "regiaoMax_m": [
+      0,
+      1.7,
+      -0.4
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "box",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#E8FDFF",
+     "mistura": "aditiva",
+     "inicio_s": 0.2,
+     "fim_s": 7.5,
+     "duracao_s": 7.3,
+     "intervalos_s": [
+      [
+       0.2,
+       2.833
+      ],
+      [
+       3.217,
+       7.5
+      ]
+     ],
+     "quantidadeSimultaneaMax": 8,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.001,
+      0.08,
+      0.02
+     ],
+     "escalaMax_m": [
+      1.8,
+      2.5,
+      0.02
+     ],
+     "nasceEm_m": [
+      -0.857,
+      1.819,
+      0.18
+     ],
+     "nascePertoDe": {
+      "osso": "Porta_E",
+      "distancia_m": 0.454
+     },
+     "terminaEm_m": [
+      0,
+      1.73,
+      0.52
+     ],
+     "regiaoMin_m": [
+      -0.86,
+      0.89,
+      0.18
+     ],
+     "regiaoMax_m": [
+      0.86,
+      2.61,
+      0.52
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 0.2,
+     "fim_s": 2.833,
+     "duracao_s": 2.633,
+     "intervalos_s": [
+      [
+       0.2,
+       2.833
+      ]
+     ],
+     "quantidadeSimultaneaMax": 8,
+     "opacidadeMax": 0.5,
+     "escalaMin_m": [
+      0.14,
+      0.14,
+      0.14
+     ],
+     "escalaMax_m": [
+      0.14,
+      0.14,
+      0.14
+     ],
+     "nasceEm_m": [
+      -0.857,
+      1.819,
+      0.16
+     ],
+     "nascePertoDe": {
+      "osso": "Porta_E",
+      "distancia_m": 0.464
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.16
+     ],
+     "regiaoMin_m": [
+      -0.86,
+      0.89,
+      0.16
+     ],
+     "regiaoMax_m": [
+      0.86,
+      2.61,
+      0.16
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "zig",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#BFFAFF",
+     "mistura": "aditiva",
+     "inicio_s": 1.717,
+     "fim_s": 3.383,
+     "duracao_s": 1.667,
+     "intervalos_s": [
+      [
+       1.717,
+       3.383
+      ]
+     ],
+     "quantidadeSimultaneaMax": 25,
+     "opacidadeMax": 0.9,
+     "escalaMin_m": [
+      0.03,
+      0.03,
+      0.174
+     ],
+     "escalaMax_m": [
+      0.03,
+      0.03,
+      0.45
+     ],
+     "nasceEm_m": [
+      0.037,
+      2.242,
+      0.239
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.494
+     },
+     "terminaEm_m": [
+      -0.124,
+      1.918,
+      0.26
+     ],
+     "regiaoMin_m": [
+      -0.604,
+      1.141,
+      0.194
+     ],
+     "regiaoMax_m": [
+      0.177,
+      2.778,
+      0.37
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FF8A3A",
+     "mistura": "aditiva",
+     "inicio_s": 1.817,
+     "fim_s": 3.067,
+     "duracao_s": 1.25,
+     "intervalos_s": [
+      [
+       1.817,
+       3.067
+      ]
+     ],
+     "quantidadeSimultaneaMax": 6,
+     "opacidadeMax": 0.9,
+     "escalaMin_m": [
+      0.1,
+      0.1,
+      0.1
+     ],
+     "escalaMax_m": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "nasceEm_m": [
+      0.85,
+      2.459,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_0",
+      "distancia_m": 0.441
+     },
+     "terminaEm_m": [
+      -0.85,
+      2.893,
+      0
+     ],
+     "regiaoMin_m": [
+      -0.85,
+      1.41,
+      0
+     ],
+     "regiaoMax_m": [
+      0.85,
+      2.898,
+      0.25
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#FFB25A",
+     "mistura": "aditiva",
+     "inicio_s": 1.817,
+     "fim_s": 3.067,
+     "duracao_s": 1.25,
+     "intervalos_s": [
+      [
+       1.817,
+       3.067
+      ]
+     ],
+     "quantidadeSimultaneaMax": 25,
+     "opacidadeMax": 0.997,
+     "escalaMin_m": [
+      0.03,
+      0.03,
+      0.03
+     ],
+     "escalaMax_m": [
+      0.03,
+      0.03,
+      0.03
+     ],
+     "nasceEm_m": [
+      0.849,
+      2.616,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_0",
+      "distancia_m": 0.284
+     },
+     "terminaEm_m": [
+      -0.805,
+      3.467,
+      0
+     ],
+     "regiaoMin_m": [
+      -0.835,
+      2.603,
+      0
+     ],
+     "regiaoMax_m": [
+      0.941,
+      3.638,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#DFFBFF",
+     "mistura": "aditiva",
+     "inicio_s": 2.817,
+     "fim_s": 3.783,
+     "duracao_s": 0.967,
+     "intervalos_s": [
+      [
+       2.817,
+       3.783
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.983,
+     "escalaMin_m": [
+      0.528,
+      0.528,
+      0.528
+     ],
+     "escalaMax_m": [
+      3,
+      3,
+      3
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.07
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      1.75,
+      0.2
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "vring",
+     "forma": "ring",
+     "formaDescricao": "anel plano (raio externo 1, interno 0,8)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 2.817,
+     "fim_s": 3.783,
+     "duracao_s": 0.967,
+     "intervalos_s": [
+      [
+       2.817,
+       3.783
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.983,
+     "escalaMin_m": [
+      1.197,
+      1.197,
+      1.197
+     ],
+     "escalaMax_m": [
+      5,
+      5,
+      5
+     ],
+     "nasceEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 0.07
+     },
+     "terminaEm_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      1.75,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      1.75,
+      0.2
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "ring",
+     "forma": "ring",
+     "formaDescricao": "anel plano (raio externo 1, interno 0,8)",
+     "cor": "#5FE6FF",
+     "mistura": "aditiva",
+     "inicio_s": 2.817,
+     "fim_s": 3.783,
+     "duracao_s": 0.967,
+     "intervalos_s": [
+      [
+       2.817,
+       3.783
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 0.983,
+     "escalaMin_m": [
+      1.246,
+      1.246,
+      1.246
+     ],
+     "escalaMax_m": [
+      6,
+      6,
+      6
+     ],
+     "nasceEm_m": [
+      0,
+      0.5,
+      0
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.5
+     },
+     "terminaEm_m": [
+      0,
+      0.5,
+      0
+     ],
+     "regiaoMin_m": [
+      0,
+      0.5,
+      0
+     ],
+     "regiaoMax_m": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#8F8A80",
+     "mistura": "normal",
+     "inicio_s": 3.2,
+     "fim_s": 5.433,
+     "duracao_s": 2.233,
+     "intervalos_s": [
+      [
+       3.2,
+       5.433
+      ]
+     ],
+     "quantidadeSimultaneaMax": 14,
+     "opacidadeMax": 0.5,
+     "escalaMin_m": [
+      0.2,
+      0.2,
+      0.2
+     ],
+     "escalaMax_m": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "nasceEm_m": [
+      -0.563,
+      0.5,
+      0.1
+     ],
+     "nascePertoDe": {
+      "osso": "Base",
+      "distancia_m": 0.76
+     },
+     "terminaEm_m": [
+      -0.737,
+      1.096,
+      -0.794
+     ],
+     "regiaoMin_m": [
+      -1.076,
+      0.5,
+      -0.8
+     ],
+     "regiaoMax_m": [
+      1.026,
+      1.1,
+      0.1
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "bolt",
+     "forma": "box",
+     "formaDescricao": "caixa (1×1×1)",
+     "cor": "#AFF5FF",
+     "mistura": "aditiva",
+     "inicio_s": 3.217,
+     "fim_s": 7.5,
+     "duracao_s": 4.283,
+     "intervalos_s": [
+      [
+       3.217,
+       7.5
+      ]
+     ],
+     "quantidadeSimultaneaMax": 9,
+     "opacidadeMax": 0.12,
+     "escalaMin_m": [
+      0.18,
+      0.18,
+      6.503
+     ],
+     "escalaMax_m": [
+      0.18,
+      0.18,
+      8.54
+     ],
+     "nasceEm_m": [
+      0,
+      1.349,
+      -2.75
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 3.046
+     },
+     "terminaEm_m": [
+      0,
+      1.349,
+      -2.75
+     ],
+     "regiaoMin_m": [
+      -3.78,
+      1.084,
+      -2.75
+     ],
+     "regiaoMax_m": [
+      3.78,
+      1.609,
+      -2.75
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "sph",
+     "forma": "sph",
+     "formaDescricao": "esfera (raio 1)",
+     "cor": "#CFFAFF",
+     "mistura": "aditiva",
+     "inicio_s": 4.617,
+     "fim_s": 7.5,
+     "duracao_s": 2.883,
+     "intervalos_s": [
+      [
+       4.617,
+       7.5
+      ]
+     ],
+     "quantidadeSimultaneaMax": 24,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "escalaMax_m": [
+      0.04,
+      0.04,
+      0.04
+     ],
+     "nasceEm_m": [
+      0.021,
+      1.59,
+      -0.982
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_Selo",
+      "distancia_m": 1.262
+     },
+     "terminaEm_m": [
+      0.074,
+      1.467,
+      -0.884
+     ],
+     "regiaoMin_m": [
+      -2.771,
+      0.084,
+      -3.048
+     ],
+     "regiaoMax_m": [
+      2.791,
+      3.42,
+      0.5
+     ]
+    },
+    {
+     "etapa": null,
+     "metodo": "label",
+     "forma": "texto",
+     "formaDescricao": "texto flutuante (BillboardGui)",
+     "cor": null,
+     "mistura": "normal",
+     "texto": "Ruínas abertas",
+     "inicio_s": 5.017,
+     "fim_s": 7.5,
+     "duracao_s": 2.483,
+     "intervalos_s": [
+      [
+       5.017,
+       7.5
+      ]
+     ],
+     "quantidadeSimultaneaMax": 1,
+     "opacidadeMax": 1,
+     "escalaMin_m": [
+      1,
+      1,
+      1
+     ],
+     "escalaMax_m": [
+      1,
+      1,
+      1
+     ],
+     "nasceEm_m": [
+      0,
+      4.4,
+      0.2
+     ],
+     "nascePertoDe": {
+      "osso": "Talisma_2",
+      "distancia_m": 1.513
+     },
+     "terminaEm_m": [
+      0,
+      4.4,
+      0.2
+     ],
+     "regiaoMin_m": [
+      0,
+      4.4,
+      0.2
+     ],
+     "regiaoMax_m": [
+      0,
+      4.4,
+      0.2
+     ]
+    }
+   ]
+  }
+ ]
+}
