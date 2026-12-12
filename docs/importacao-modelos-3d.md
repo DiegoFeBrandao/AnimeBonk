@@ -38,6 +38,8 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
 - Com o giro de 180°, a frente do modelo (fechadura do baú) fica pra +Z: no jogo vai precisar de `GiroY = 180`.
 - **Animações publicadas (grupo AnimeBonk):** `Chest_Idle` = `rbxassetid://77005340340094`,
   `Chest_Open` = `rbxassetid://84430508734957` (já com as 2 correções).
+  `Cursed_Chest_Idle` = `rbxassetid://81428080124448`, `Cursed_Chest_Open` = `rbxassetid://78222509733050`
+  (2026-12-12, mesmas correções; originais sem correção em `ServerStorage/CursedChest_AnimOriginal`).
 - **Qual baú usa qual modelo (Diego, 2026-11-30):** pago = `Chest`; especial (roxo, do desafio) = `Cursed_Chest`;
   grátis (dourado) = continua a Part até o Diego criar o modelo dele.
 - **Pendente (Diego pediu, 2026-11-30):** refazer no jogo o que não atravessa a importação: o "achatar/esticar"

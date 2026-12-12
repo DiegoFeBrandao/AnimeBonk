@@ -1574,6 +1574,13 @@ Pendente: teste do Diego; apagar os 2 `Chest` extras do Workspace e `ServerStora
 `Cursed_Chest` (importar), grátis = Part até o Diego criar o modelo; achatar/esticar e VFX das fichas; nomes de terceiros em
 `docs/antes-do-lancamento.md`.
 
+**Baú especial com modelo 3D (2026-12-12, implementado, falta teste do Diego)**: `Cursed_Chest` importado e animações
+publicadas no grupo (`Cursed_Chest_Idle` 81428080124448, `Cursed_Chest_Open` 78222509733050). Molde
+`ReplicatedStorage/Modelos/Baus/Especial` (Partida; pivô no chão, GiroY 180, Atomic, sem InitialPoses) e `Definicoes/Baus.Especial`
+com modelo + animações (nos 2 places). Nenhum script mudou (o `BauSystem` já era genérico). Pendente: teste do Diego (frente do
+baú/`GiroY`, altura no chão); apagar os 3 `Cursed_Chest` do Workspace, `ServerStorage/CursedChest_AnimOriginal` e o
+`RBX_ANIMSAVES` depois do teste; grátis continua Part.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;
