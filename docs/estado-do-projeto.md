@@ -1587,6 +1587,12 @@ republicadas com IDs novos e trocadas no `Definicoes/Baus` dos 2 places. Prompt 
 Limpeza feita em 2026-12-13: `Chest`/`Cursed_Chest` soltos no Workspace, `CursedChest_AnimOriginal`, `AnimParaRepublicar` e
 `RBX_ANIMSAVES` apagados do Partida (os moldes em `ReplicatedStorage/Modelos/Baus` ficam).
 
+**Challenge Totem com modelo 3D (2026-12-13, implementado, falta teste do Diego)**: 1º objeto do export v2. Molde novo em
+`Moldes/Objetos/ChallengeTotem` (8 studs, AnimationController + Animator; antigo em `ServerStorage/MoldesAntigos`).
+`Definicoes/Objetos` ganhou `animIdle`/`animUsar` (nos 2 places) e o `ObjetoSystem` toca as duas de forma genérica
+(`tocarIdle` ao criar; `tocarUso` chamado no `REGRAS.desafio`, volta pro Idle quando acaba). Pendente: teste; depois
+apagar `Challenge_Totem*` do Workspace, `RBX_ANIMSAVES` e `ServerStorage/AnimOriginal`.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;

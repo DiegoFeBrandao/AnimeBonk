@@ -39,6 +39,17 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   jeitos). A prévia do importador sempre mostra a animação errada. Nos modelos do export v2 o `GiroY` deve ser 0
   (confirmar ao ligar o primeiro no jogo). Fluxo: o Diego importa em lotes sem publicar, o Claude corrige as
   `KeyframeSequence`, o Diego confere e publica.
+- **Correção exata (2026-12-13, substitui as 2 correções acima nos próximos modelos):** script em
+  `docs/ferramentas/corrigir-animacao-importada.luau`. Por osso: `P' = T⁻¹ · Ry(180) · (T · P) · Ry(180)⁻¹`, com
+  T = posição de repouso do osso no Roblox (identidade no `Root`). Não depende de a animação começar em repouso nem
+  de os ossos só girarem. Conferido no Challenge_Totem contra a pasta `verificacao/` do export (Seg_1: +8,4° Y /
+  −1,9° Z no glTF → +8,4° / +1,9° no Roblox, deslocamento zero). Guarda o original em `ServerStorage/AnimOriginal`
+  e marca o atributo `Corrigida`. **Ordem: importar → Claude corrige → só então publicar** (publicar antes sai sem
+  correção, aconteceu no 1º envio do Totem).
+- **Challenge_Totem (2026-12-13):** `Challenge_Totem_Idle` = `rbxassetid://82000868453412`,
+  `Challenge_Totem_Challenge` = `rbxassetid://126613463666449`. Molde `ReplicatedStorage/Moldes/Objetos/ChallengeTotem`
+  reduzido com `ScaleTo` pra 8 studs (escala 0,3654), pivô no chão, sem colisão; o molde antigo (Parts) está em
+  `ServerStorage/MoldesAntigos`.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
   `Heartbeat` chamando `Animator:StepAnimations(dt)`; no fim parar as tracks, zerar `Bone.Transform` e apagar o
   `Animator` criado.
