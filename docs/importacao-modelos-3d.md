@@ -48,7 +48,7 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   correção, aconteceu no 1º envio do Totem).
 - **Challenge_Totem (2026-12-13):** `Challenge_Totem_Idle` = `rbxassetid://82000868453412`,
   `Challenge_Totem_Challenge` = `rbxassetid://126613463666449`. Molde `ReplicatedStorage/Moldes/Objetos/ChallengeTotem`
-  reduzido com `ScaleTo` pra 8 studs (escala 0,3654), pivô no chão, sem colisão; o molde antigo (Parts) está em
+  reduzido com `ScaleTo` pra 16 studs (escala 0,7308; era 8, o Diego pediu 2x em 2026-12-13), pivô no chão, sem colisão; o molde antigo (Parts) está em
   `ServerStorage/MoldesAntigos`.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
   `Heartbeat` chamando `Animator:StepAnimations(dt)`; no fim parar as tracks, zerar `Bone.Transform` e apagar o
