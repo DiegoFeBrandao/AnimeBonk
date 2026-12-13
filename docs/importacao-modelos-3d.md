@@ -32,6 +32,13 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   2. gira o rig 180° em Y (frente do glTF ≠ frente do Roblox) mas não as poses → conjugar cada pose:
      `Ry(180) * pose * Ry(180):Inverse()`.
   Ordem: 1 depois 2. Conferido no Chest: tampa encaixada, Idle levanta até ~17°, Open abre até ~128° pra trás.
+- **Export v2 (2026-12-12, `AnimeBonk_Mapa_Todos_Roblox_2.zip`, glTF puro com frente +Z):** testado com o Chest e
+  as 2 correções **continuam necessárias**. O importador gira malha e ossos 180° (a dobradiça vai pra +Z e a
+  fechadura fica na frente do Roblox, -Z), mas deixa as chaves da animação no espaço do glTF: a tampa chega com
+  -2,68 studs em Z e gira pra dentro do baú. "Keep Zero Influence Bones" não mudou nada (o `Root` vem dos dois
+  jeitos). A prévia do importador sempre mostra a animação errada. Nos modelos do export v2 o `GiroY` deve ser 0
+  (confirmar ao ligar o primeiro no jogo). Fluxo: o Diego importa em lotes sem publicar, o Claude corrige as
+  `KeyframeSequence`, o Diego confere e publica.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
   `Heartbeat` chamando `Animator:StepAnimations(dt)`; no fim parar as tracks, zerar `Bone.Transform` e apagar o
   `Animator` criado.

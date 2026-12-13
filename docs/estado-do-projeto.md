@@ -1580,6 +1580,8 @@ publicadas no grupo (`Cursed_Chest_Idle` 81428080124448, `Cursed_Chest_Open` 782
 com modelo + animações (nos 2 places). Nenhum script mudou (o `BauSystem` já era genérico). Pendente: teste do Diego (frente do
 baú/`GiroY`, altura no chão); apagar os 3 `Cursed_Chest` do Workspace, `ServerStorage/CursedChest_AnimOriginal` e o
 `RBX_ANIMSAVES` depois do teste; grátis continua Part.
+Comando de QA `bauEspecial` (2026-12-12, só no Partida): `QaSystem` + `BauSystem.qaCriarEspecial` + botão "Special Chest"
+no painel Admin (`AdminComandos`); cria o baú do desafio a 6 studs do herói, com a raridade lida do `ChallengeTotem`.
 
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
