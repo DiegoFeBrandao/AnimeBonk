@@ -1592,6 +1592,7 @@ Limpeza feita em 2026-12-13: `Chest`/`Cursed_Chest` soltos no Workspace, `Cursed
 `Definicoes/Objetos` ganhou `animIdle`/`animUsar` (nos 2 places) e o `ObjetoSystem` toca as duas de forma genérica
 (`tocarIdle` ao criar; `tocarUso` chamado no `REGRAS.desafio`, volta pro Idle quando acaba). Pendente: teste; depois
 apagar `Challenge_Totem*` do Workspace, `RBX_ANIMSAVES` e `ServerStorage/AnimOriginal`.
+Comando de QA `totem` (botão "Challenge Totem" no painel Admin): `ObjetoSystem.qaCriar` cria o Totem a 8 studs do herói, de frente pra ele.
 
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
