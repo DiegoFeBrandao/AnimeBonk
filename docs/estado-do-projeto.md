@@ -1561,10 +1561,10 @@ stones, estruturas) e personagens com animações e VFX. Nada importado ainda; f
 regras do Roblox conferidas e o prompt de exportação estão em `docs/importacao-modelos-3d.md`. Próximo passo: testar com um
 baú e um personagem antes do resto.
 
-**Baú pago com modelo 3D (2026-11-30, implementado, falta teste do Diego)**: export do Claude Design chegou (23 objetos, sem
+**Baú pago com modelo 3D (2026-11-30, testado e aprovado pelo Diego em 2026-12-13)**: export do Claude Design chegou (23 objetos, sem
 personagens; GLBs fora do repo em `C:\dev\Pessoal\games\AnimeBonk-modelos\`, manifesto e fichas de VFX em `arte/modelos-3d/`).
 `Chest` importado em "medidor", poses corrigidas (deslocamento + giro de 180° do importador, ver doc de importação) e animações
-publicadas no grupo (`Chest_Idle` 77005340340094, `Chest_Open` 84430508734957). Partida: molde `ReplicatedStorage/Modelos/Baus/Pago`
+publicadas no grupo (`Chest_Idle` 90483424674792, `Chest_Open` 96873737294951). Partida: molde `ReplicatedStorage/Modelos/Baus/Pago`
 (GiroY 180, Atomic); `Shared/Definicoes/Baus` (novo, nos 2 places: modelo/animações por tipo, Part de fallback do grátis/especial);
 `Config.BauAberturaMax = 6` (nos 2 places); `BauSystem` clona o modelo, toca o Idle em loop no servidor e, ao abrir, recompensa na
 hora + animação de abrir em `workspace.BausAbrindo` e destrói no fim (ou no teto); `DescobertaSystem`/`ZonaHudController` usam
@@ -1574,14 +1574,18 @@ Pendente: teste do Diego; apagar os 2 `Chest` extras do Workspace e `ServerStora
 `Cursed_Chest` (importar), grátis = Part até o Diego criar o modelo; achatar/esticar e VFX das fichas; nomes de terceiros em
 `docs/antes-do-lancamento.md`.
 
-**Baú especial com modelo 3D (2026-12-12, implementado, falta teste do Diego)**: `Cursed_Chest` importado e animações
-publicadas no grupo (`Cursed_Chest_Idle` 81428080124448, `Cursed_Chest_Open` 78222509733050). Molde
+**Baú especial com modelo 3D (2026-12-12, testado e aprovado pelo Diego em 2026-12-13)**: `Cursed_Chest` importado e animações
+publicadas no grupo (`Cursed_Chest_Idle` 91448744455595, `Cursed_Chest_Open` 137548531123480). Molde
 `ReplicatedStorage/Modelos/Baus/Especial` (Partida; pivô no chão, GiroY 180, Atomic, sem InitialPoses) e `Definicoes/Baus.Especial`
 com modelo + animações (nos 2 places). Nenhum script mudou (o `BauSystem` já era genérico). Pendente: teste do Diego (frente do
 baú/`GiroY`, altura no chão); apagar os 3 `Cursed_Chest` do Workspace, `ServerStorage/CursedChest_AnimOriginal` e o
 `RBX_ANIMSAVES` depois do teste; grátis continua Part.
 Comando de QA `bauEspecial` (2026-12-12, só no Partida): `QaSystem` + `BauSystem.qaCriarEspecial` + botão "Special Chest"
 no painel Admin (`AdminComandos`); cria o baú do desafio a 6 studs do herói, com a raridade lida do `ChallengeTotem`.
+Mesmo dia: as 4 animações dos baús tinham sido publicadas como o `ObjectValue` do `RBX_ANIMSAVES` (inválidas em Play);
+republicadas com IDs novos e trocadas no `Definicoes/Baus` dos 2 places. Prompt dos baús sem segurar (`HoldDuration = 0`).
+Limpeza feita em 2026-12-13: `Chest`/`Cursed_Chest` soltos no Workspace, `CursedChest_AnimOriginal`, `AnimParaRepublicar` e
+`RBX_ANIMSAVES` apagados do Partida (os moldes em `ReplicatedStorage/Modelos/Baus` ficam).
 
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 

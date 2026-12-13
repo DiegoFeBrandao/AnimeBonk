@@ -43,9 +43,9 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   `Heartbeat` chamando `Animator:StepAnimations(dt)`; no fim parar as tracks, zerar `Bone.Transform` e apagar o
   `Animator` criado.
 - Com o giro de 180°, a frente do modelo (fechadura do baú) fica pra +Z: no jogo vai precisar de `GiroY = 180`.
-- **Animações publicadas (grupo AnimeBonk):** `Chest_Idle` = `rbxassetid://77005340340094`,
-  `Chest_Open` = `rbxassetid://84430508734957` (já com as 2 correções).
-  `Cursed_Chest_Idle` = `rbxassetid://81428080124448`, `Cursed_Chest_Open` = `rbxassetid://78222509733050`
+- **Animações publicadas (grupo AnimeBonk):** `Chest_Idle` = `rbxassetid://90483424674792`,
+  `Chest_Open` = `rbxassetid://96873737294951` (já com as 2 correções).
+  `Cursed_Chest_Idle` = `rbxassetid://91448744455595`, `Cursed_Chest_Open` = `rbxassetid://137548531123480`
   (2026-12-12, mesmas correções; originais sem correção em `ServerStorage/CursedChest_AnimOriginal`).
 - **Qual baú usa qual modelo (Diego, 2026-11-30):** pago = `Chest`; especial (roxo, do desafio) = `Cursed_Chest`;
   grátis (dourado) = continua a Part até o Diego criar o modelo dele.
@@ -54,6 +54,10 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   fumaça). Plano: tween de tamanho no `MeshPart` sincronizado com a animação + efeitos no cliente.
 - Publicar: botão direito na `KeyframeSequence` → "Salvar no Roblox…" com o **grupo** como dono (o Studio em
   português não mostra "Animation Editor" na aba Avatar).
+  **Cuidado:** clicar no `ObjectValue` do modelo (`RBX_ANIMSAVES/<Modelo>`) em vez da `KeyframeSequence` de dentro dele
+  publica um asset de animação inválido: em Play dá `AnimationClip loaded is not valid` e o baú fica parado. Foi o que
+  aconteceu com as 4 dos baús (2026-12-12); as `KeyframeSequence` certas foram tiradas dos próprios assets e postas em
+  `ServerStorage/AnimParaRepublicar` (Partida) e republicadas com IDs novos (os de cima).
 
 ## Regras do Roblox conferidas na documentação (2026-11-26)
 
