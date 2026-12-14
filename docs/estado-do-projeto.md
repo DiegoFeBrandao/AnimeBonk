@@ -1603,7 +1603,7 @@ nos 2 places) ganhou `molde`/`animIdle`/`animCarga`; só o `comum` usa modelo pr
 está no círculo. Comando de QA `chakra <tier>` (botão "Chakra Stone" no painel Admin): cria a pedra do tier a 8 studs do herói.
 Limpeza feita (Workspace, `RBX_ANIMSAVES`, `AnimOriginal`).
 
-**Rare/Epic Chakra Stone e Cursed Altar com modelo 3D (2026-12-14, aguardando teste do Diego)**: moldes
+**Rare/Epic Chakra Stone e Cursed Altar com modelo 3D (2026-12-14, testados e aprovados pelo Diego, junto com o contador)**: moldes
 `Moldes/Objetos/ChakraStoneRaro` (tamanho original, Meter), `ChakraStoneEpico` e `CursedAltar` (importados em Stud → `ScaleTo(1/0,28)`),
 pivô no osso `Root`, sem colisão. O altar antigo (Parts) foi pra `ServerStorage/MoldesAntigos`. Só a Golden continua no molde
 `ChakraStone` colorido. `CursedAltar` ganhou `animIdle`/`animUsar` (Pact): o `REGRAS.modificadorRun` chama `tocarUso`, e o
@@ -1611,7 +1611,7 @@ pivô no osso `Root`, sem colisão. O altar antigo (Parts) foi pra `ServerStorag
 `limparTudo` apaga na hora).
 Comando de QA **`estrutura <id>`** (botão "Spawn Structure" no painel Admin, lista de todos os objetos + `ChakraStone_raro/epico/dourado`):
 `ObjetoSystem.qaCriar` cria qualquer objeto a 8 studs do herói, com a mesma preparação do sorteio (tier, par do espelho, preço).
-Os modelos importados ainda estão no Workspace e as KeyframeSequence em `RBX_ANIMSAVES`/`AnimOriginal`: a limpeza fica pra depois da aprovação.
+Limpeza feita (Workspace, `RBX_ANIMSAVES`, `AnimOriginal`). VFX fica pra depois.
 
 **Contador da Chakra Stone de 1 em 1 (2026-12-14, pedido do Diego)**: o `ObjetoSystem.passoCarga` não escreve mais a % no rótulo;
 grava o atributo `Carga` (0-100) no modelo. O `ObjetoController` (cliente) registra as pedras com esse atributo no `passoRotulos` e,
