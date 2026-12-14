@@ -1630,6 +1630,16 @@ Limpeza do Workspace/`RBX_ANIMSAVES`/`AnimOriginal` depois da aprovação.
 **Botão Immortal no painel Admin (2026-12-14, pedido do Diego)**: na barra do título, ao lado do X, "Immortal: ON/OFF" manda
 `invulneravel 1|0`. O `QaSystem` (`definirImortal`) liga/desliga `HeroiSystem.qaInvulneraveis` e marca o atributo `QaImortal` no
 jogador (`cair`/`cairTodos` desmarcam); o `AdminController` pinta o botão pelo atributo.
+Ao lado, **"Mobs: ON/OFF"** (comando `mobs 0|1`, também na aba Match): `InimigoSystem.qaSemMobs` faz o `spawnarComum` devolver
+id 0 (nada nasce: ondas, eventos, invocações, desafio); o `qaSpawnar` (Spawn Enemies) passa por cima; chefes não são afetados. Ao
+desligar mata os comuns. Estado no atributo `QaSemMobs` do ReplicatedStorage.
+
+**Ajustes do lote 3 (2026-12-14, feedback do Diego)**: Healing Berry aprovada. **Gold Vein**: os traços eram as rachaduras
+(escondidas a 100 studs) passando esticadas pela tela: na `Gold_Vein_Hit` o quadro antes de cada pulo virou easing `Constant`
+(precisa republicar) e o objeto ganhou `animTransicao = 0` (campo novo de `Definicoes/Objetos`: troca Idle↔uso sem transição).
+**Spring Mushroom**: sem prompt; `regra.toque = true` cria uma Part `Gatilho` invisível do tamanho do modelo e o `Touched` do
+personagem chama o mesmo `usar` (TesteLogica aceita objeto sem prompt quando `toque`). **Sealed Ruins**: "meio feio", aguardando
+o Diego dizer o quê.
 
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
