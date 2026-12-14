@@ -1640,6 +1640,13 @@ desligar mata os comuns. Estado no atributo `QaSemMobs` do ReplicatedStorage.
 **Spring Mushroom**: sem prompt; `regra.toque = true` cria uma Part `Gatilho` invisível do tamanho do modelo e o `Touched` do
 personagem chama o mesmo `usar` (TesteLogica aceita objeto sem prompt quando `toque`). **Sealed Ruins**: ok; fica "feia" só por
 falta do VFX (vem na fase de VFX, junto com os outros).
+Lote 3 **aprovado** pelo Diego (2026-12-14): Gold Vein ok mesmo sem republicar a Hit (a versão com easing `Constant` ficou em
+`ServerStorage/AnimParaRepublicar`, caso apareça um risco rápido na rachadura), cogumelo de encostar ok, monge ok. Limpeza feita
+(Workspace, `RBX_ANIMSAVES`, `AnimOriginal`).
+
+**Rugido tirado (2026-12-14, pedido do Diego)**: o som `chefe` não toca mais no banner de evento do diretor (`DiretorController`:
+Siege começando/quebrado, Swarm, Fog, Eclipse etc.) nem quando aparece chefe (`AudioController.aoChefe`). O som continua no `Util/Som`,
+sem uso.
 
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
