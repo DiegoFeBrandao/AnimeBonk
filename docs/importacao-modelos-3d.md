@@ -50,6 +50,11 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   `Challenge_Totem_Challenge` = `rbxassetid://126613463666449`. Molde `ReplicatedStorage/Moldes/Objetos/ChallengeTotem`
   reduzido com `ScaleTo` pra 16 studs (escala 0,7308; era 8, o Diego pediu 2x em 2026-12-13), pivô no chão, sem colisão; o molde antigo (Parts) está em
   `ServerStorage/MoldesAntigos`.
+- **Common_Chakra_Stone (2026-12-14):** `Common_Chakra_Stone_Idle` = `rbxassetid://136277286297258`,
+  `Common_Chakra_Stone_Channel` = `rbxassetid://85026519349524` (corrigidas com o script exato antes de publicar). Molde
+  `Moldes/Objetos/ChakraStoneComum` no tamanho original, pivô no osso `Root`.
+- **O Diego não consegue conferir as animações no Animation Editor**: ele confere no jogo (Play), invocando o objeto por
+  comando de QA. Fluxo real: importar → Claude corrige → Diego publica → Claude liga + cria o comando → Diego vê no Play.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
   `Heartbeat` chamando `Animator:StepAnimations(dt)`; no fim parar as tracks, zerar `Bone.Transform` e apagar o
   `Animator` criado.

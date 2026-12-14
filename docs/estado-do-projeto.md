@@ -1594,6 +1594,15 @@ Limpeza feita em 2026-12-13: `Chest`/`Cursed_Chest` soltos no Workspace, `Cursed
 `RBX_ANIMSAVES`, `ServerStorage/AnimOriginal`).
 Comando de QA `totem` (botão "Challenge Totem" no painel Admin): `ObjetoSystem.qaCriar` cria o Totem a 8 studs do herói, de frente pra ele.
 
+**Common Chakra Stone com modelo 3D (2026-12-14, aguardando teste do Diego)**: 2º objeto do export v2. Molde novo em
+`Moldes/Objetos/ChakraStoneComum` (tamanho original ~15,7 × 7,6 × 14,6 studs, pivô no chão no centro dos 3 cristais = osso
+`Root`, sem colisão, AnimationController + Animator, `Anel` copiado do molde antigo, `Altura` = 4). `TierCarga` (Definicoes/Objetos,
+nos 2 places) ganhou `molde`/`animIdle`/`animCarga`; só o `comum` usa modelo próprio. Raro/épico/dourado continuam no molde
+`ChakraStone` colorido até ganharem o deles. `ObjetoSystem`: `aplicarTier` (visual do tier num lugar só; troca o modelo por
+`trocarModelo`, que leva rótulo/prompt/atributos, e toca o Idle do tier) e `passoCarga` toca `animCarga` em loop enquanto alguém
+está no círculo. Comando de QA `chakra <tier>` (botão "Chakra Stone" no painel Admin): cria a pedra do tier a 8 studs do herói.
+Os 3 modelos importados ainda estão no Workspace, e as KeyframeSequence em `RBX_ANIMSAVES`/`AnimOriginal`; a limpeza fica pra depois da aprovação.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;
