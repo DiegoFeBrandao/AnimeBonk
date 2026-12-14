@@ -1627,6 +1627,10 @@ inclusive os confirmados por lista: selo, esquecer); o Totem fica de fora porque
 mais `tocarUso` direto (o Cursed Altar passa pelo `consumir`).
 Limpeza do Workspace/`RBX_ANIMSAVES`/`AnimOriginal` depois da aprovação.
 
+**Botão Immortal no painel Admin (2026-12-14, pedido do Diego)**: na barra do título, ao lado do X, "Immortal: ON/OFF" manda
+`invulneravel 1|0`. O `QaSystem` (`definirImortal`) liga/desliga `HeroiSystem.qaInvulneraveis` e marca o atributo `QaImortal` no
+jogador (`cair`/`cairTodos` desmarcam); o `AdminController` pinta o botão pelo atributo.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;
