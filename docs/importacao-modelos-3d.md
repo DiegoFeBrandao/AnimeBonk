@@ -59,6 +59,10 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   Epic e Altar foram importados em **Stud** (o importador não guarda Meter como padrão): a correção funciona igual se o `_Base` e as
   animações vierem na mesma unidade; o molde é aumentado com `ScaleTo(1/0,28)`. Conferir no jogo se as animações acompanham a escala.
   Importação repetida gera `RBX_ANIMSAVES` duplicados: casar cada KeyframeSequence com o modelo pelo `AnimSaves` (ObjectValue) e pela escala.
+- **Lote 3 (2026-12-14):** `Forgetful_Monk_Idle` = 82870605596304 (sem uso), `_Meditate` = 108255981638190, `_Forget` = 137577143569203;
+  `Sealed_Ruins_Idle` = 93620396909972, `_Unseal` = 120343336540746; `Gold_Vein_Idle` = 128649059342205, `_Hit` = 124867313174665;
+  `Spring_Mushroom_Idle` = 111004341420811, `_Boing` = 132631881138268; `Healing_Berry_Idle` = 86017874366091, `_Collect` = 117110452335515.
+  No Gold Vein os ossos `Rachadura_*` ficam a ~100 studs em parte das animações (parece o export escondendo a rachadura).
 - **O Diego não consegue conferir as animações no Animation Editor**: ele confere no jogo (Play), invocando o objeto por
   comando de QA. Fluxo real: importar → Claude corrige → Diego publica → Claude liga + cria o comando → Diego vê no Play.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de

@@ -1618,6 +1618,15 @@ grava o atributo `Carga` (0-100) no modelo. O `ObjetoController` (cliente) regis
 num `Heartbeat`, conta o texto de 1 em 1 até o valor real (subindo e descendo), a `diferença × Config.ObjetoLacoHz` passos por segundo.
 O "Sealed" da Golden continua escrito pelo servidor (sem atributo enquanto selada).
 
+**Lote 3 de modelos 3D (2026-12-14, aguardando teste do Diego)**: Forgetful Monk, Sealed Ruins, Gold Vein, Spring Mushroom e
+Healing Berry. Importados em Stud → moldes com `ScaleTo(1/0,28)` nos mesmos nomes (`Moldes/Objetos/ForgetfulMonk` etc.), pivô no
+osso `Root`; os moldes antigos (Parts) foram pra `ServerStorage/MoldesAntigos`. `animIdle`/`animUsar` em `Definicoes/Objetos` (2 places);
+o monge usa Meditate como Idle (Forgetful_Monk_Idle ficou sem uso). A animação de uso agora toca no `consumir` (todo uso que deu certo,
+inclusive os confirmados por lista: selo, esquecer); o Totem fica de fora porque toca a dele ao começar o desafio. Uso repetido
+(cogumelo, veio) recomeça a animação; no último uso o modelo espera ela acabar (`desativar`). O `REGRAS.modificadorRun` não chama
+mais `tocarUso` direto (o Cursed Altar passa pelo `consumir`).
+Limpeza do Workspace/`RBX_ANIMSAVES`/`AnimOriginal` depois da aprovação.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;
