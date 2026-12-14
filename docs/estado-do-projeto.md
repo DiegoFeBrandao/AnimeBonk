@@ -1603,6 +1603,16 @@ nos 2 places) ganhou `molde`/`animIdle`/`animCarga`; só o `comum` usa modelo pr
 está no círculo. Comando de QA `chakra <tier>` (botão "Chakra Stone" no painel Admin): cria a pedra do tier a 8 studs do herói.
 Limpeza feita (Workspace, `RBX_ANIMSAVES`, `AnimOriginal`).
 
+**Rare/Epic Chakra Stone e Cursed Altar com modelo 3D (2026-12-14, aguardando teste do Diego)**: moldes
+`Moldes/Objetos/ChakraStoneRaro` (tamanho original, Meter), `ChakraStoneEpico` e `CursedAltar` (importados em Stud → `ScaleTo(1/0,28)`),
+pivô no osso `Root`, sem colisão. O altar antigo (Parts) foi pra `ServerStorage/MoldesAntigos`. Só a Golden continua no molde
+`ChakraStone` colorido. `CursedAltar` ganhou `animIdle`/`animUsar` (Pact): o `REGRAS.modificadorRun` chama `tocarUso`, e o
+`desativar` agora espera a animação de uso acabar antes de apagar o modelo (sem prompt e sem rótulo; teto `ESPERA_USO_MAX` = 12 s;
+`limparTudo` apaga na hora).
+Comando de QA **`estrutura <id>`** (botão "Spawn Structure" no painel Admin, lista de todos os objetos + `ChakraStone_raro/epico/dourado`):
+`ObjetoSystem.qaCriar` cria qualquer objeto a 8 studs do herói, com a mesma preparação do sorteio (tier, par do espelho, preço).
+Os modelos importados ainda estão no Workspace e as KeyframeSequence em `RBX_ANIMSAVES`/`AnimOriginal`: a limpeza fica pra depois da aprovação.
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;

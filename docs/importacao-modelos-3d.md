@@ -53,6 +53,12 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
 - **Common_Chakra_Stone (2026-12-14):** `Common_Chakra_Stone_Idle` = `rbxassetid://136277286297258`,
   `Common_Chakra_Stone_Channel` = `rbxassetid://85026519349524` (corrigidas com o script exato antes de publicar). Molde
   `Moldes/Objetos/ChakraStoneComum` no tamanho original, pivô no osso `Root`.
+- **Lote 2 (2026-12-14):** `Rare_Chakra_Stone_Idle` = `rbxassetid://84672977947089`, `_Channel` = `rbxassetid://107058908354103`;
+  `Epic_Chakra_Stone_Idle` = `rbxassetid://70679270784929`, `_Channel` = `rbxassetid://127986738111707`;
+  `Cursed_Altar_Idle` = `rbxassetid://111155255024297`, `Cursed_Altar_Pact` = `rbxassetid://139404526000562`.
+  Epic e Altar foram importados em **Stud** (o importador não guarda Meter como padrão): a correção funciona igual se o `_Base` e as
+  animações vierem na mesma unidade; o molde é aumentado com `ScaleTo(1/0,28)`. Conferir no jogo se as animações acompanham a escala.
+  Importação repetida gera `RBX_ANIMSAVES` duplicados: casar cada KeyframeSequence com o modelo pelo `AnimSaves` (ObjectValue) e pela escala.
 - **O Diego não consegue conferir as animações no Animation Editor**: ele confere no jogo (Play), invocando o objeto por
   comando de QA. Fluxo real: importar → Claude corrige → Diego publica → Claude liga + cria o comando → Diego vê no Play.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
