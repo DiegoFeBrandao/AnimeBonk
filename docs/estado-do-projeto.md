@@ -1613,6 +1613,11 @@ Comando de QA **`estrutura <id>`** (botão "Spawn Structure" no painel Admin, li
 `ObjetoSystem.qaCriar` cria qualquer objeto a 8 studs do herói, com a mesma preparação do sorteio (tier, par do espelho, preço).
 Os modelos importados ainda estão no Workspace e as KeyframeSequence em `RBX_ANIMSAVES`/`AnimOriginal`: a limpeza fica pra depois da aprovação.
 
+**Contador da Chakra Stone de 1 em 1 (2026-12-14, pedido do Diego)**: o `ObjetoSystem.passoCarga` não escreve mais a % no rótulo;
+grava o atributo `Carga` (0-100) no modelo. O `ObjetoController` (cliente) registra as pedras com esse atributo no `passoRotulos` e,
+num `Heartbeat`, conta o texto de 1 em 1 até o valor real (subindo e descendo), a `diferença × Config.ObjetoLacoHz` passos por segundo.
+O "Sealed" da Golden continua escrito pelo servidor (sem atributo enquanto selada).
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;
