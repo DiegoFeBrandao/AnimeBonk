@@ -1638,8 +1638,8 @@ desligar mata os comuns. Estado no atributo `QaSemMobs` do ReplicatedStorage.
 (escondidas a 100 studs) passando esticadas pela tela: na `Gold_Vein_Hit` o quadro antes de cada pulo virou easing `Constant`
 (precisa republicar) e o objeto ganhou `animTransicao = 0` (campo novo de `Definicoes/Objetos`: troca Idle↔uso sem transição).
 **Spring Mushroom**: sem prompt; `regra.toque = true` cria uma Part `Gatilho` invisível do tamanho do modelo e o `Touched` do
-personagem chama o mesmo `usar` (TesteLogica aceita objeto sem prompt quando `toque`). **Sealed Ruins**: "meio feio", aguardando
-o Diego dizer o quê.
+personagem chama o mesmo `usar` (TesteLogica aceita objeto sem prompt quando `toque`). **Sealed Ruins**: ok; fica "feia" só por
+falta do VFX (vem na fase de VFX, junto com os outros).
 
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
