@@ -1656,6 +1656,11 @@ Animações do Merchant ligadas no `MercadorSystem` (`Config.MercadorAnims`, nos
 `MercadorController` (cliente, novo), no tempo do Idle. Limpeza feita e 2 places salvos (falta publicar).
 Pendente: VFX do altar, altar no tamanho novo ainda não testado em Play, 4 `Altar/Pilar` antigos soltos (Templo, Vila, Santuario, Bambuzal).
 
+**Jaulas, piloto Kurama (2026-12-17, testado e aprovado pelo Diego)**: `Definicoes/Objetos.BeastCage` ganhou `variantes` (molde + `animIdle`/
+`animUsar`; o `ObjetoSystem.criarInstancia` sorteia uma por jaula) e `sumirAntes` (s antes do fim do uso em que o modelo some), nos 2 places.
+Molde `Moldes/Objetos/BeastCageKurama`; o antigo `BeastCage` foi pra `ServerStorage/MoldesAntigos`. Só Idle e Free são usadas. Faltam as
+outras 8 (Base + Idle + Free de cada): criar o molde e somar uma linha em `variantes`. O jogador vê sempre "Beast Cage".
+
 **Rugido tirado (2026-12-14, pedido do Diego)**: o som `chefe` não toca mais no banner de evento do diretor (`DiretorController`:
 Siege começando/quebrado, Swarm, Fog, Eclipse etc.) nem quando aparece chefe (`AudioController.aoChefe`). O som continua no `Util/Som`,
 sem uso.
