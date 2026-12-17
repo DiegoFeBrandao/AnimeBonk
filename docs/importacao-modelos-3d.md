@@ -67,6 +67,10 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   as outras em Stud: depois da correção, posições das poses × 0,28). `Invocar_Guardiao` sem animação (só o golem, retirado, se mexia).
 - **Jaulas (2026-12-17):** `Kurama_Cage_Idle` = 138869250638509, `_Free` = 111225446817501. As peças somem indo a -100 m: na correção, a pose
   antes de cada salto (> 15 studs) vira `Constant`. `Esfera`/`Rosto` não têm osso no Roblox e ficam escondidos em toda Idle/Free: ignorar.
+  Idle / Free das outras: Chomei 122346301766348 / 87247333102378; Gyuki 80623776902716 / 97576961771891; Isobu 124453353674732 /
+  105278340369705; Kokuo 134657471062193 / 80082305520986; Matatabi 77067807226000 / 84849093743384; Saiken 90211744986350 /
+  81940183314632; Shukaku 108073330806542 / 101694939089163; Son_Goku 130074440168146 / 127231804008166.
+  Avisos "No asset content representation found" logo após importar = TexturePack ainda processando; somem sozinhos.
 - **O Diego não consegue conferir as animações no Animation Editor**: ele confere no jogo (Play), invocando o objeto por
   comando de QA. Fluxo real: importar → Claude corrige → Diego publica → Claude liga + cria o comando → Diego vê no Play.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de

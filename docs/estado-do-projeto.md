@@ -1658,8 +1658,13 @@ Pendente: VFX do altar, altar no tamanho novo ainda não testado em Play, 4 `Alt
 
 **Jaulas, piloto Kurama (2026-12-17, testado e aprovado pelo Diego)**: `Definicoes/Objetos.BeastCage` ganhou `variantes` (molde + `animIdle`/
 `animUsar`; o `ObjetoSystem.criarInstancia` sorteia uma por jaula) e `sumirAntes` (s antes do fim do uso em que o modelo some), nos 2 places.
-Molde `Moldes/Objetos/BeastCageKurama`; o antigo `BeastCage` foi pra `ServerStorage/MoldesAntigos`. Só Idle e Free são usadas. Faltam as
-outras 8 (Base + Idle + Free de cada): criar o molde e somar uma linha em `variantes`. O jogador vê sempre "Beast Cage".
+Molde `Moldes/Objetos/BeastCageKurama`; o antigo `BeastCage` foi pra `ServerStorage/MoldesAntigos`. Só Idle e Free são usadas.
+O jogador vê sempre "Beast Cage".
+
+**Jaulas, as 9 bestas (2026-12-17, testado e aprovado pelo Diego)**: moldes `BeastCageChomei`, `Gyuki`, `Isobu`, `Kokuo`, `Matatabi`,
+`Saiken`, `Shukaku`, `SonGoku` (mesma receita da Kurama, `Altura` 11,5) e 9 linhas em `variantes` (2 places). Spawn Structure do Admin:
+`BeastCage_<Besta>` escolhe a besta (`QaSystem.estrutura` → `ObjetoSystem.qaCriar(id, pos, tier, varianteMolde)`; `criarInstancia`
+aceita uma variante forçada); `BeastCage` sozinho sorteia. Modelos importados e `RBX_ANIMSAVES` limpos; Partida salva (falta publicar).
 
 **Rugido tirado (2026-12-14, pedido do Diego)**: o som `chefe` não toca mais no banner de evento do diretor (`DiretorController`:
 Siege começando/quebrado, Swarm, Fog, Eclipse etc.) nem quando aparece chefe (`AudioController.aoChefe`). O som continua no `Util/Som`,
