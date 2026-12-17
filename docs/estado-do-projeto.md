@@ -1644,6 +1644,18 @@ Lote 3 **aprovado** pelo Diego (2026-12-14): Gold Vein ok mesmo sem republicar a
 `ServerStorage/AnimParaRepublicar`, caso apareça um risco rápido na rachadura), cogumelo de encostar ok, monge ok. Limpeza feita
 (Workspace, `RBX_ANIMSAVES`, `AnimOriginal`).
 
+**Lote 4 de modelos 3D (2026-12-17, Merchant e altar feitos; faltam as jaulas)**: Merchant e altar do guardião (`Invocar_Guardiao` do export), só no Partida. São
+cenário fixo: clones estáticos `MercadorModelo`/`AltarModelo` nas 12 zonas (`Workspace/Mapa/Zonas/<zona>`), virados pro `Spawn`; moldes em
+`ServerStorage/MoldesCenario`. As Parts `Mercador`/`Altar` (e o `Pilar` em cima do altar) continuam, invisíveis: o código usa a posição
+delas. Altar com 42 studs de largura (3× a pedido do Diego), piso e degraus invisíveis
+(`ColisaoBase`/`ColisaoTopo`/`ColisaoDegrau`), `RaioAltar` 27, `DistanciaChefeAltar` 36 e `ObjetoDistAltar` 36 (sorteio longe do altar), **sem animação** e **sem o golem** (o Diego vai usar guardiões
+personalizados): o osso `Guardiao` fica 100 m abaixo do altar, escondendo a malha. Merchant no tamanho original (`ScaleTo(1/0,28)`).
+Animações do Merchant ligadas no `MercadorSystem` (`Config.MercadorAnims`, nos 2 places): Idle sempre, Greet quando um herói entra em
+`MercadorRaioSaudacao` (25 studs, no mínimo 15 s entre uma e outra), Show ao interagir: a loja abre a 1,8 s dele, com os itens já flutuando
+(`aoInteragir`, `Config.MercadorEsperaLoja`; sair de perto cancela). A moeda que ele joga é VFX no export: refeita no
+`MercadorController` (cliente, novo), no tempo do Idle. Limpeza feita e 2 places salvos (falta publicar).
+Pendente: VFX do altar, altar no tamanho novo ainda não testado em Play, 4 `Altar/Pilar` antigos soltos (Templo, Vila, Santuario, Bambuzal).
+
 **Rugido tirado (2026-12-14, pedido do Diego)**: o som `chefe` não toca mais no banner de evento do diretor (`DiretorController`:
 Siege começando/quebrado, Swarm, Fog, Eclipse etc.) nem quando aparece chefe (`AudioController.aoChefe`). O som continua no `Util/Som`,
 sem uso.

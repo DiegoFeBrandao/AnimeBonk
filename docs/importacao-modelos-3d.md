@@ -63,6 +63,8 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   `Sealed_Ruins_Idle` = 93620396909972, `_Unseal` = 120343336540746; `Gold_Vein_Idle` = 128649059342205, `_Hit` = 124867313174665;
   `Spring_Mushroom_Idle` = 111004341420811, `_Boing` = 132631881138268; `Healing_Berry_Idle` = 86017874366091, `_Collect` = 117110452335515.
   No Gold Vein os ossos `Rachadura_*` ficam a ~100 studs em parte das animações (parece o export escondendo a rachadura).
+- **Lote 4 (2026-12-17):** `Merchant_Idle` = 82400060169724, `_Greet` = 139896500166299, `_Show` = 118743423493685 (a Show veio em Meter e
+  as outras em Stud: depois da correção, posições das poses × 0,28). `Invocar_Guardiao` sem animação (só o golem, retirado, se mexia).
 - **O Diego não consegue conferir as animações no Animation Editor**: ele confere no jogo (Play), invocando o objeto por
   comando de QA. Fluxo real: importar → Claude corrige → Diego publica → Claude liga + cria o comando → Diego vê no Play.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
