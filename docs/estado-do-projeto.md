@@ -1794,19 +1794,22 @@ sem uso.
   pro desenvolvimento em dupla. Sem hook de auto-push: as regras de pull antes de mexer e push ao fim de cada feature
   estão no `CLAUDE.md` (seção Git / GitHub).
 
-## Mapa 4× — piloto da Shinobi Village (2026-12-18, aguarda aprovação do Diego)
+## Shinobi Village nova, muitos baús e velocidade 2× (2026-12-18)
 
-- **Só a Vila** foi refeita: **1800×1800** (antes 900×900). As outras 11 zonas continuam iguais até a aprovação.
-  Para voltar ao terreno/decoração antigos: versão **120** da Partida no histórico.
-- **Terreno** novo (relevo em terraços, rio sinuoso, 8 lagoas, montanha de borda). `ServerStorage/GeradorVila`
-  (ModuleScript, ferramenta de Edit; o jogo não usa) guarda a receita: `construir()` calcula alturas/materiais/trilhas e
-  `Auditar` confere alcance a pé. Servirá de base pras outras zonas; apagar quando o mapa todo estiver pronto.
-- **Bairros** em `Zonas/Vila/Decoracao`: Portoes, Casas (praça + ruas + 2 vilarejos + sítios), Feira, Rua, Dojo, Arrozal,
-  Riacho (4 pontes), Lagoas, CaminhoAltar (6 torii), Memorial, Bambuzal, Cerejeiras, Recantos, etc. ≈ 5.700 instâncias,
-  ≈ 1.260 colidíveis. Moldes em `ServerStorage/MoldesCenario/Vila` (7 malhas novas geradas no Studio).
-- **Pontos-chave:** Spawn (-720, 0), Mercador (-360, -120), Altar (540, 360), Portal (540, 285); **12 marcadores de baú**
-  (eram 6; continuam nascendo `Config.BausPorZona` = 3).
-- **Dados:** `Definicoes/Zonas` (`meiaLargura` 900, `lagoas` novas, sem `mapaImagem`) e `Config.PosicaoInicial`, iguais nos
-  2 places; `Mapa/Alturas` + filho `ShinobiVillage` (301×301), só na Partida.
-- **Minimapa da Vila:** calculado no cliente (`MapaChao`, fatias de 4 linhas) até a imagem nova ser feita, depois da aprovação.
-- Conferido em Edit: 100% da grade alcançável, 16 pontos-chave acessíveis e livres, trilhas ≤ 24°. **Não testado em Play.**
+- **Vila refeita em 1272×1272** (o piloto de 1800×1800 ficou grande demais pro Diego; ele aprovou as decorações e pediu
+  metade). Dobro da área original de 900×900. As outras 11 zonas continuam no tamanho antigo.
+  Vila original: versão **120** da Partida; piloto 1800: versão **122**.
+- **Gerador:** `ServerStorage/GeradorVila` (ferramenta de Edit, o jogo não usa): `construir()` = alturas/materiais/trilhas,
+  `Auditar` = alcance a pé, `Decorar` = todos os bairros. Base pras outras zonas; apagar quando o mapa todo estiver pronto.
+- **Bairros** em `Zonas/Vila/Decoracao` (≈ 3.700 instâncias). Moldes em `ServerStorage/MoldesCenario/Vila`.
+- **Pontos-chave:** Spawn (-509, 0), Mercador (-254, -85), Altar (382, 254), Portal (382, 179).
+- **Dados:** `Definicoes/Zonas` (`meiaLargura` 636, `lagoas`, sem `mapaImagem`) e `Config` iguais nos 2 places;
+  `Mapa/Alturas` + filho `ShinobiVillage` (213×213), só na Partida.
+- **Baús:** quantidade pela área (`Config.BauAreaPorBau` 50000, no lugar de `BausPorZona` 3): Vila 32, zonas 900² 16, zonas
+  finais 5. Marcadores novos salvos nas 12 zonas (`Baus/BauN`, 1,5× a quantidade que nasce). Preço não mudou (+10 por baú
+  aberto na zona). Marcador "$" na tela só a até `Config.BauMarcadorDist` 120 studs. No `ObjetoSystem`, marcador de baú não
+  conta mais como "trilha" (senão sobraria pouco lugar pros objetos).
+- **Velocidade:** `Config.MultVelocidadeHeroi` 1,4 → **2,8** (heróis a 45–56 studs/s; inimigo comum mais rápido: 16).
+- **Em aberto:** inimigo deixado pra trás não é reciclado e ocupa o teto de 120 vivos (sugestão feita ao Diego);
+  imagem do mapa da Vila (hoje calculada no cliente por `MapaChao`).
+- Conferido em Edit: 100% da grade alcançável, pontos-chave livres. **Não testado em Play.**
