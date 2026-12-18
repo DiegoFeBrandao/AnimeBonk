@@ -104,6 +104,9 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
 - Animação em glTF/GLB: a página do 3D Importer lista como suportada; a de especificações só cita FBX.
   **Não testado.** Se não entrar, converter GLB → FBX no Blender.
 - VFX (partículas, brilhos, rastros) não atravessam a importação: são refeitos no jogo a partir da ficha.
+  Feito em 2026-12-17: as fichas `vfx/*.json` viram tabelas em `ObjetoVfxController/Fichas` (e `Fichas/Jaulas`), desenhadas pelo
+  `Motor` com HandleAdornments no cliente; casos especiais (Sealed Ruins, altar do guardião) são módulos feitos à mão. Conversão
+  metros → studs: S = 3,5714 (Chest/Cursed_Chest sem espelhar; demais espelhados -x,y,-z; Totem S = 2,608; altar usa `GetScale()`).
 - Upload cria asset permanente (só apaga pelo Creator Dashboard).
 
 ## Próximo passo

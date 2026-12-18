@@ -1666,6 +1666,23 @@ O jogador vê sempre "Beast Cage".
 `BeastCage_<Besta>` escolhe a besta (`QaSystem.estrutura` → `ObjetoSystem.qaCriar(id, pos, tier, varianteMolde)`; `criarInstancia`
 aceita uma variante forçada); `BeastCage` sozinho sorteia. Modelos importados e `RBX_ANIMSAVES` limpos; Partida salva (falta publicar).
 
+**Fase de VFX e card de interação (2026-12-17, parte testada pelo Diego)**: tudo no cliente, em `Client/Controllers/ObjetoVfxController`
+(HandleAdornments numa âncora invisível no pivô, pasta `workspace.ObjetosVfx`, só a até `Config.ObjetoVfxDistancia` 200 da câmera; tempo
+lido do `TimePosition` da AnimationTrack do servidor). Submódulos: `Motor` (renderiza as fichas do export; cones apontam pra cima com
+`PRA_CIMA = Angles(pi/2,0,0)`), `Fichas` (objetos) + `Fichas/Jaulas` (9 bestas × Idle/Free) e `AltarGuardiao` (feito à mão: fogo nos 4
+braseiros, círculo de runas e orbe no idle; invocação de 4,5 s com raios, coluna de luz, ondas, pedras e faíscas, disparada pelo atributo
+`InvocadoEm` que o `ZonaSystem.invocarGuardiao` grava no `AltarModelo`). Sealed Ruins aprovada antes, feita à mão.
+- **Card de interação próprio** (`PromptController`): só a tecla [E] num círculo que enche ao segurar + texto curto, acima do objeto,
+  limitado a `Config.CardAlturaMax` 7 (acima do rótulo do objeto, se houver). Diego confirmou que aparece.
+- **Spring Mushroom**: `animUsarInicio = 1,05` (o `ObjetoSystem` começa o uso direto no BOING, "tempo certo" pro Diego) + esmaga e
+  estica no cliente (`ESTICA` no controller: escala Size e ossos com mola amortecida).
+- **Altar do guardião**: prompt no Attachment `PontoPrompt` no centro da plataforma (`Config.AltarPromptAltura` 3); chefe nasce no centro
+  (`DistanciaChefeAltar` 0); 4 `Altar/Pilar` antigos visíveis apagados (Templo, Vila, Santuario, Bambuzal). Testado no Play por mim (com ok).
+- **Merchant**: nome (`Mercador/BillboardGui`) só a 20 studs, nas 12 zonas.
+- **Jaulas**: bestas descidas 2,2–3,1 studs no osso `Besta_<Nome>` de cada molde (atributo `BestaDescida`; Gyuki não mudou) pra não
+  bater no teto. **Falta o Diego ver** isso e a virada dos cones do `Motor` nas jaulas.
+- Shared mudou nos 2 places (`Config`, `Definicoes/Objetos`); Partida v118 e Menu v98 salvos, falta publicar.
+
 **Rugido tirado (2026-12-14, pedido do Diego)**: o som `chefe` não toca mais no banner de evento do diretor (`DiretorController`:
 Siege começando/quebrado, Swarm, Fog, Eclipse etc.) nem quando aparece chefe (`AudioController.aoChefe`). O som continua no `Util/Som`,
 sem uso.
