@@ -1847,4 +1847,18 @@ sem uso.
 - **Terrain é global:** `Salt` e `Asphalt` foram tingidos de vermelho só pro Planeta; não usar em outra zona sem trocar.
 - A região do Torneio usa marcos de Parts (a geração de meshes do Roblox estava falhando). Moldes em
   `ServerStorage/MoldesCenario/<Id>`. Total ≈ 45,6 mil instâncias nas 12 zonas, com StreamingEnabled: **medir no celular**.
-- `Definicoes/Zonas` idêntico nos 2 places (hash conferido); `mapaImagem` removido (o minimapa é desenhado de `Alturas`).
+- `Definicoes/Zonas` idêntico nos 2 places (hash conferido); `mapaImagem` voltou depois, com imagens novas (ver "Minimapa refeito").
+
+### Minimapa refeito, descoberta e card da jaula (2026-12-18; NÃO testado em Play)
+- **Minimapa cobrindo a tela**: o `CanvasGroup` que cortava o círculo às vezes não recortava. Agora o chão é um `ImageLabel` redondo que
+  anda pelo `ImageRect` (`MapaChao.recortar`); ícones/pontos fora do círculo ficam invisíveis. **Não voltar a usar CanvasGroup ali.**
+- **Imagens novas** das 12 zonas em `Zonas.mapaImagem` (1024², cobrem a zona + `Config.MapaMargem` 160). Fonte em `arte/minimapa/`:
+  `amostra.lua` (Edit) → `dados/` → `gerar_mapas.py` → `imagens/` → `upload_image` → ids em `Definicoes/Zonas` (2 places).
+  Refazer a da zona quando o terreno dela mudar. `EditableImage` continua bloqueado na experiência (só seria reserva).
+- **Ícones do mapa**: folha `icones_mapa.png` (`gerar_icones.py`), `Client/Util/IconesMapa` (22 tipos + seta). Objeto novo = célula nova.
+- **Nada na tela de longe** (pedido do Diego): saíram os marcadores de baú, mercador, altar e portal do `ZonaHudController`; rótulo dos
+  objetos só a 25 studs (`ObjetoRotuloDistancia`). Tudo é descoberto ao entrar no círculo do minimapa (`RaioDescoberta` 150) e fica
+  marcado; altar e mercador também (`DescobertaSystem` + `ZonaSystem.info`). O portal é marcado assim que abre.
+- **E da jaula**: o card tinha 220 px fixos e o texto com preço (314 px) cortava a tecla na ponta. O card cresce com o texto e não
+  repete o nome do rótulo (valia também pro Pachinko).
+- `TesteLogica`: larguras do mapa 3 atualizadas (636/336).
