@@ -1809,4 +1809,4 @@ sem uso.
 - **Dados:** `Definicoes/Zonas` (`meiaLargura` 900, `lagoas` novas, sem `mapaImagem`) e `Config.PosicaoInicial`, iguais nos
   2 places; `Mapa/Alturas` + filho `ShinobiVillage` (301×301), só na Partida.
 - **Minimapa da Vila:** calculado no cliente (`MapaChao`, fatias de 4 linhas) até a imagem nova ser feita, depois da aprovação.
-- Conferido em Edit: 100% da grade alcançável, 18 pontos-chave acessíveis e livres, trilhas ≤ 24°. **Não testado em Play.**
+- Conferido em Edit: 100% da grade alcançável, 16 pontos-chave acessíveis e livres, trilhas ≤ 24°. **Não testado em Play.**
