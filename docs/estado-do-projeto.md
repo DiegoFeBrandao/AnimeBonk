@@ -1820,3 +1820,9 @@ sem uso.
   gigantes originais (ancião, guerreira, ninja encapuzado, kunoichi) em `Vila/Decoracao/MonteDosHerois` (streaming
   Persistent, sem colisão). Feito à mão **depois** do gerador: rodar `GeradorVila`/`Decorar` de novo apaga paredão e bustos.
   Moldes `Monte*` em `ServerStorage/MoldesCenario/Vila` (`MonteJovem` não foi usado).
+- **Água e cachoeira da Vila (2026-12-18):** rio e lagoas agora são **água do Terrain** (2,4 de fundo; `Terrain.Water*` é
+  global, mas só a Vila usa). As outras zonas continuam com Parts "Agua". Arrozal = Parts de vidro. `Decoracao/Cachoeira`:
+  2 quedas entre os bustos do meio (lâmina + 3 Beams de espuma, textura `rbxassetid://87562992167996`, sem script) e
+  névoa. Margens de lagoas levantadas, `ShinobiVillage` (Alturas) regenerado. Também feito fora do gerador.
+  Raycast de chão que precise ignorar a água: `RaycastParams.IgnoreWater = true`.
+  Conferido só por números: o Studio não desenhava a vista 3D; **falta ver a aparência**.
