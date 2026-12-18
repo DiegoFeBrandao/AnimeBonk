@@ -1828,3 +1828,23 @@ sem uso.
   Aparência conferida por capturas no Edit (cachoeira, rio, lagoa, arrozal); falta testar andando e no celular.
   Pedras sem colisão nas bordas das quedas. Beams com `FaceCamera=false`: os Attachments foram girados 90° no eixo X pra espuma ficar de frente.
   Captura toda escura = janela do Studio **minimizada**; basta restaurar.
+
+## As outras 11 zonas no padrão da Vila (2026-12-18)
+
+- Pedido do Diego depois de aprovar a Vila. Feitas Bambuzal, Templo, Santuário, Porto, Naufrágios, Recife, Bastião,
+  Torneio, Deserto, Planeta e Arena. Salvo: Partida v140, Menu v104. **Falta teste em Play e publicar.**
+- **Tamanho:** zonas normais 1272×1272 (`meiaLargura` 636), finais 672×672 (336; antes 240). Baús: 49 por zona normal,
+  14 por final, no chão e alcançáveis. Auditoria do gerador: ≥ 99,9% da área alcançável a partir do Spawn em todas.
+- **Gerador:** `ServerStorage/GeradorZonas` (só Edit, o jogo não usa). Por zona: `Cfg<Id>` (pontos-chave, discos, lagoas,
+  rio, trilhas, materiais; opções `ilha`+`baias`+`mar`, `crateras`, `ceu`) e `Dec<Id>` (decoração). Peças comuns em `Kit`.
+  Refazer uma zona: `require(GeradorZonas.Montar:Clone())("<Id>", {pastas extras de moldes})`. **Apaga a `Decoracao` e
+  qualquer ajuste à mão**, regrava Terrain, baús, `Alturas/<Id>` e a linha da zona em `Definicoes/Zonas` (copiar pro Menu).
+- **Temas:** Templo = castelo em ruínas + campo de batalha; Santuário = selo com demônio acorrentado; Porto = baía com
+  galeões e vila; Naufrágios = navio com tentáculos e ossadas; Recife = corais e estátua de dragão; Bastião = quartel naval
+  murado; Torneio = salão marcial e casas-cápsula; Deserto = nave caída, mesas de pedra, oásis; Planeta = cidadela alien;
+  Arena = palácio celeste flutuando nas nuvens.
+- **Piratas são ilhas:** praia e água do Terrain em volta, paredes invisíveis em ±meia+1, `MarLonge` (Parts) até o horizonte.
+- **Terrain é global:** `Salt` e `Asphalt` foram tingidos de vermelho só pro Planeta; não usar em outra zona sem trocar.
+- A região do Torneio usa marcos de Parts (a geração de meshes do Roblox estava falhando). Moldes em
+  `ServerStorage/MoldesCenario/<Id>`. Total ≈ 45,6 mil instâncias nas 12 zonas, com StreamingEnabled: **medir no celular**.
+- `Definicoes/Zonas` idêntico nos 2 places (hash conferido); `mapaImagem` removido (o minimapa é desenhado de `Alturas`).
