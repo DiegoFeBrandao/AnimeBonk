@@ -1687,6 +1687,19 @@ braseiros, círculo de runas e orbe no idle; invocação de 4,5 s com raios, col
 Siege começando/quebrado, Swarm, Fog, Eclipse etc.) nem quando aparece chefe (`AudioController.aoChefe`). O som continua no `Util/Som`,
 sem uso.
 
+### HUD: moedas, mobile e velocidade (2026-12-18, inline; NÃO testado em Play)
+- **Moedas**: um contador só, na pílula `PilulaMoedas` embaixo do cartão do herói (moedas + "Chest N" verde/vermelho). Saíram o "$" da
+  pílula do topo e a `CarteiraGui`; o `ObjetoController` manda o preço do baú por `HudController.definirBau`.
+- **`Client/Util/Tela` (novo, só Partida)**: `toque()` (`UserInputService.PreferredInput`), `aoMudar`, `pulo()` (medidas do botão de pulo),
+  `definirFimTopo`/`abaixoDoTopo` (objetivo, Final Siege, eventos, itens e conquistas seguem o fim do bloco do topo, no PC também).
+- **No toque**: escala mínima 0,72 (`Config.EscalaTelaMinToque`); golpes e pergaminhos numa linha no centro, acima do HP (o canto esquerdo é do
+  joystick); a ultimate é o próprio círculo, maior, acima do pulo (saiu o botão "ULT"); pausa ~45 px; tocar no minimapa abre o mapa
+  grande; botão Close na loja (antes não havia como fechar no toque); painel da zona 460 com o relógio embaixo.
+- **Tela baixa**: Settings encolhe pra caber (o Close saía da tela); Reroll/Skip/Ban com 38 px.
+- **Orientação** `LandscapeSensor` nos 2 places (celular sempre deitado).
+- **Velocidade**: `Config.MultVelocidadeHeroi` 1,25 → **1,4** (+12%), nos 2 places (`Config` com hash igual).
+- **Falta**: telas do Menu no celular; **mapa 4x** (decidido: 4x a área, zona 900 → 1800, mais detalhe, uma zona piloto antes das 12).
+
 ## Como retomar (atualizado em 2026-11-04, madrugada — JOGO "PRONTO" v1 com 3 mapas)
 
 - **Primeiro**: Ctrl+S e publicar os 2 places JUNTOS (Shared mudou muito nos dois; perfil **v9**; mapas 2 e 3, PtBr 1401 pares;
