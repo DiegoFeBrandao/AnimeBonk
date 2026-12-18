@@ -1816,3 +1816,7 @@ sem uso.
 - **Em aberto:** preço dos baús (esperar o teste do Diego; se ficar caro, `CustoBauPorAberto` 10 → 3 a 5); imagem do mapa
   da Vila (hoje calculada no cliente por `MapaChao`).
 - Conferido em Edit: 100% da grade alcançável, pontos-chave livres. **Não testado em Play.**
+- **Monte dos Heróis (2026-12-18):** paredão de ≈ 140 studs fora da área jogável, na nascente do rio (z ≈ -722), com 4 bustos
+  gigantes originais (ancião, guerreira, ninja encapuzado, kunoichi) em `Vila/Decoracao/MonteDosHerois` (streaming
+  Persistent, sem colisão). Feito à mão **depois** do gerador: rodar `GeradorVila`/`Decorar` de novo apaga paredão e bustos.
+  Moldes `Monte*` em `ServerStorage/MoldesCenario/Vila` (`MonteJovem` não foi usado).
