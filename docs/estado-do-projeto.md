@@ -1810,6 +1810,9 @@ sem uso.
   aberto na zona). Marcador "$" na tela só a até `Config.BauMarcadorDist` 120 studs. No `ObjetoSystem`, marcador de baú não
   conta mais como "trilha" (senão sobraria pouco lugar pros objetos).
 - **Velocidade:** `Config.MultVelocidadeHeroi` 1,4 → **2,8** (heróis a 45–56 studs/s; inimigo comum mais rápido: 16).
-- **Em aberto:** inimigo deixado pra trás não é reciclado e ocupa o teto de 120 vivos (sugestão feita ao Diego);
-  imagem do mapa da Vila (hoje calculada no cliente por `MapaChao`).
+- **Reciclagem de inimigos** (`InimigoSystem`, `pontoReciclagem`): comum a mais de `Config.InimigoReciclarDist` (150) de todos
+  os heróis por 0,6 s volta pro anel de spawn (60–90 studs) com a mesma vida. Fora: chefes, mini-chefes, Golden Thief e quem
+  já armou a explosão. Manter a distância acima de `RaioDesenho` (120), pra troca acontecer fora da vista.
+- **Em aberto:** preço dos baús (esperar o teste do Diego; se ficar caro, `CustoBauPorAberto` 10 → 3 a 5); imagem do mapa
+  da Vila (hoje calculada no cliente por `MapaChao`).
 - Conferido em Edit: 100% da grade alcançável, pontos-chave livres. **Não testado em Play.**
