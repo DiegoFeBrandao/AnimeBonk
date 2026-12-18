@@ -1862,3 +1862,17 @@ sem uso.
 - **E da jaula**: o card tinha 220 px fixos e o texto com preço (314 px) cortava a tecla na ponta. O card cresce com o texto e não
   repete o nome do rótulo (valia também pro Pachinko).
 - `TesteLogica`: larguras do mapa 3 atualizadas (636/336).
+
+### Detalhes das 11 zonas: cenas e marcos no horizonte (2026-12-18; NÃO testado em Play)
+- Pedido do Diego ("ir detalhando" os outros mapas). Camada nova `Zonas/<Id>/Decoracao/Detalhes`, sem mexer em terreno, baús, alturas,
+  minimapa, `Shared` ou scripts do jogo. A Vila ficou como estava. Só a Partida mudou.
+- **Ferramenta:** `ServerStorage/GeradorZonas/Detalhar` (só Edit): `require(GeradorZonas.Detalhar:Clone())("<Id>")` refaz só a pasta
+  `Detalhes`; conteúdo em `Det<Id>`. Rodar `Montar` de novo apaga `Detalhes` junto: rodar `Detalhar` depois.
+- **Cenas:** 3 a 5 tipos por zona, colocados nos pontos livres mais vazios (18 a 32 nas zonas normais, 9 nas finais).
+- **Marco** fora da área jogável (Model com streaming Persistent, sem colisão nem sombra): Bambuzal = bambus colossais; Templo = espada cravada
+  na serra; Santuário = portão do submundo; Porto = ilha da caveira; Naufrágios = serpente marinha; Recife = tridente; Bastião = frota;
+  Torneio = punho de pedra; Deserto = colosso mecânico; Planeta = planeta com anéis e cristal; Arena = astrolábio.
+- Partículas em Porto, Torneio, Bastião e Arena (não tinham). Total das 12 zonas: 45,6 mil → ≈ 51,4 mil instâncias: **medir no celular**
+  (`Detalhes` soma ≈ 5,8 mil). Se pesar, apagar `Detalhes` da zona resolve sem quebrar nada.
+- Conferido em Edit: nenhuma peça com colisão colada em baú, Spawn, Altar, Portal ou Mercador. Finais continuam em 672×672.
+- Captura logo depois de mover a câmera mostra o Terrain em baixa resolução: peças parecem enterradas ou flutuando, mas não estão.
