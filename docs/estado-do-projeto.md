@@ -1825,4 +1825,6 @@ sem uso.
   2 quedas entre os bustos do meio (lâmina + 3 Beams de espuma, textura `rbxassetid://87562992167996`, sem script) e
   névoa. Margens de lagoas levantadas, `ShinobiVillage` (Alturas) regenerado. Também feito fora do gerador.
   Raycast de chão que precise ignorar a água: `RaycastParams.IgnoreWater = true`.
-  Conferido só por números: o Studio não desenhava a vista 3D; **falta ver a aparência**.
+  Aparência conferida por capturas no Edit (cachoeira, rio, lagoa, arrozal); falta testar andando e no celular.
+  Pedras sem colisão nas bordas das quedas. Beams com `FaceCamera=false`: os Attachments foram girados 90° no eixo X pra espuma ficar de frente.
+  Captura toda escura = janela do Studio **minimizada**; basta restaurar.
