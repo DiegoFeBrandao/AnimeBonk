@@ -10,6 +10,8 @@ Atualizado em 2026-11-03. Leia junto com `CLAUDE.md` (regras de trabalho) e
   Ninja"; não decidido, não renomear até ele pedir). O código já é assim: fase = `Definicoes/Regioes` (4 zonas, `desbloqueio` = vencer a
   anterior). Diferenças: no fim aparecem os botões Play Again e Menu (a volta não é automática) e o chefe final fica dentro do 4º mapa.
   Heróis valem pra todas as fases.
+- **Separar em instâncias (ideia do Diego, 2026-12-18):** não quer todos os mapas como ilhas no mesmo place. A confirmar: um place por
+  fase (recomendado) ou um por mapa; e quando fazer (recomendado: depois da Fase 1 e do primeiro herói prontos).
 
 O código **não está neste repositório**: sem Rojo, todos os scripts vivem dentro dos
 places no Roblox e são editados pelo MCP do Studio.
