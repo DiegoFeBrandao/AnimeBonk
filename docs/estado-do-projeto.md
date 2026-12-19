@@ -1876,3 +1876,18 @@ sem uso.
   (`Detalhes` soma ≈ 5,8 mil). Se pesar, apagar `Detalhes` da zona resolve sem quebrar nada.
 - Conferido em Edit: nenhuma peça com colisão colada em baú, Spawn, Altar, Portal ou Mercador. Finais continuam em 672×672.
 - Captura logo depois de mover a câmera mostra o Terrain em baixa resolução: peças parecem enterradas ou flutuando, mas não estão.
+
+### Coleta de XP e opções gráficas (2026-12-18; NÃO testado em Play)
+- **Coleta:** `Config.RaioColetaXp` 8 → 14 (o pergaminho/bônus de Coleta multiplica em cima).
+- **Settings da Partida em 2 colunas** (860×430, encolhe na tela pequena): à esquerda o que já existia, à direita **Graphics**:
+  - *Visual effects* High/Low: 40% das partículas por rajada, sem sombra do sol, sem partículas/fogo/fumaça da `Decoracao`.
+  - *Enemies shown* All/Nearby: comuns só até `Config.InimigosPertoDist` 60 studs; elite, chefe e atirador sempre aparecem.
+    Só visual (o servidor não muda; o minimapa continua mostrando todos).
+  - *Screen shake* On/Off: atributo `SemTremor` do jogador, lido pelo `Juice`.
+- `Client/Util/Qualidade` (novo, só Partida) aplica. Perfil: chaves opcionais `tremor`, `efeitosReduzidos`, `inimigosPerto` em
+  `Perfil.CONFIG_OPCIONAIS`, sem subir a versão. `Config`, `Types`, `Perfil`, `ConfigSystem` e `Juice` iguais nos 2 places
+  (hash conferido). **Publicar os 2 juntos**: o Menu antigo apagaria as opções ao regravar o perfil.
+- A tela Settings do Menu não tem a coluna Graphics.
+- **Decisões do Diego:** heróis e habilidades ele mesmo vai importar (não mexer neles, nem na velocidade dos tiros);
+  tutorial fica pra depois. **Propostas sem resposta:** inimigos mais rápidos/nascendo na frente (herói 45–56 studs/s, comuns
+  até 16) e baú encarecendo menos (`CustoBauPorAberto` 10 → 3).
