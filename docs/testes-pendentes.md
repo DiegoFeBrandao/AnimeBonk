@@ -10,6 +10,12 @@ Feito no Studio e salvo, mas ainda não testado em Play nem publicado. Apagar a 
 - [ ] Coleta de XP com alcance 14
 - [ ] Settings > Graphics: as 3 opções mudam na hora e continuam salvas ao voltar
 
+- [ ] Espouk: tela de escolha com 4 cartas (tecla 4); parado, correndo e virando pro alvo
+- [ ] Espouk: Twin Orbs, Fragment Orb, Guardian Orbit, Star Field (Admin > Add Move) e as 3 ultimates (nv 1, 20, 40)
+- [ ] Espouk: pernas correndo enquanto os braços atacam; reação ao dano; comemoração na vitória
+- [ ] Espouk: força dos golpes comparada com a dos outros heróis
+- [ ] Menu: Espouk no pedestal (respirando), no cartão e na tela Skins
+
 ## Celular
 - [ ] HUD da Partida e painel Settings cabem na tela
 - [ ] FPS nos mapas novos, com High/All e com Low/Nearby
@@ -21,3 +27,5 @@ Feito no Studio e salvo, mas ainda não testado em Play nem publicado. Apagar a 
 - Inimigos comuns ~1,8x mais rápidos e parte da horda nascendo na frente de quem corre
 - Aumento de preço por baú aberto: 10 → 3
 - Mapas finais (Santuário, Bastião, Arena): manter 672 ou ir pra 1272
+- Espouk: 2 golpes que faltam, modelos das formas 2 e 3, ícones dos golpes, skins
+- Espouk: como desbloqueia quando sair de teste (hoje todo mundo tem, e os golpes dele entram no sorteio dos outros heróis)

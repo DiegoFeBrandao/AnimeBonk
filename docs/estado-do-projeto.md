@@ -1901,3 +1901,16 @@ sem uso.
 - **Decisões do Diego:** heróis e habilidades ele mesmo vai importar (não mexer neles, nem na velocidade dos tiros);
   tutorial fica pra depois. **Propostas sem resposta:** inimigos mais rápidos/nascendo na frente (herói 45–56 studs/s, comuns
   até 16) e baú encarecendo menos (`CustoBauPorAberto` 10 → 3).
+
+### Espouk — 1º herói animado (2026-12-19; Partida v148, Menu v107; sem teste em Play)
+- 4º herói, liberado desde o início (`Perfil.novo`) enquanto está em teste. Kit de 4 golpes (faltam 2), só a skin
+  padrão, formas 2 e 3 só com tinta/aura. Golpes ainda sem ícone (a UI mostra a sigla).
+- `Shared/Definicoes/AnimacoesHerois` (2 places): ids das animações, trecho e velocidade por golpe, pose dos retratos.
+  Próximo herói animado = entrada aqui + molde com ossos em `Modelos/Herois/<id>` (peça `Corpo`, 5,5 studs).
+- Partida: `Util/AnimacaoHeroi` (parado/andar embaixo, golpe por cima; correndo, as pernas continuam correndo),
+  chamado pelo `HeroiSpriteController` no PreSimulation. O payload do golpe leva `dono` (quem animar).
+- `GolpeDef` ganhou `fragmentos`, `detonacoes` e `explosaoFinal` (só `area`); `Config.PontosAreaMax` = teto de pontos.
+  Evento com `fase` = segunda parte do mesmo golpe. Desenhos em `EfeitosController/EspoukVisuais`.
+- Ultimate com `segue` + `atraso`: todos os acertos saem de onde o herói está na hora.
+- Menu: o modelo foi recriado por script (mesma malha e textura) e respira no pedestal.
+- `ServerStorage/ImportEspouk`, `PublicarEspouk` e `AnimOriginal` (Partida) são sobra da importação: apagar depois de aprovado.
