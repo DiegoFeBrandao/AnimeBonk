@@ -71,6 +71,10 @@ estruturas) e personagens com animações e VFX. Nada foi importado ainda.
   105278340369705; Kokuo 134657471062193 / 80082305520986; Matatabi 77067807226000 / 84849093743384; Saiken 90211744986350 /
   81940183314632; Shukaku 108073330806542 / 101694939089163; Son_Goku 130074440168146 / 127231804008166.
   Avisos "No asset content representation found" logo após importar = TexturePack ainda processando; somem sozinhos.
+- **Espouk, 1º herói animado (2026-12-18):** export em `Downloads/AnimeBonk/Espouk_Roblox` (fora do repo). Importado em Meter (7,18 studs; os
+  heróis do jogo têm 5,5). As 9 animações foram corrigidas com o script exato (quadro 0 do Idle confere com o glTF, erro < 0,1°) e estão em
+  `ServerStorage/PublicarEspouk`, esperando o Diego publicar. Idle e Walk em loop; as outras não. Os 10 modelos importados estão em
+  `ServerStorage/ImportEspouk` (são iguais: fica 1 e apaga o resto depois). Entra como herói novo (4º), sem tirar o Ryuga.
 - **O Diego não consegue conferir as animações no Animation Editor**: ele confere no jogo (Play), invocando o objeto por
   comando de QA. Fluxo real: importar → Claude corrige → Diego publica → Claude liga + cria o comando → Diego vê no Play.
 - Prévia sem Play: `KeyframeSequenceProvider:RegisterKeyframeSequence` + `Animator:LoadAnimation` + loop de
