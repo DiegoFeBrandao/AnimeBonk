@@ -1914,3 +1914,7 @@ sem uso.
 - Ultimate com `segue` + `atraso`: todos os acertos saem de onde o herói está na hora.
 - Menu: o modelo foi recriado por script (mesma malha e textura) e respira no pedestal.
 - `ServerStorage/ImportEspouk`, `PublicarEspouk` e `AnimOriginal` (Partida) são sobra da importação: apagar depois de aprovado.
+- Ajuste das orbes (2026-12-19, pedido do Diego): `GolpeDef.miraDireta` (Twin Orbs) = projéteis lado a lado presos no alvo,
+  velocidade 130 (a 55 a esfera voava junto com o herói); Guardian Orbit acerta a cada 0,18 s com o mesmo dano total.
+- **Plano do Diego:** melhorar os outros heróis antes de importar e dar muito mais skills por herói, pro jogador montar a
+  build. Hoje: 3 slots de golpe (`Config.SlotsGolpe`), ficha do Menu com 6 quadros e teste que exige kit de 4 a 6.
