@@ -1785,6 +1785,8 @@ sem uso.
 
 ## Pendências anotadas
 
+- Testes que o Diego ainda vai fazer: `docs/testes-pendentes.md`.
+
 - Etapa 1 implementada (2026-10-29) no place Partida, revisada e corrigida; falta o
   teste manual do Diego. 12 ajustes menores anotados em
   `.superpowers/sdd/2026-10-29-etapa1-partida-minima/progress.md` (linhas "minor").
