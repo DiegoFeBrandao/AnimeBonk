@@ -5,6 +5,10 @@ Atualizado em 2026-11-03. Leia junto com `CLAUDE.md` (regras de trabalho) e
 
 ## Onde está o jogo
 
+- **Plano do Diego (2026-12-18):** o place **Partida** vai ser só a **Fase 1** e depois muda de nome pra algo de ninja (ex.: "Mundo
+  Ninja"; nome final não decidido). Hoje ele ainda tem as 3 regiões (ninja, piratas, guerreiros de ki); falta combinar pra onde vão as
+  outras duas. Não renomear nem separar nada até ele pedir. Heróis valem pra todas as fases.
+
 O código **não está neste repositório**: sem Rojo, todos os scripts vivem dentro dos
 places no Roblox e são editados pelo MCP do Studio.
 
