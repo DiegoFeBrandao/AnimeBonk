@@ -5,9 +5,11 @@ Atualizado em 2026-11-03. Leia junto com `CLAUDE.md` (regras de trabalho) e
 
 ## Onde está o jogo
 
-- **Plano do Diego (2026-12-18):** o place **Partida** vai ser só a **Fase 1** e depois muda de nome pra algo de ninja (ex.: "Mundo
-  Ninja"; nome final não decidido). Hoje ele ainda tem as 3 regiões (ninja, piratas, guerreiros de ki); falta combinar pra onde vão as
-  outras duas. Não renomear nem separar nada até ele pedir. Heróis valem pra todas as fases.
+- **Plano do Diego (2026-12-18), estrutura no estilo do Megabonk:** cada **fase** = uns 4 mapas + chefe final → a fase acaba → volta
+  pro lobby → libera a fase seguinte, de outra temática. A Fase 1 é a ninja; o nome "Partida" muda depois pra algo de ninja (ex.: "Mundo
+  Ninja"; não decidido, não renomear até ele pedir). O código já é assim: fase = `Definicoes/Regioes` (4 zonas, `desbloqueio` = vencer a
+  anterior). Diferenças: no fim aparecem os botões Play Again e Menu (a volta não é automática) e o chefe final fica dentro do 4º mapa.
+  Heróis valem pra todas as fases.
 
 O código **não está neste repositório**: sem Rojo, todos os scripts vivem dentro dos
 places no Roblox e são editados pelo MCP do Studio.
