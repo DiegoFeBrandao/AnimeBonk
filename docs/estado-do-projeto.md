@@ -1969,4 +1969,43 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - `S.ruas` (KitS) encosta casas nos dois lados das trilhas; usar pra cidade cheia. A cor da **água** é uma só pro place inteiro.
 - 2026-12-20: o Diego pediu que eu revisasse e melhorasse tudo sozinho; revisão por captura em Edit feita nos 15. Mais pesados, se travar no
   celular: Impel Down (5,6 mil), Homens-Peixe (4,1 mil) e Dressrosa (3,9 mil).
+- 2026-12-20, teste em Play autorizado: nos 15 mapas há rota Spawn > Mercador > Portal e os 657 baús são alcançáveis; o personagem
+  andou os 15 sem travar; 120 fps no PC (pior quadro 34 ms). **Celular não medido.**
 - **Falta pra jogar:** o mesmo da Floresta da Morte, em cada mapa. O place ficou bem mais pesado com 27 mapas juntos; separar em places é decisão do Diego.
+
+### Chefes dos 15 mapas novos (2026-12-20)
+
+- Base: planilha `Bosses_AnimeBonk.xlsx` do Diego (vida por fase, velocidade, dano, tempo e área de aviso). **Personagens originais
+  nossos** (nome, visual e cores), no lugar dos personagens de anime da planilha.
+- Dados: `Shared/Definicoes/ChefesSagas` (formato explicado no topo do arquivo); `Definicoes/Chefes` junta tudo na mesma tabela.
+  Modelos em `ReplicatedStorage/Modelos/Chefes/<id>`. Índices 128 a 143.
+
+| Mapa | Id | Nome no jogo | Visual |
+|---|---|---|---|
+| FlorestaDaMorte | XamaBrejo | Mirewood Hexer | xamã do pântano com máscara de madeira |
+| TerraDasOndas | MergulhadorNevoa | Dredge, the Fog Diver | mergulhador de latão com cutelo-âncora |
+| TerraDasOndas (mini) | PajemGelo | Frost Page | coruja da neve com lanterna |
+| VilaDaAreia | IdoloDuna | Sahrun, the Dune Idol | ídolo de barro com casco de escaravelho |
+| EsconderijoAkatsuki | MaestroIma | The Iron Conductor | maestro autômato com ímã na cabeça |
+| ValeDoFim | CavaleiroEclipse | Umbrael, the Eclipse Knight | cavaleiro de obsidiana |
+| PlanetaNamekusei | MariposaCometa | Quillon, the Comet Regent | mariposa de cristal |
+| TorneioMarcial | GladiadorFalcao | Vantor, the Sky Gladiator | falcão gladiador |
+| CidadeBuu | BaleiroVivo | Gumbolt, the Candy Golem | máquina de chiclete viva |
+| PlanetaVegeta | CarneiroMeteoro | Ramzor, the Meteor Duelist | carneiro lutador |
+| TorneioLendario | UrsoColosso | Bramgar, the Rune Colossus | urso gigante com runas |
+| IlhaHomensPeixe | LagostaReal | Crustavon, the Coral Knight | lagosta com tridente |
+| ImpelDown | AlambiqueVivo | Warden Alembic | golem-alambique carcereiro |
+| Dressrosa | AranhaCostureira | Baron Silkspindle | aranha costureira |
+| Marineford | TartarugaFornalha | Forgemaster Tarkhan | tartaruga-fornalha |
+| Wano | AveTrovao | Raikora, the Storm Roc | ave gigante da tempestade |
+
+- Sistema (`ChefeSystem`): campo `fases` = 2 fases com vida própria e 3 ataques em rodízio; cada ataque é uma sequência de golpes
+  (círculo, anel, setor, linha, grade) com efeitos (empurrão, puxão, prender, poça com dano, névoa, cura, escudo, mover). O chefe para
+  durante o ataque. Cliente: `AvisoController`. `Config`: `ChefePocaTique`, `ChefeRastroMax`, `ChefeViradaFase`, `ChefeFolgaAtaque`.
+- A vida da planilha ainda é multiplicada por `Config.ChefeHpMult` (10), como a dos guardiões antigos.
+- Diferenças da planilha: "rastreamento" = novo disparo com mira refeita e aviso próprio (a área marcada é sempre a atingida); clones =
+  círculos extras; "devolver dano" do Ramzor = explosão no fim do escudo; "prender até apertar o botão" = prende 2,5 s com dano; fase 2
+  muda a cor do contorno, sem modelo novo.
+- Teste: Qa `chefeSaga <id>` / painel Admin > Spawn > New Boss (10% da vida).
+- **Falta:** ligar cada chefe ao mapa dele (junto com a ligação dos mapas ao jogo) e copiar `Chefes`, `ChefesSagas` e `Config` pro place
+  Menu quando os mapas aparecerem lá.
