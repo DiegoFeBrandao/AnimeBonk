@@ -27,3 +27,4 @@ e os textos da `Localizacao`, e marcar o item aqui como feito.
 |---|---|---|
 | "Chakra" (`Chakra_Stone`, `ChakraStone*`) | termo muito associado ao Naruto; avaliar trocar | ☐ |
 | Pastas `Naruto`, `Dragon Ball`, `One Piece` e os nomes dos 15 mapas dentro delas (`Workspace/Mapa`) | nomes de animes e de lugares deles; trocar nome e conferir o visual | ☐ |
+| Mapa Floresta da Morte: 44 portões numerados, torre central e pergaminhos (`Mapa/Naruto/Mapa 2 - Floresta da Morte`) | cenário do Naruto; trocar nome e descaracterizar | ☐ |

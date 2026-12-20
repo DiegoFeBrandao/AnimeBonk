@@ -1926,3 +1926,14 @@ sem uso.
   O Diego renomeia a pasta da saga quando separar os places. O Mapa 1 não está na planilha: perguntado.
 - **Backlog:** os 12 mapas atuais. Continuam em `Workspace/Mapa/Zonas` porque o código lê dali; sair só quando houver mapa novo jogável.
 - Decidido: mapas primeiro, chefes depois; não apagar mapas em runtime; separar em places fica pra depois.
+
+#### Floresta da Morte (2026-12-20; montada em Edit, NÃO ligada ao jogo nem testada em Play)
+- `Workspace/Mapa/Naruto/Mapa 2 - Floresta da Morte`, centro em X -4000 (mapas novos vão pro X negativo), 1272×1272, ≈ 3,6 mil instâncias, 49 baús.
+- Pedido do Diego: mapas **fiéis ao anime**; pesquisar a referência antes de montar cada um. A wiki do Naruto bloqueia leitura automática; usar busca.
+- Da referência: cerca de metal com 44 portões numerados (11 por lado), rio, torre no centro exato, mata fechada, bichos gigantes.
+  Nosso: covil da serpente (arena do Orochimaru), trilha por dentro da ossada, ninho de centopeias, teias, acampamentos, pergaminhos.
+- Pontos: Spawn (0, 530), Mercador (-150, 335), Altar (300, -430), Portal (300, -355), locais ao centro.
+- **Ferramenta:** `GeradorZonas/MontarSaga` (`CfgFlorestaDaMorte` + `DecFlorestaDaMorte`): `(id, saga, mapa, {moldes})`. Não mexe em
+  `Definicoes/Zonas` nem em `Alturas`. Apaga a `Decoracao`. Moldes novos em `ServerStorage/MoldesCenario/FlorestaDaMorte` (5 meshes gerados).
+- **Falta pra jogar:** linha em `Definicoes/Zonas` (2 places), região, `Alturas`, imagem do minimapa, luz escura/névoa no `ZonaVisualController`,
+  inimigos e chefe; e os controllers/sistemas que hoje só olham `Mapa/Zonas`.
