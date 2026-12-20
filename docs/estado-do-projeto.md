@@ -1922,8 +1922,8 @@ sem uso.
 ### Mapas novos por saga (2026-12-19, plano do Diego)
 - Fonte: planilha `Downloads/Bosses_AnimeBonk.xlsx` (fora do repo): 15 chefes, 2 fases, 3 ataques cada, todos com aviso no chão que se
   preenche de vermelho e só acerta cheio. Vida e dano da planilha ainda precisam ser ajustados à escala do jogo.
-- `Workspace/Mapa/{Naruto, Dragon Ball, One Piece}` (Partida): uma pasta por saga com 5 pastas de mapa **vazias** (Mapa 2 a 5 + Fase Final).
-  O Diego renomeia a pasta da saga quando separar os places. O Mapa 1 não está na planilha: perguntado.
+- `Workspace/Mapa/{Naruto, Dragon Ball, One Piece}` (Partida): uma pasta por saga com 5 mapas (Mapa 2 a 5 + Fase Final), **todos montados** em 2026-12-20.
+  O Diego renomeia a pasta da saga quando separar os places. O Mapa 1 não está na planilha: o Diego vai pensar (não perguntar).
 - **Backlog:** os 12 mapas atuais. Continuam em `Workspace/Mapa/Zonas` porque o código lê dali; sair só quando houver mapa novo jogável.
 - Decidido: mapas primeiro, chefes depois; não apagar mapas em runtime; separar em places fica pra depois.
 
@@ -1937,3 +1937,31 @@ sem uso.
   `Definicoes/Zonas` nem em `Alturas`. Apaga a `Decoracao`. Moldes novos em `ServerStorage/MoldesCenario/FlorestaDaMorte` (5 meshes gerados).
 - **Falta pra jogar:** linha em `Definicoes/Zonas` (2 places), região, `Alturas`, imagem do minimapa, luz escura/névoa no `ZonaVisualController`,
   inimigos e chefe; e os controllers/sistemas que hoje só olham `Mapa/Zonas`.
+
+#### Os outros 14 mapas das sagas (2026-12-20; 1ª versão em Edit, NÃO ligados ao jogo nem testados em Play)
+Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 1272×1272 com 49 baús; Fase Final 872×872 com 23.
+"Alcance" = % do terreno alcançável a pé pelo cálculo do gerador (o resto é penhasco de cenário).
+
+| Mapa | Centro X | id (`Cfg`/`Dec`) | Marco principal | Alcance | Instâncias |
+|---|---|---|---|---|---|
+| Terra das Ondas | -8000 | TerraDasOndas | ponte grande na névoa, palafitas | 99,9% | 1460 |
+| Vila da Areia | -12000 | VilaDaAreia | vila de barro entre paredões | 87,9% | 1235 |
+| Esconderijo da Akatsuki | -16000 | EsconderijoAkatsuki | torres da chuva, caverna da estátua | 90,8% | 1505 |
+| Vale do Fim | -20000 | ValeDoFim | duas estátuas e cachoeira | 72,5% | 1111 |
+| Planeta Namekusei | -24000 | PlanetaNamekusei | nave em disco, aldeia branca, lagos | 97,2% | 1640 |
+| Torneio de Artes Marciais | -28000 | TorneioMarcial | ringue e templo; ringue do chefe à parte | 96,1% | 1734 |
+| Cidade de Majin Buu | -32000 | CidadeBuu | prédios-cápsula, casa rosa, doces | 100% | 1919 |
+| Planeta Vegeta | -36000 | PlanetaVegeta | palácio, deserto vermelho | 92,8% | 1435 |
+| Torneio do Lendário | -40000 | TorneioLendario | ringue rachado, metade gelo e metade lava | 92,1% | 1005 |
+| Ilha dos Homens-Peixe | -44000 | IlhaHomensPeixe | palácio na bolha, corais | 97,2% | 2800 |
+| Impel Down | -48000 | ImpelDown | torre central e 4 infernos | 95,0% | 2856 |
+| Dressrosa | -52000 | Dressrosa | coliseu, palácio, girassóis, gaiola de fios | 92,0% | 2590 |
+| Marineford | -56000 | Marineford | baía congelada, plataforma, quartel-general | 100% | 1295 |
+| Wano | -60000 | Wano | crânio com chifres, portais, dragão azul | 77,4% | 1228 |
+
+- Refazer um mapa: `require(GeradorZonas.MontarSaga:Clone())(id, saga, pasta, {moldes extras})`. Recria decoração, terreno e baús: **ajuste feito
+  à mão dentro do mapa se perde**. Ajudantes em `GeradorZonas/KitS`; moldes novos em `ServerStorage/MoldesCenario/<id>`.
+- Conferido em Edit: nada com colisão sobre Spawn/Mercador e nenhum baú encostado em colisor (8 foram movidos 4 a 6 studs). Na Vila da Areia há
+  uma garra de areia decorativa a ~10 studs do Portal.
+- Cores próprias de terreno nos slots 23 a 36 do `Terrain:SetMaterialSlot`. A cor da **água** é uma só pro place inteiro.
+- **Falta pra jogar:** o mesmo da Floresta da Morte, em cada mapa. O place ficou bem mais pesado com 27 mapas juntos; separar em places é decisão do Diego.
