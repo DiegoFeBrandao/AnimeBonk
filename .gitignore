@@ -15,3 +15,6 @@
 
 # Pedaços temporários de envio de imagens pro Studio (os .png originais ficam no repositório)
 arte/**/*.p[0-9]
+
+# Mapas HD: 112 MB, gerados por arte/minimapa/gerar_mapas_hd.py a partir de dados_hd
+arte/minimapa/imagens_hd/

@@ -1109,7 +1109,7 @@ animação de outro dono não carrega ("Failed to load animation"). Lição do T
   e nos botões Start/Choose hero; ícones dos golpes/ultimates na ficha do herói. Resto do Menu intocado.
 - Testado pelo Claude em Play: barra de recarga 13 eventos = 13 reinícios; topo a 4 px; ultimate quadrada com canto
   (1, 0); carta de golpe sem "Affects" e de pergaminho com; 11 teclas na pausa; WalkSpeed 18,9 → 23,625; Menu sem erro.
-- **Pendência principal: as 10 imagens ainda não carregam** (ContentProvider "Failure"): o place é do grupo e os assets
+- (Corrigido em 2026-12-20, ver "Minimapa e mapa em HD": o "Failure" era erro nosso no PreloadAsync.) **Pendência principal: as 10 imagens ainda não carregam** (ContentProvider "Failure"): o place é do grupo e os assets
   foram enviados pelo usuário Alucard26. Diego: no Creator Dashboard dar permissão de uso dessas imagens à experiência
   (ids no ledger) ou subir os PNGs pelo grupo e trocar os ids. Até lá: letras/siglas nos ícones e grade no mapa.
 - **Não visto:** aparência (captura sai preta), mapa com a imagem carregada, celular real.
@@ -2009,3 +2009,15 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - Teste: Qa `chefeSaga <id>` / painel Admin > Spawn > New Boss (10% da vida).
 - **Falta:** ligar cada chefe ao mapa dele (junto com a ligação dos mapas ao jogo) e copiar `Chefes`, `ChefesSagas` e `Config` pro place
   Menu quando os mapas aparecerem lá.
+
+### Minimapa e mapa em HD (2026-12-20; visto no Edit, NÃO testado em Play)
+- **Causa do mapa preto e dos ícones em letra ("KB")**: `ContentProvider:PreloadAsync` com a string do id devolve sempre `Failure` pra
+  imagem, então `MapaChao` e `Icone` achavam que nada carregava e usavam a reserva. Agora testam com um `ImageLabel`. As imagens
+  carregam no Studio com a conta que as enviou; **conferir no jogo publicado com outra conta** (o dono das imagens é um usuário e o
+  jogo é do grupo: pode faltar dar permissão de uso à experiência no Creator Dashboard).
+- **Imagens novas das 12 zonas** em `Shared/Definicoes/MapasHD` (só na Partida): k × k pedaços de 1024 (3×3; 2×2 nas finais), 93 imagens,
+  ~1,4 a 1,6 px por stud (antes 0,64), com árvores, casas, pontes, muros e barcos desenhados. Tab e M montam todos os pedaços;
+  o minimapa usa um só (sobreposição de 320 studs). Falhou? Usa a `Zonas.mapaImagem` antiga e depois o cálculo.
+- **Refazer** quando terreno ou construções mudarem: passos no topo de `arte/minimapa/amostra_hd.lua` → `juntar_hd.js` →
+  `gerar_mapas_hd.py` → `upload_image` → ids em `MapasHD`. Os PNGs (112 MB) não vão pro git. Os 15 mapas das sagas ainda não têm mapa HD.
+- Memória no celular não medida (até 9 imagens de 1024 por zona).
