@@ -1956,12 +1956,14 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 | Ilha dos Homens-Peixe | -44000 | IlhaHomensPeixe | palácio na bolha, corais | 97,2% | 2800 |
 | Impel Down | -48000 | ImpelDown | torre central e 4 infernos | 95,0% | 2856 |
 | Dressrosa | -52000 | Dressrosa | coliseu, palácio, girassóis, gaiola de fios | 92,0% | 2590 |
-| Marineford | -56000 | Marineford | baía congelada, plataforma, quartel-general | 100% | 1295 |
+| Marineford (2ª versão) | -56000 | Marineford | muro de aço na baía congelada, plataforma, fortaleza-pagode, vilas, navio-baleia, portões no mar | 99,9% | 2404 |
 | Wano | -60000 | Wano | crânio com chifres, portais, dragão azul | 77,4% | 1228 |
 
 - Refazer um mapa: `require(GeradorZonas.MontarSaga:Clone())(id, saga, pasta, {moldes extras})`. Recria decoração, terreno e baús: **ajuste feito
   à mão dentro do mapa se perde**. Ajudantes em `GeradorZonas/KitS`; moldes novos em `ServerStorage/MoldesCenario/<id>`.
 - Conferido em Edit: nada com colisão sobre Spawn/Mercador e nenhum baú encostado em colisor (8 foram movidos 4 a 6 studs). Na Vila da Areia há
   uma garra de areia decorativa a ~10 studs do Portal.
-- Cores próprias de terreno nos slots 23 a 36 do `Terrain:SetMaterialSlot`. A cor da **água** é uma só pro place inteiro.
+- Cores próprias de terreno nos slots 23 a 38 do `Terrain:SetMaterialSlot`.
+- **Não usar `Brick`/`Concrete` no terreno:** saem em blocos quadrados e enterram casas e muros (visto em Marineford). Usar `Pavement` tingido.
+  Terra das Ondas e Cidade de Majin Buu ainda citam `Concrete` na configuração; trocar quando forem refeitas. A cor da **água** é uma só pro place inteiro.
 - **Falta pra jogar:** o mesmo da Floresta da Morte, em cada mapa. O place ficou bem mais pesado com 27 mapas juntos; separar em places é decisão do Diego.
