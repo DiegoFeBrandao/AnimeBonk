@@ -977,7 +977,7 @@ animação de outro dono não carrega ("Failed to load animation"). Lição do T
   `Controllers/CenarioController` (novo); `Controllers/Telas/` (Folder, fora do bootstrap): `Home`, `Herois` (novas),
   `Preparar`, `Dojo`, `Skins`, `Conquistas`, `Tarefas`, `Ranking`, `Config`, `Cla` (movidas do MenuController; cada uma
   `construir(ctx)`). `MenuController` (~980 linhas) segue dono de estado, remotes e `atualizar*` e monta o `ctx`.
-- **Cena 3D:** `Workspace/Cenario` (Model Persistent, 181 instâncias, 11 luzes) a 3000 studs no X: pátio de pedra,
+- **Cena 3D (desde 2026-12-20 é 1 de 4, ver "Paisagens do Menu"):** `Workspace/Cenario` (Model Persistent, 181 instâncias, 11 luzes) a 3000 studs no X: pátio de pedra,
   pedestal com anel dourado, torii, 6 lanternas de pedra, 2 cerejeiras com pétalas, bambuzal, 4 casas com lanternas de
   papel, montanhas, vaga-lumes. Lighting do Menu no entardecer (+ `ColorCorrection` `CorMenu`, DOF). O controller
   balança a câmera em arco (±18°, 26 s), põe o herói selecionado no pedestal (forma da ficha / skin; trancado em
@@ -2021,3 +2021,19 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - **Refazer** quando terreno ou construções mudarem: passos no topo de `arte/minimapa/amostra_hd.lua` → `juntar_hd.js` →
   `gerar_mapas_hd.py` → `upload_image` → ids em `MapasHD`. Os PNGs (112 MB) não vão pro git. Os 15 mapas das sagas ainda não têm mapa HD.
 - Memória no celular não medida (até 9 imagens de 1024 por zona).
+
+### Paisagens do Menu (2026-12-20; visto no Edit, NÃO testado em Play)
+
+- **4 fundos atrás do herói**, escolhidos pelo jogador em **Home → Background** (botão acima da placa do herói), tela
+  `Controllers/Telas/Paisagens`: `PatioNinja` (a cena de sempre, intocada em `Workspace/Cenario`, padrão),
+  `VilaOculta` ("Guardians' Village"), `EnseadaCorsaria` ("Corsair Cove") e `PlanaltoCampeoes` ("Champions' Plateau").
+  Nomes e visual originais.
+- **Dados:** `Shared/Definicoes/Paisagens` (idêntico nos 2 places): nome, ícone, cor e luz de cada uma.
+- **Modelos (só no Menu):** `ReplicatedStorage/Paisagens/<id>`, centrados em X = 3000. Gerados por
+  `ServerStorage/GeradorPaisagens` com os 20 moldes de `ServerStorage/MoldesPaisagem`; gerar de novo e trocar apaga
+  ajuste feito à mão no modelo.
+- **Troca:** `CenarioController.paisagem(id)` guarda a cena padrão fora do mundo, clona a escolhida e muda a Lighting só
+  no cliente, atrás de uma cortina escura. Só uma paisagem existe no mundo por vez. Na entrada a cortina espera o perfil
+  (até 3 s; depois mostra a padrão).
+- **Salvo no perfil:** `config.paisagem` (opcional, sem mudar a versão do schema), em `Types` e `Logica/Perfil` dos 2
+  places. **Publicar os dois juntos:** uma Partida antiga descarta a escolha ao salvar o perfil.
