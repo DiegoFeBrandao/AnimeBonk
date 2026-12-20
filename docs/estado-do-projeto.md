@@ -1944,17 +1944,17 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 
 | Mapa | Centro X | id (`Cfg`/`Dec`) | Marco principal | Alcance | Instâncias |
 |---|---|---|---|---|---|
-| Terra das Ondas | -8000 | TerraDasOndas | ponte grande na névoa, palafitas | 99,9% | 1460 |
+| Terra das Ondas (2ª versão) | -8000 | TerraDasOndas | ponte em obras na névoa, vila de palafitas, canteiro de obras | 99,9% | 1930 |
 | Vila da Areia | -12000 | VilaDaAreia | vila de barro entre paredões | 87,9% | 1235 |
-| Esconderijo da Akatsuki | -16000 | EsconderijoAkatsuki | torres da chuva, caverna da estátua | 90,8% | 1505 |
+| Esconderijo da Akatsuki (2ª versão) | -16000 | EsconderijoAkatsuki | cidade de torres da chuva, caverna da estátua | 90,8% | 2160 |
 | Vale do Fim | -20000 | ValeDoFim | duas estátuas e cachoeira | 72,5% | 1111 |
-| Planeta Namekusei | -24000 | PlanetaNamekusei | nave em disco, aldeia branca, lagos | 97,2% | 1640 |
-| Torneio de Artes Marciais | -28000 | TorneioMarcial | ringue e templo; ringue do chefe à parte | 96,1% | 1734 |
-| Cidade de Majin Buu (2ª versão) | -32000 | CidadeBuu | cinco tipos de prédio, casa rosa, doces | 100% | ≈ 3200 |
+| Planeta Namekusei (2ª versão) | -24000 | PlanetaNamekusei | nave em disco, aldeia branca, lagos | 97,2% | 1912 |
+| Torneio de Artes Marciais (2ª versão) | -28000 | TorneioMarcial | cidade de festa, ringue e templo; ringue do chefe à parte | 96,1% | 2130 |
+| Cidade de Majin Buu (2ª versão) | -32000 | CidadeBuu | cinco tipos de prédio, casa rosa, doces | 100% | 3239 |
 | Planeta Vegeta (2ª versão) | -36000 | PlanetaVegeta | palácio no penhasco, torres, arcos, ossadas, pegadas gigantes | 92,8% | 2401 |
-| Torneio do Lendário | -40000 | TorneioLendario | ringue rachado, metade gelo e metade lava | 92,1% | 1005 |
-| Ilha dos Homens-Peixe | -44000 | IlhaHomensPeixe | palácio na bolha, corais | 97,2% | 2800 |
-| Impel Down | -48000 | ImpelDown | torre central e 4 infernos | 95,0% | 2856 |
+| Torneio do Lendário (2ª versão) | -40000 | TorneioLendario | ringue rachado, metade gelo e metade lava | 92,1% | 1073 |
+| Ilha dos Homens-Peixe (2ª versão) | -44000 | IlhaHomensPeixe | palácio na bolha, cidade de casas-bolha, recife | 97,2% | 4137 |
+| Impel Down (2ª versão) | -48000 | ImpelDown | torre de dois andares, muralhas de celas e 4 infernos | 95,0% | 5609 |
 | Dressrosa (2ª versão) | -52000 | Dressrosa | cidade densa (≈ 380 casas nas ruas), coliseu, palácio murado, colina florida, gaiola de fios | 92,0% | 3850 |
 | Marineford (2ª versão) | -56000 | Marineford | muro de aço na baía congelada, plataforma, fortaleza-pagode, vilas, navio-baleia, portões no mar | 99,9% | 2404 |
 | Wano | -60000 | Wano | crânio com chifres, portais, dragão azul | 77,4% | 1228 |
@@ -1963,8 +1963,10 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
   à mão dentro do mapa se perde**. Ajudantes em `GeradorZonas/KitS`; moldes novos em `ServerStorage/MoldesCenario/<id>`.
 - Conferido em Edit: nada com colisão sobre Spawn/Mercador e nenhum baú encostado em colisor (8 foram movidos 4 a 6 studs). Na Vila da Areia há
   uma garra de areia decorativa a ~10 studs do Portal.
-- Cores próprias de terreno nos slots 23 a 39 do `Terrain:SetMaterialSlot`.
+- Cores próprias de terreno nos slots 23 a 44 do `Terrain:SetMaterialSlot`.
 - **Não usar `Brick`/`Concrete` no terreno:** saem em blocos quadrados e enterram casas e muros (visto em Marineford). Usar `Pavement` tingido.
-  Terra das Ondas ainda cita `Concrete` na configuração; trocar quando for refeita.
+- `GeradorZonas/Refazer`: `(id, saga, mapa, {moldes})` monta o mapa e já confere baús e pontos-chave. Preferir a `MontarSaga` direto.
 - `S.ruas` (KitS) encosta casas nos dois lados das trilhas; usar pra cidade cheia. A cor da **água** é uma só pro place inteiro.
+- 2026-12-20: o Diego pediu que eu revisasse e melhorasse tudo sozinho; revisão por captura em Edit feita nos 15. Mais pesados, se travar no
+  celular: Impel Down (5,6 mil), Homens-Peixe (4,1 mil) e Dressrosa (3,9 mil).
 - **Falta pra jogar:** o mesmo da Floresta da Morte, em cada mapa. O place ficou bem mais pesado com 27 mapas juntos; separar em places é decisão do Diego.
