@@ -1918,3 +1918,11 @@ sem uso.
   velocidade 130 (a 55 a esfera voava junto com o herói); Guardian Orbit acerta a cada 0,18 s com o mesmo dano total.
 - **Plano do Diego:** melhorar os outros heróis antes de importar e dar muito mais skills por herói, pro jogador montar a
   build. Hoje: 3 slots de golpe (`Config.SlotsGolpe`), ficha do Menu com 6 quadros e teste que exige kit de 4 a 6.
+
+### Mapas novos por saga (2026-12-19, plano do Diego)
+- Fonte: planilha `Downloads/Bosses_AnimeBonk.xlsx` (fora do repo): 15 chefes, 2 fases, 3 ataques cada, todos com aviso no chão que se
+  preenche de vermelho e só acerta cheio. Vida e dano da planilha ainda precisam ser ajustados à escala do jogo.
+- `Workspace/Mapa/{Naruto, Dragon Ball, One Piece}` (Partida): uma pasta por saga com 5 pastas de mapa **vazias** (Mapa 2 a 5 + Fase Final).
+  O Diego renomeia a pasta da saga quando separar os places. O Mapa 1 não está na planilha: perguntado.
+- **Backlog:** os 12 mapas atuais. Continuam em `Workspace/Mapa/Zonas` porque o código lê dali; sair só quando houver mapa novo jogável.
+- Decidido: mapas primeiro, chefes depois; não apagar mapas em runtime; separar em places fica pra depois.
