@@ -1927,7 +1927,7 @@ sem uso.
 - **Backlog:** os 12 mapas atuais. Continuam em `Workspace/Mapa/Zonas` porque o código lê dali; sair só quando houver mapa novo jogável.
 - Decidido: mapas primeiro, chefes depois; não apagar mapas em runtime; separar em places fica pra depois.
 
-#### Floresta da Morte (2026-12-20; montada em Edit, NÃO ligada ao jogo nem testada em Play)
+#### Floresta da Morte (TROCADA pela Vila de Konoha em 2026-12-21; 2026-12-20; montada em Edit, NÃO ligada ao jogo nem testada em Play)
 - `Workspace/Mapa/Naruto/Mapa 2 - Floresta da Morte`, centro em X -4000 (mapas novos vão pro X negativo), 1272×1272, ≈ 3,6 mil instâncias, 49 baús.
 - Pedido do Diego: mapas **fiéis ao anime**; pesquisar a referência antes de montar cada um. A wiki do Naruto bloqueia leitura automática; usar busca.
 - Da referência: cerca de metal com 44 portões numerados (11 por lado), rio, torre no centro exato, mata fechada, bichos gigantes.
@@ -2005,6 +2005,16 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
   Namekusei e Torneio Marcial o tempo do teste (30 s) acabou no caminho, sem travar. ~119 fps no PC do Diego, sem inimigos, pior quadro 170 ms (Areia).
 - **Não testado:** celular, combate/hordas e chefe nesses mapas. Depois do teste de caminhada só mudaram cores e o material do terreno sob os pisos.
 - Volta atrás: versão 170 do place Partida é a de antes deste acabamento.
+
+#### Vila de Konoha (2026-12-21; troca pedida pelo Diego no lugar da Floresta da Morte)
+- `Workspace/Mapa/Naruto/Mapa 2 - Vila de Konoha`, mesmo lugar (X -4000, 1272×1272), 49 baús, 3561 peças (1669 com sombra). **Não ligada ao jogo nem testada em Play.**
+- Portão ao sul, avenida reta até a arena do chefe e a torre vermelha, paredão com 4 rostos **originais nossos**, rio com 5 pontes, muralha arredondada,
+  lámen, academia com balanço, campo de treino com três troncos, casa de banho e santuário. "Konoha" é nome temporário de dev (trocar antes do público).
+- Pontos: Spawn (0, 520), Mercador (150, 250), Altar (0, -230), Portal (0, -155), locais ao centro.
+- Refazer: `FazerMapa` com `VilaKonoha` (`CfgVilaKonoha`, `DecVilaKonoha`, `AcaVilaKonoha`; moldes em `MoldesCenario/VilaKonoha`). Terreno usa o slot 45 (areia bege).
+- Conferido em Edit: Mercador, Portal, Altar e os 49 baús alcançáveis; muralha sem vão (barreiras invisíveis no portão e nas pontas do paredão).
+- **Floresta da Morte:** saiu do place, mas os módulos e moldes ficaram no gerador (a linha dela está em comentário no `MapasSagas`); mapa pronto na versão 181.
+- **Chefe:** `XamaBrejo` (Mirewood Hexer) continua com o mapa `FlorestaDaMorte` em `ChefesSagas`; decidir com o Diego quem é o chefe da vila antes de ligar.
 
 ### Chefes dos 15 mapas novos (2026-12-20)
 
