@@ -1959,7 +1959,7 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 | Marineford (2ª versão) | -56000 | Marineford | muro de aço na baía congelada, plataforma, fortaleza-pagode, vilas, navio-baleia, portões no mar | 99,9% | 2404 |
 | Wano | -60000 | Wano | crânio com chifres, portais, dragão azul | 77,4% | 1228 |
 
-- Refazer um mapa: `require(GeradorZonas.MontarSaga:Clone())(id, saga, pasta, {moldes extras})`. Recria decoração, terreno e baús: **ajuste feito
+- (Antigo; hoje usar `FazerMapa`, ver "Acabamento dos 15 mapas") Refazer um mapa: `require(GeradorZonas.MontarSaga:Clone())(id, saga, pasta, {moldes extras})`. Recria decoração, terreno e baús: **ajuste feito
   à mão dentro do mapa se perde**. Ajudantes em `GeradorZonas/KitS`; moldes novos em `ServerStorage/MoldesCenario/<id>`.
 - Conferido em Edit: nada com colisão sobre Spawn/Mercador e nenhum baú encostado em colisor (8 foram movidos 4 a 6 studs). Na Vila da Areia há
   uma garra de areia decorativa a ~10 studs do Portal.
@@ -1972,6 +1972,39 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - 2026-12-20, teste em Play autorizado: nos 15 mapas há rota Spawn > Mercador > Portal e os 657 baús são alcançáveis; o personagem
   andou os 15 sem travar; 120 fps no PC (pior quadro 34 ms). **Celular não medido.**
 - **Falta pra jogar:** o mesmo da Floresta da Morte, em cada mapa. O place ficou bem mais pesado com 27 mapas juntos; separar em places é decisão do Diego.
+
+#### Acabamento dos 15 mapas (2026-12-21; feito sozinho, a pedido do Diego)
+- Só visual: nenhum código do jogo mudou, e os mapas **continuam sem ligação com o jogo**.
+- Blocos simples trocados por meshes low-poly; Spawn, Mercador, Altar, Portal e arena do chefe decorados no tema de cada mapa; sombra só em peça grande.
+- **Refazer um mapa agora é** `require(ServerStorage.GeradorZonas.FazerMapa:Clone())(id)` (terreno + decoração + acabamento + `SemGrama`);
+  com `true` no 2º argumento roda só o acabamento. Apaga ajuste feito à mão. `Refazer`/`MontarSaga` sozinhos deixam o mapa sem acabamento.
+- Módulos: `MapasSagas` (saga, pasta e moldes de cada id), `Acabar` (ajudantes), `Aca<id>` (acabamento de cada mapa),
+  `SemGrama` (tira folhas de grama que atravessam os pisos), `ImportarMolde`.
+- **Cor em mesh com textura:** o `SurfaceAppearance` "Tom" tem que morar no molde. Criar um por peça estoura o limite de envio do Roblox (erro 429 "TexturePack").
+
+| Mapa | Peças antes → depois | Com sombra antes → depois |
+|---|---|---|
+| Floresta da Morte | 3473 → 2909 | 2425 → 1393 |
+| Terra das Ondas | 1846 → 1726 | 1205 → 908 |
+| Vila da Areia | 1147 → 951 | 654 → 491 |
+| Esconderijo da Akatsuki | 2023 → 1179 | 1241 → 762 |
+| Vale do Fim | 1059 → 967 | 621 → 561 |
+| Planeta Namekusei | 1836 → 1207 | 1252 → 607 |
+| Torneio de Artes Marciais | 2049 → 1710 | 1308 → 800 |
+| Cidade de Majin Buu | 3162 → 1346 | 2483 → 781 |
+| Planeta Vegeta | 2301 → 1303 | 1999 → 873 |
+| Torneio do Lendário | 1025 → 757 | 921 → 497 |
+| Ilha dos Homens-Peixe | 4045 → 1625 | 2935 → 941 |
+| Impel Down | 5493 → 1923 | 5002 → 1178 |
+| Dressrosa | 3758 → 2497 | 1760 → 1241 |
+| Marineford | 2322 → 1343 | 1641 → 863 |
+| Wano | 1150 → 941 | 718 → 364 |
+
+- Conferido em Edit (cálculo de alcance): Mercador, Portal, Altar e todos os baús alcançáveis nos 15.
+- Conferido em Play: o personagem andou Spawn > Mercador > Portal > Altar. Em 10 mapas chegou a pé ao Portal; em Floresta, Ondas, Areia,
+  Namekusei e Torneio Marcial o tempo do teste (30 s) acabou no caminho, sem travar. ~119 fps no PC do Diego, sem inimigos, pior quadro 170 ms (Areia).
+- **Não testado:** celular, combate/hordas e chefe nesses mapas. Depois do teste de caminhada só mudaram cores e o material do terreno sob os pisos.
+- Volta atrás: versão 170 do place Partida é a de antes deste acabamento.
 
 ### Chefes dos 15 mapas novos (2026-12-20)
 
