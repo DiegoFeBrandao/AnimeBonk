@@ -2007,8 +2007,8 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - Volta atrás: versão 170 do place Partida é a de antes deste acabamento.
 
 #### Vila de Konoha (2026-12-21; troca pedida pelo Diego no lugar da Floresta da Morte)
-- `Workspace/Mapa/Naruto/Mapa 2 - Vila de Konoha`, mesmo lugar (X -4000, 1272×1272), 49 baús, 3561 peças (1669 com sombra). **Não ligada ao jogo nem testada em Play.**
-- Portão ao sul, avenida reta até a arena do chefe e a torre vermelha, paredão com 4 rostos **originais nossos**, rio com 5 pontes, muralha arredondada,
+- `Workspace/Mapa/Naruto/Mapa 2 - Vila de Konoha`, mesmo lugar (X -4000, 1272×1272), 49 baús, 3019 peças (1452 com sombra), 131 casas (eram ~320; o Diego achou cheio). **Não ligada ao jogo nem testada em Play.**
+- Portão ao sul, avenida reta até a arena do chefe e a torre vermelha, paredão com 4 fundadores **originais nossos** (sábio de chifres, rainha de penacho, ferreiro de bigode, patrulheira de capuz de raposa; não usar os Hokages), rio com 5 pontes, muralha arredondada,
   lámen, academia com balanço, campo de treino com três troncos, casa de banho e santuário. "Konoha" é nome temporário de dev (trocar antes do público).
 - Pontos: Spawn (0, 520), Mercador (150, 250), Altar (0, -230), Portal (0, -155), locais ao centro.
 - Refazer: `FazerMapa` com `VilaKonoha` (`CfgVilaKonoha`, `DecVilaKonoha`, `AcaVilaKonoha`; moldes em `MoldesCenario/VilaKonoha`). Terreno usa o slot 45 (areia bege).
