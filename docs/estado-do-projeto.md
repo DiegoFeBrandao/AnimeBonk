@@ -2035,6 +2035,15 @@ Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 2, 3, 4, 5 e Fase Final nes
 - **Dressrosa:** de 373 para 169 casas (pedido do Diego), 2152 peças. Regra no `GeradorZonas/RalearCasas`, chamada pelo `AcaDressrosa`.
 - **Identidade:** os cenários ainda lembram lugares de anime; trocar por nomes, formas e cores nossos (ver `docs/antes-do-lancamento.md`).
 
+#### Peças sobrepostas que piscavam (2026-12-21; os 27 mapas da Partida)
+- Causa: faces de peças diferentes no mesmo plano (ou a menos de 0,33 stud) e pisos rentes ao terreno.
+- `GeradorZonas/AcharSobrepostos` `(mapa, folga)` lista os pares; `GeradorZonas/SepararPecas` `(mapa)` corrige: a peça de detalhe avança
+  1 stud (grande), 0,5 (média) ou 0,35 (miúda). Pisos do spawn, mercador e portal: 0,25 por camada e com colisão, para não enterrar os pés.
+- O `FazerMapa` já chama o `SepararPecas` no fim. Nos 12 mapas de `Zonas` foi rodado à mão: rodar de novo se refizer algum.
+- **Não usar `GetPartBoundsInBox` para isso:** ele ignora as peças com `CanQuery` desligado (quase toda a decoração).
+- Conferido em Edit: 0 pares visíveis de cores diferentes em cada mapa; Mercador, Portal, Altar e todos os baús alcançáveis.
+- Fora da conta: malhas 3D (casas, árvores), faces viradas para baixo e peças iguais de mesma cor (não aparece diferença). **Falta ver em Play.**
+
 ### Chefes dos 15 mapas novos (2026-12-20)
 
 - Base: planilha `Bosses_AnimeBonk.xlsx` do Diego (vida por fase, velocidade, dano, tempo e área de aviso). **Personagens originais
