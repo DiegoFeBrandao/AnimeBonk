@@ -2,6 +2,24 @@
 
 Feito no Studio e salvo, mas ainda não testado em Play nem publicado. Apagar a linha quando o Diego aprovar.
 
+## Começar por aqui: mapas de 2026-12-21 (Partida v189, nada testado ainda)
+
+No Studio, modo Edit (clicar no mapa e apertar F):
+- [ ] Vila dos Fundadores (`Mapa/Naruto/Mapa 2`): do portão circular até a torre; arena, quatro estátuas, terraços com cachoeiras, gongos, academia
+- [ ] Vila dos Fundadores: quantidade de casas (131) está boa?
+- [ ] Dressrosa (`Mapa/One Piece/Mapa 4`): quantidade de casas (169) está boa? Sobrou varal estranho onde saiu casa?
+- [ ] Peças piscando: afastar e aproximar a câmera do piso do spawn, da arena, das muralhas e das pontes, em vários mapas
+- [ ] Olhar os outros 13 mapas das sagas (acabamento novo)
+
+Em Play (só os 12 mapas antigos estão ligados ao jogo):
+- [ ] Muralhas, pontes e pisos sem piscar, e sem travar o herói
+- [ ] Se algo piscar: print + nome do mapa (suspeito: modelos 3D encostados, que a busca não pega)
+
+Decidir:
+- [ ] Qual chefe fica na Vila dos Fundadores (o Mirewood Hexer era do pântano)
+- [ ] Dar identidade própria a Dressrosa e aos outros mapas das sagas
+- [ ] Depois: ligar a Fase 1 ao jogo e só então separar um place por fase
+
 ## Partida (PC)
 - [ ] Velocidade do herói (2x) e quantidade de baús; o preço dos baús pesa?
 - [ ] Minimapa: tamanho, imagem, seta do herói, ícones só depois de descobertos
