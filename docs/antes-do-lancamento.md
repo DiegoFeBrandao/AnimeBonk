@@ -27,7 +27,7 @@ e os textos da `Localizacao`, e marcar o item aqui como feito.
 |---|---|---|
 | "Chakra" (`Chakra_Stone`, `ChakraStone*`) | termo muito associado ao Naruto; avaliar trocar | ☐ |
 | Pastas `Naruto`, `Dragon Ball`, `One Piece` e os nomes dos 15 mapas dentro delas (`Workspace/Mapa`) | nomes de animes e de lugares deles; trocar nome e conferir o visual | ☐ |
-| Mapa Floresta da Morte: 44 portões numerados, torre central e pergaminhos (`Mapa/Naruto/Mapa 2 - Floresta da Morte`) | cenário do Naruto; trocar nome e descaracterizar | ☐ |
+| Vila de Konoha (`Mapa/Naruto/Mapa 2 - Vila de Konoha`): nome, torre vermelha, paredão com rostos, três troncos | cenário do Naruto; trocar nome e dar visual próprio (sugestão: "Founders' Village") | ☐ |
 | Outros 4 mapas de `Mapa/Naruto`: estátuas do Vale do Fim, estátua e mantos de nuvem vermelha da Akatsuki, vila da areia, ponte das Ondas | cenários do Naruto; trocar nome e descaracterizar | ☐ |
 | 5 mapas de `Mapa/Dragon Ball`: nave em disco, sete esferas laranja com estrelas, cápsulas, casa do Buu, nave com "M", palácio, estátua do lendário | cenários do Dragon Ball; trocar nome e descaracterizar | ☐ |
 | 5 mapas de `Mapa/One Piece`: palácio Ryugu, Impel Down, Dressrosa (gaiola, flamingos, brinquedos), Marineford, crânio e dragão azul de Wano | cenários do One Piece; trocar nome e descaracterizar | ☐ |

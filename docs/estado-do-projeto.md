@@ -2016,6 +2016,23 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - **Floresta da Morte:** saiu do place, mas os módulos e moldes ficaram no gerador (a linha dela está em comentário no `MapasSagas`); mapa pronto na versão 181.
 - **Chefe:** `XamaBrejo` (Mirewood Hexer) continua com o mapa `FlorestaDaMorte` em `ChefesSagas`; decidir com o Diego quem é o chefe da vila antes de ligar.
 
+#### Ordem dos mapas e separação em places (conferido em Edit em 2026-12-21)
+Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 2, 3, 4, 5 e Fase Final nessa ordem. Todo mapa tem as mesmas 13 peças-base
+(Spawn, Mercador, Altar, Portal, Baus, 4 paredes, Chao, Decoracao, modelos do altar e do mercador) e o atributo `Id`.
+
+| Place futuro | Pasta | Faixa de X dos centros |
+|---|---|---|
+| Fase 1 (ninja) | `Naruto` | -4000 a -20000 |
+| Fase 2 (guerreiros de ki) | `Dragon Ball` | -24000 a -40000 |
+| Fase 3 (piratas) | `One Piece` | -44000 a -60000 |
+| Backlog | `Zonas` (12 antigos) | o código atual ainda lê daqui |
+
+- **O terreno não está dentro das pastas.** Separar = duplicar o place inteiro e, em cada cópia, apagar as pastas e o terreno das outras
+  sagas pela faixa de X. Copiar só a pasta deixa o mapa sem chão.
+- Não apagar `Zonas` nem o terreno dela antes de ligar os mapas novos ao código. Os moldes só servem para refazer mapa.
+- **Dressrosa:** de 373 para 169 casas (pedido do Diego), 2152 peças. Regra no `GeradorZonas/RalearCasas`, chamada pelo `AcaDressrosa`.
+- **Identidade:** os cenários ainda lembram lugares de anime; trocar por nomes, formas e cores nossos (ver `docs/antes-do-lancamento.md`).
+
 ### Chefes dos 15 mapas novos (2026-12-20)
 
 - Base: planilha `Bosses_AnimeBonk.xlsx` do Diego (vida por fase, velocidade, dano, tempo e área de aviso). **Personagens originais
