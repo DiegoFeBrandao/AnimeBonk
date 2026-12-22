@@ -1927,7 +1927,7 @@ sem uso.
 - **Backlog:** os 12 mapas atuais. Continuam em `Workspace/Mapa/Zonas` porque o código lê dali; sair só quando houver mapa novo jogável.
 - Decidido: mapas primeiro, chefes depois; não apagar mapas em runtime; separar em places fica pra depois.
 
-#### Floresta da Morte (TROCADA pela Vila de Konoha em 2026-12-21; 2026-12-20; montada em Edit, NÃO ligada ao jogo nem testada em Play)
+#### Floresta da Morte (TROCADA pela Vila dos Fundadores em 2026-12-21; 2026-12-20; montada em Edit, NÃO ligada ao jogo nem testada em Play)
 - `Workspace/Mapa/Naruto/Mapa 2 - Floresta da Morte`, centro em X -4000 (mapas novos vão pro X negativo), 1272×1272, ≈ 3,6 mil instâncias, 49 baús.
 - Pedido do Diego: mapas **fiéis ao anime**; pesquisar a referência antes de montar cada um. A wiki do Naruto bloqueia leitura automática; usar busca.
 - Da referência: cerca de metal com 44 portões numerados (11 por lado), rio, torre no centro exato, mata fechada, bichos gigantes.
@@ -2006,14 +2006,16 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - **Não testado:** celular, combate/hordas e chefe nesses mapas. Depois do teste de caminhada só mudaram cores e o material do terreno sob os pisos.
 - Volta atrás: versão 170 do place Partida é a de antes deste acabamento.
 
-#### Vila de Konoha (2026-12-21; troca pedida pelo Diego no lugar da Floresta da Morte)
-- `Workspace/Mapa/Naruto/Mapa 2 - Vila de Konoha`, mesmo lugar (X -4000, 1272×1272), 49 baús, 3019 peças (1452 com sombra), 131 casas (eram ~320; o Diego achou cheio). **Não ligada ao jogo nem testada em Play.**
-- Portão ao sul, avenida reta até a arena do chefe e a torre vermelha, paredão com 4 fundadores **originais nossos** (sábio de chifres, rainha de penacho, ferreiro de bigode, patrulheira de capuz de raposa; não usar os Hokages), rio com 5 pontes, muralha arredondada,
-  lámen, academia com balanço, campo de treino com três troncos, casa de banho e santuário. "Konoha" é nome temporário de dev (trocar antes do público).
+#### Vila dos Fundadores / Founders' Village (2026-12-21; no lugar da Floresta da Morte)
+- `Workspace/Mapa/Naruto/Mapa 2 - Vila dos Fundadores` (X -4000, 1272×1272), 49 baús, 131 casas, 3157 peças (1539 com sombra).
+  **Não ligada ao jogo nem testada em Play.** Substitui a "Vila de Konoha"; **desenho nosso**, aprovado pelo Diego: não voltar ao visual do anime.
+- Tema: povoado de sineiros e astrônomos, em azul, índigo e bronze. Portão circular, avenida, torre-observatório com sino e anéis de bronze,
+  encosta em três terraços com duas cachoeiras, quatro fundadores originais em pedestais atrás da arena, rosa dos ventos no chão da arena,
+  treino com quatro gongos, academia com relógio de sol, casa de banho, santuário e rio com 5 pontes.
 - Pontos: Spawn (0, 520), Mercador (150, 250), Altar (0, -230), Portal (0, -155), locais ao centro.
-- Refazer: `FazerMapa` com `VilaKonoha` (`CfgVilaKonoha`, `DecVilaKonoha`, `AcaVilaKonoha`; moldes em `MoldesCenario/VilaKonoha`). Terreno usa o slot 45 (areia bege).
-- Conferido em Edit: Mercador, Portal, Altar e os 49 baús alcançáveis; muralha sem vão (barreiras invisíveis no portão e nas pontas do paredão).
-- **Floresta da Morte:** saiu do place, mas os módulos e moldes ficaram no gerador (a linha dela está em comentário no `MapasSagas`); mapa pronto na versão 181.
+- Refazer: `FazerMapa` com `VilaFundadores` (`Cfg`/`Dec`/`AcaVilaFundadores`; moldes em `MoldesCenario/VilaFundadores`). Terreno usa o slot 45.
+- Conferido em Edit: Mercador, Portal, Altar e 49 baús alcançáveis; nenhuma saída pela muralha nem subida nos terraços.
+- **Floresta da Morte:** módulos e moldes ficaram no gerador (linha em comentário no `MapasSagas`); mapa pronto na versão 181.
 - **Chefe:** `XamaBrejo` (Mirewood Hexer) continua com o mapa `FlorestaDaMorte` em `ChefesSagas`; decidir com o Diego quem é o chefe da vila antes de ligar.
 
 #### Ordem dos mapas e separação em places (conferido em Edit em 2026-12-21)
