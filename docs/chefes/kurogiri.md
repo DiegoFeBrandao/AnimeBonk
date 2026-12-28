@@ -139,3 +139,31 @@ ANIMAÇÕES
 OSSOS
 Root, Body (filho do Root), Torso, Head, Hair_01 a Hair_03, Arm_L, Arm_R, Leg_L, Leg_R, Sword, Demon_Body, Demon_Head, Demon_Jaw, Demon_Arm_L, Demon_Arm_R, Demon_Claw_L, Demon_Claw_R e Bells.
 ```
+
+## O que veio do Claude Design (2026-12-28, relato colado pelo Diego; arquivos ainda não recebidos)
+- Impactos e regras de luta como no texto. Máscara nos ossos `Mask_01` e `Mask_02`; cabelo em `Hair_01` e `Hair_02`.
+- O Walk não começa na pose do Idle: usar transição suave entre os dois no jogo.
+- O demônio sobe do chão atrás do homem no `Emerge`, afunda até a metade no `Exposed` e inteiro no `Death`.
+- O `Body` avança 1,6 m (fase 1) e 2,2 m (fase 2) no `Charge` e volta: descontar ao mover o chefe. Sobe 1,9 m no salto do `Combo`.
+- **A fase 2 saiu do prompt antigo** (tem `Charge`, não tem as skills novas): pedir com o complemento abaixo.
+
+## Complemento da fase 2 (colar na mesma conversa)
+
+```
+Ficou ótimo, pode manter tudo que você ajustou. Só a fase 2 precisa mudar: quero que a transformação traga golpes novos.
+Mantenha modelo, Idle, Walk, Hit, Combo, Delayed, Exposed, Death e Emerge do Kurogiri_Fase2 como estão.
+
+1. Renomeie GiantSlash para TideSlash (mesma animação).
+2. Remova da fase 2 os clipes HiddenMist, Charge e WaterDragon. Eles continuam só na fase 1.
+3. Acrescente três sinos grandes de bronze pendurados no pescoço do demônio, com um osso próprio chamado Bells, filho do pescoço ou
+   da cabeça dele. Eles balançam de leve no Idle e no Walk.
+4. Crie quatro clipes novos, com as mesmas regras de luta (pose armada legível, golpe rápido, recuperação de 0,4 s ou mais):
+- AbyssClaws (2,0 s, impacto em 1,2 s): o demônio enfia os dois braços no chão e os puxa para cima com força.
+- BellEcho (3,0 s, impactos em 1,2 s, 1,8 s e 2,4 s): o demônio balança o pescoço e bate os sinos três vezes, uma para cada lado e
+  a última para a frente.
+- Whirlpool (2,4 s, impacto em 1,5 s): o homem gira o corpo inteiro com a espada esticada, duas voltas, e para cravando no chão.
+- OniTide (5,0 s, impactos em 2,5 s e 4,2 s), ATAQUE DE ASSINATURA: o demônio sobe o mais alto que dá e puxa o ar com os braços
+  abertos (0 a 2,0 s), segura, empurra tudo para a frente em 2,5 s, e puxa de volta em 4,2 s.
+
+Atualize o manifest.json e as fichas de efeitos da fase 2 com esses clipes.
+```
