@@ -20,6 +20,13 @@ Vida 1200 / 2000 (o jogo multiplica por `Config.ChefeHpMult`), velocidade 4. Tod
 | Emboscada subterrânea | `Ambush` | 3 círculos (1,5 s / 25) | 5 círculos + poça de veneno (1,2 s / 35) |
 | Leque de serpentes | `SerpentFan` | 3 serpentes de energia (1,0 s / 15) | 5, perseguindo mais (1,0 s / 20) |
 | Constrição | `Constrict` | círculo em volta, prende 2 s (2,0 s / 10) | prende com dano contínuo (1,5 s / 8) |
+| **A Quinta Badalada** (assinatura) | `FifthBell` | 5 círculos: 4 marcados um a um + 1 no jogador; todos estouram juntos (2,5 s / 35) | 5 anéis em volta do chefe, com vãos seguros entre eles (2,3 s / 45) |
+
+### Ataque de assinatura: A Quinta Badalada
+Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
+- **Ideia:** Ele é o quinto fundador, o que a vila apagou. Quatro badaladas são dos outros; a quinta é a dele. Do chão sobem serpentes brancas de energia.
+- **Efeitos (Roblox):** Cada toque solta uma onda índigo mais grave que a anterior. No quinto, silêncio de um instante e serpentes brancas sobem de todas as áreas.
+- **Uso (proposta):** mais raro que os outros; a cada 3 ataques normais, com o nome do golpe na tela.
 
 ## Transformação (≈ 6 s; começa quando a vida da fase 1 acaba)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
@@ -75,6 +82,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
   cajado erguido em 1,5 s; volta à pose do Idle.
 - SerpentFan (1,6 s, impacto em 1,0 s): puxa o cajado para trás e varre da direita para a esquerda, soltando em 1,0 s.
 - Constrict (2,6 s, impacto em 2,0 s): crava o cajado, abre os braços devagar e fecha as mãos com força em 2,0 s, como se apertasse algo.
+- FifthBell (3,2 s, impacto em 2,5 s), ATAQUE DE ASSINATURA: bate o cajado no chão quatro vezes, no ritmo (0,4, 0,8, 1,2 e 1,6 s), cada batida mais forte, com o sino balançando; ergue o cajado bem alto com as duas mãos, segura, e dá a quinta batida com o corpo inteiro em 2,5 s.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva um golpe, crava o cajado no chão e cai sobre um joelho.
   0,8 a 1,6 s: leva as mãos ao rosto, o corpo treme cada vez mais, e a meia máscara se solta e cai no chão.
@@ -123,6 +131,7 @@ ANIMAÇÕES
 - Ambush (2,0 s, impacto em 1,2 s): mergulha de cabeça no chão até sumir (0 a 0,5 s); irrompe na vertical em 1,2 s; volta ao Idle.
 - SerpentFan (1,6 s, impacto em 1,0 s): recua a cabeça, abre a boca e lança para a frente em 1,0 s, varrendo de um lado a outro.
 - Constrict (2,1 s, impacto em 1,5 s): o corpo se abre num círculo largo e aperta de uma vez em 1,5 s.
+- FifthBell (3,0 s, impacto em 2,3 s), ATAQUE DE ASSINATURA: ergue o pescoço e joga a cabeça de um lado a outro quatro vezes, tocando o sino (0,4, 0,8, 1,2 e 1,6 s); sobe ao máximo, com a coroa aberta, e desce batendo o sino no chão em 2,3 s.
 - Death (2,5 s, não é loop): ergue a cabeça, se contorce, a coroa fecha e o corpo desaba; termina caída no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,5 s: totalmente escondida debaixo do chão.

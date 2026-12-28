@@ -15,6 +15,13 @@ Vida 1600 / 2600, velocidade 4. Todo ataque tem aviso no chão e só acerta com 
 | Puxão magnético | `MagnetPull` | círculo grande que puxa ao centro (1,5 s / 10) | puxa mais e pode prender (1,5 s / 15) |
 | Empurrão magnético | `MagnetPush` | anel que empurra (1,5 s / 15) | dois anéis; o jogo repete o clipe (1,2 s / 20) |
 | Mísseis de sucata | `ScrapMissile` | 2 linhas (1,0 s / 20) | 4 linhas (1,0 s / 25) |
+| **Grande Finale** (assinatura) | `GrandFinale` | 5 faixas paralelas, como uma pauta musical: caem 3, depois as 2 do meio (2,4 s e 3,2 s / 30) | as faixas vêm em duas direções, primeiro de um lado e depois do outro; seguro nos vãos (2,2 s e 3,0 s / 40) |
+
+### Ataque de assinatura: Grande Finale
+Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
+- **Ideia:** A arena vira uma partitura, e a sucata despenca no ritmo da música. O jogador precisa dançar: trocar de faixa entre um acorde e o outro.
+- **Efeitos (Roblox):** As linhas da pauta acendem em amarelo no chão. Vigas e engrenagens caem no tempo do acorde, e cada queda é uma nota.
+- **Uso (proposta):** mais raro que os outros; a cada 3 ataques normais, com o nome do golpe na tela.
 
 ## Transformação (6 s; começa quando a vida da fase 1 acaba)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
@@ -60,6 +67,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - MagnetPull (2,1 s, impacto em 1,5 s): estende os braços e puxa tudo contra o peito em 1,5 s.
 - MagnetPush (2,1 s, impacto em 1,5 s): fecha os braços no peito e abre com violência em 1,5 s.
 - ScrapMissile (1,6 s, impacto em 1,0 s): ergue a batuta e aponta para a frente em 1,0 s, lançando a sucata.
+- GrandFinale (4,0 s, impactos em 2,4 s e 3,2 s), ATAQUE DE ASSINATURA: bate a batuta duas vezes no ar pedindo silêncio (0,3 e 0,6 s); rege em gestos cada vez maiores (0,6 a 2,0 s); corta para baixo com o braço direito em 2,4 s e com o esquerdo em 3,2 s; termina com um giro de mão fechando o punho.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva um golpe, a batuta voa da mão e se parte; ele cai sobre um joelho, em trancos.
   0,8 a 1,6 s: ergue a cabeça devagar, levanta e ajeita o fraque, com calma assustadora.
@@ -105,6 +113,7 @@ ANIMAÇÕES
 - MagnetPull (2,1 s, impacto em 1,5 s): estica o braço de ímã para a frente e puxa para o peito.
 - MagnetPush (1,9 s, impacto em 1,2 s): ergue os dois braços e bate no chão.
 - ScrapMissile (1,6 s, impacto em 1,0 s): inclina o tronco e dispara dos tubos das costas.
+- GrandFinale (3,8 s, impactos em 2,2 s e 3,0 s), ATAQUE DE ASSINATURA: o maestro no peito rege com fúria e o colosso copia os gestos com atraso; ergue os dois braços, crava o ímã no chão em 2,2 s e o punho em 3,0 s; termina de braços abertos.
 - Death (2,5 s, não é loop): se ergue, se contorce e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,5 s: todas as peças escondidas debaixo do chão.

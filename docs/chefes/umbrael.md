@@ -15,6 +15,14 @@ Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de 
 | Lança de eclipse | `EclipseLance` | linha reta (1,0 s / 40) | três em leque, perseguindo (1,0 s / 40) |
 | Terremoto | `Earthquake` | anéis em volta (2,0 s / 30) | anel + rachaduras com dano (2,0 s / 30) |
 | Passo das sombras | `ShadowStep` | círculo no destino + 3 marcas (1,5 s / 25) | destino + clone (1,0 s / 25) |
+| **Último Eclipse** (assinatura) | `LastEclipse` | a arena inteira, menos 3 círculos de sombra seguros (3,0 s / 55) | dois clarões seguidos; em cada um, 1 só sombra segura, em lugar diferente (2,5 s e 5,0 s / 65) |
+
+### Ataque de assinatura: Último Eclipse
+Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
+- **Ideia:** Ele apaga o sol e acende o eclipse. Quem fica na luz queima; o único abrigo é a sombra, que até ali era a arma dele.
+- **Efeitos (Roblox):** O céu escurece e a borda do eclipse acende. O chão se preenche de vermelho, menos nas sombras violeta, que ficam bem visíveis. No impacto, clarão dourado.
+- **A programar:** aviso novo de "arena inteira menos as áreas seguras"; hoje só há círculo, anel, setor, linha e grade.
+- **Uso (proposta):** mais raro que os outros; a cada 3 ataques normais, com o nome do golpe na tela.
 
 ## Transformação (6 s; começa quando a vida da fase 1 acaba)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
@@ -60,6 +68,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - EclipseLance (1,6 s, impacto em 1,0 s): gira a lança, recua o braço e estoca em 1,0 s.
 - Earthquake (2,7 s, impacto em 2,0 s): ergue a lança com as duas mãos, segura no alto e crava no chão em 2,0 s.
 - ShadowStep (2,2 s, impacto em 1,5 s): afunda na própria sombra (0 a 0,5 s), fica oculto e sai de baixo cortando em 1,5 s.
+- LastEclipse (3,8 s, impacto em 3,0 s), ATAQUE DE ASSINATURA: crava a lança no chão ao lado (0,5 s); sobe devagar no ar, a capa se abrindo em quatro pontas e o anel girando cada vez mais rápido (0,5 a 2,2 s); ergue a mão, segura o sol e fecha o punho com força em 3,0 s; desce e pega a lança.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva o golpe final e a lança se parte ao meio; ele fica em pé, olhando a metade quebrada.
   0,8 a 1,6 s: solta a lança, ergue o rosto para o céu e levanta a mão, fechando o punho sobre o sol.
@@ -105,6 +114,7 @@ ANIMAÇÕES
 - EclipseLance (1,6 s, impacto em 1,0 s): gira a lança dupla sobre a cabeça e corta para a frente.
 - Earthquake (2,7 s, impacto em 2,0 s): empina, segura no alto e desce os dois cascos no chão em 2,0 s.
 - ShadowStep (1,7 s, impacto em 1,0 s): mergulha na sombra e salta para fora atacando.
+- LastEclipse (5,8 s, impactos em 2,5 s e 5,0 s), ATAQUE DE ASSINATURA: empina com o sol negro subindo acima da cabeça (0 a 1,5 s); cruza a lança dupla na frente dele e a abre com força em 2,5 s; gira a lança por trás do corpo, empina mais alto e repete o golpe em 5,0 s.
 - Death (2,5 s, não é loop): se ergue, se contorce e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,6 s: totalmente escondido dentro da sombra.

@@ -1,7 +1,7 @@
 # Dredge, the Fog Diver — chefe da Fase 1
 
 Mapa 2, Terra das Ondas (`TerraDasOndas`). Id do chefe no jogo: `MergulhadorNevoa` (já existe, com modelo provisório de uma forma só).
-**Status (2026-12-28):** prompts escritos. Falta o Diego gerar os 2 modelos no Claude Design e enviar; nada foi feito no Studio.
+**Status (2026-12-28):** o Diego já fez no Claude Design; falta enviar os arquivos. Feito antes do pedido de ataque de assinatura, então não tem esse clipe. Nada foi feito no Studio.
 **Não usar no visual:** rosto enfaixado, espada gigante com furo ou recorte na lâmina, bandana de vila.
 
 ## História

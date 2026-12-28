@@ -15,6 +15,13 @@ Vida 1500 / 2500, velocidade 4. Todo ataque tem aviso no chão e só acerta com 
 | Onda de areia | `SandWave` | faixa na frente (1,5 s / 25) | duas faixas maiores; o jogo repete o clipe (1,2 s / 30) |
 | Armadura de areia | `SandArmor` | escudo que explode em volta (2,0 s / 20) | explosão maior (2,0 s / 35) |
 | Chuva de areia | `SandRain` | 3 círculos no jogador (1,5 s / 12) | 6 círculos pelo mapa (1,2 s / 15) |
+| **Sol de Areia** (assinatura) | `SandSun` | círculo enorme onde o sol cai (2,5 s / 35) | faixa larga atravessando a arena + círculo no fim, onde o sol explode (2,2 s / 45) |
+
+### Ataque de assinatura: Sol de Areia
+Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
+- **Ideia:** A vila pedia chuva, e ele responde com um sol. Na forma 2 ele rola o sol pelo chão, como todo escaravelho faz com a sua bola.
+- **Efeitos (Roblox):** A bola de areia com núcleo dourado é feita no Roblox: cresce entre as mãos (fase 1) ou atrás das patas (fase 2) e deixa rastro de areia quente.
+- **Uso (proposta):** mais raro que os outros; a cada 3 ataques normais, com o nome do golpe na tela.
 
 ## Transformação (6 s; começa quando a vida da fase 1 acaba)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
@@ -60,6 +67,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - SandWave (2,2 s, impacto em 1,5 s): ergue os braços como quem levanta um peso e empurra para a frente em 1,5 s.
 - SandArmor (2,7 s, impacto em 2,0 s): cruza os braços e se encolhe; em 2,0 s abre tudo de uma vez.
 - SandRain (2,1 s, impacto em 1,5 s): aponta as duas mãos para o céu e puxa para baixo em 1,5 s.
+- SandSun (3,3 s, impacto em 2,5 s), ATAQUE DE ASSINATURA: junta as mãos na frente do peito e vai afastando, como se uma bola crescesse entre elas (0 a 1,0 s); ergue a bola acima da cabeça com esforço, joelhos dobrando com o peso (1,0 a 1,9 s); arremessa para a frente e a bola cai em 2,5 s. Deixe espaço de 2 m de largura para a bola, mas NÃO a modele.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva um golpe e o braço esquerdo se solta e cai no chão; ele olha para o ombro vazio.
   0,8 a 1,6 s: a máscara racha ao meio e as duas metades se abrem; o corpo treme em trancos.
@@ -105,6 +113,7 @@ ANIMAÇÕES
 - SandWave (1,9 s, impacto em 1,2 s): enfia o chifre no chão e levanta a areia para a frente.
 - SandArmor (2,7 s, impacto em 2,0 s): recolhe as pernas e fecha o casco; em 2,0 s abre o casco de uma vez.
 - SandRain (1,9 s, impacto em 1,2 s): fica de pé nas patas de trás, abre o casco e bate as asas.
+- SandSun (3,0 s, impacto em 2,2 s), ATAQUE DE ASSINATURA: vira de costas, apoia as patas da frente no chão e gira as de trás no ar, como se moldasse uma bola (0 a 1,4 s); recua o corpo e chuta com as duas patas de trás em 2,2 s; vira de frente de novo. Deixe espaço de 3 m de largura para a bola, mas NÃO a modele.
 - Death (2,5 s, não é loop): se ergue, se contorce e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,6 s: totalmente escondido debaixo da areia.
