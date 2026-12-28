@@ -2110,3 +2110,14 @@ Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 1, 2, 3, 4 e Fase Final nes
   (até 3 s; depois mostra a padrão).
 - **Salvo no perfil:** `config.paisagem` (opcional, sem mudar a versão do schema), em `Types` e `Logica/Perfil` dos 2
   places. **Publicar os dois juntos:** uma Partida antiga descarta a escolha ao salvar o perfil.
+
+### Rolar / Dodge (2026-12-28; Partida, revisado por leitura, NÃO testado em Play)
+- Q, ButtonB e botão de toque ao lado do pulo. Input Action System: `ReplicatedStorage/Inputs/ContextoPartida/Rolar` (trocar a tecla na
+  binding; o rótulo da HUD acompanha). Direção de combate dos chefes em `docs/chefes/combate.md`.
+- `RolarSystem` (servidor valida e dá a janela sem dano) e `RolarController` (move o herói e desenha a recarga). Giro e rastro no
+  `HeroiSpriteController`. Valores em `Config.Rolar*` (iguais no Menu): 0,6 s, 0,35 s sem dano, recarga 1 s, distância 1,15 × andar.
+- Golpe avisado (chefe, explosão) passa por `HeroiSystem.golpeAvisado`: espera o ping do jogador (teto `RolarFolgaRede`) para o rolar
+  valer, e anula dano e efeitos juntos. Golpe novo com aviso deve usar essa função, não `aplicarDano` direto.
+- Qa `rolar` e Admin > Hero > Reset Dodge zeram a recarga.
+- **Problema de equilíbrio:** o herói anda 45 a 56 studs/s e sai da maioria dos golpes de chefe (raio 5 a 22, aviso 0,8 a 1,5 s) só andando.
+  O rolar só vai importar quando os golpes forem ajustados. Decidir com o Diego.

@@ -21,6 +21,9 @@ Decidir:
 - [ ] Depois: ligar a Fase 1 ao jogo e só então separar um place por fase
 
 ## Partida (PC)
+- [ ] Rolar (Q): andando, parado, contra parede, em rampa, pulando e em cima da mola
+- [ ] Rolar na hora do impacto de um chefe (Admin > Spawn > New Boss): sem dano, sem prender, sem empurrar
+- [ ] Digitar "q" no chat não rola; recarga aparece na HUD; B no controle e botão no celular
 - [ ] Velocidade do herói (2x) e quantidade de baús; o preço dos baús pesa?
 - [ ] Minimapa: tamanho, imagem, seta do herói, ícones só depois de descobertos
 - [ ] Jaula das bestas: card com a tecla E aparece inteiro
