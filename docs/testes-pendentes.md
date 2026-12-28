@@ -16,7 +16,7 @@ Em Play (só os 12 mapas antigos estão ligados ao jogo):
 - [ ] Se algo piscar: print + nome do mapa (suspeito: modelos 3D encostados, que a busca não pega)
 
 Decidir:
-- [ ] Qual chefe fica na Vila dos Fundadores (o Mirewood Hexer era do pântano)
+- [ ] Gerar no Claude Design os 2 modelos do Shirozu, chefe da Vila dos Fundadores (prompts em `docs/chefes/shirozu.md`)
 - [ ] Dar identidade própria a Dressrosa e aos outros mapas das sagas
 - [ ] Depois: ligar a Fase 1 ao jogo e só então separar um place por fase
 

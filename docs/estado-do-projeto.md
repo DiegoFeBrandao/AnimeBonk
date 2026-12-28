@@ -2016,7 +2016,7 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - Refazer: `FazerMapa` com `VilaFundadores` (`Cfg`/`Dec`/`AcaVilaFundadores`; moldes em `MoldesCenario/VilaFundadores`). Terreno usa o slot 45.
 - Conferido em Edit: Mercador, Portal, Altar e 49 baús alcançáveis; nenhuma saída pela muralha nem subida nos terraços.
 - **Floresta da Morte:** módulos e moldes ficaram no gerador (linha em comentário no `MapasSagas`); mapa pronto na versão 181.
-- **Chefe:** `XamaBrejo` (Mirewood Hexer) continua com o mapa `FlorestaDaMorte` em `ChefesSagas`; decidir com o Diego quem é o chefe da vila antes de ligar.
+- **Chefe:** `XamaBrejo` (Mirewood Hexer) fica guardado para outro mapa. O chefe da vila é o **Shirozu, the Pale Founder** (aprovado em 2026-12-28; fase 2 vira uma serpente branca gigante): ficha, transformação e prompts em `docs/chefes/shirozu.md`. Aguardando os modelos do Diego.
 
 #### Ordem dos mapas e separação em places (conferido em Edit em 2026-12-21)
 Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 1, 2, 3, 4 e Fase Final nessa ordem. Todo mapa tem as mesmas 13 peças-base
