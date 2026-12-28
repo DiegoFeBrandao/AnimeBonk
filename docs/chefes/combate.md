@@ -12,3 +12,5 @@ Ele aprovou atualizar os prompts e criar o botão de rolar. **Os números são p
 - **Contra build forte:** o chefe não pode morrer antes de lutar; a esquiva por sorte (itens) não deveria valer contra os golpes dele.
 - **1º a testar:** o Dredge saiu da lista; usar o primeiro chefe novo que o Diego enviar.
 - **Ordem:** prompts, rolar, um chefe como teste da dificuldade, depois os outros.
+- **Fase 2 muda as skills (pedido do Diego, 2026-12-28):** só 1 golpe da fase 1 volta, evoluído; 3 golpes e a assinatura são novos.
+- **Avisos novos a programar:** "arena inteira menos a área segura" (Olho da Tempestade) e xadrez (Peso do Céu). O resto sai de círculo, anel, setor e linha.

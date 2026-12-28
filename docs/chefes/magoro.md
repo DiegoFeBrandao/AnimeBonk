@@ -1,35 +1,41 @@
-# Magoro, Lord of the Endless War — chefe da Fase 1 (referência: Madara Uchiha)
+# Magoro, Lord of the Endless War — chefe da Fase 1
 
-Fase Final, Vale do Fim (`ValeDoFim`). **Status (2026-12-28):** 2ª versão dos prompts; aguardando os modelos do Diego. Nada feito no Studio.
-Pedido do Diego: o mais perto possível da referência da planilha; se vier advertência do Roblox, ele troca.
-**O que muda em relação à referência:** nome; sem o símbolo do clã; olhos vermelhos com três luas crescentes no lugar do desenho original; leque com uma lua no lugar das vírgulas.
+Fase Final, Vale do Fim (`ValeDoFim`). **Status (2026-12-28):** 3ª versão, com visual próprio; aguardando os modelos do Diego. Nada feito no Studio. 
+Ideia de partida: lenda da guerra entre clãs que vira um deus (linha do Madara). Visual original do jogo: não voltar ao desenho do personagem da referência (o Claude Design recusa).
 
-## Números e ataques (planilha `Bosses_AnimeBonk.xlsx`)
-Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de todos. Todo ataque tem aviso no chão. Entre parênteses: aviso / dano. Regras de luta em `combate.md`.
+## Golpes
+Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de todos. Os 3 primeiros da fase 1 vêm da planilha; **os outros são proposta minha, ajustar no teste.** Entre parênteses: aviso / dano.
+Pedido do Diego: a transformação muda as skills; só uma é reaproveitada, evoluída. Regras de luta em `combate.md`.
 
-| Ataque | Clipe | Fase 1 | Fase 2 |
-|---|---|---|---|
-| Lança de energia | `EnergyLance` | linha reta (1,0 s / 40) | três em leque, perseguindo (1,0 s / 40) |
-| Terremoto | `Earthquake` | anéis em volta (2,0 s / 30) | anel + rachaduras com dano (2,0 s / 30) |
-| Teleporte | `Flicker` | círculo no destino + 3 marcas (1,5 s / 25) | destino + clone (1,0 s / 25) |
-| **Meteoros Gêmeos** (assinatura, números meus) | `TwinMeteors` | círculo gigante, e um segundo círculo no mesmo lugar logo depois (3,0 s e 4,2 s / 55) | três meteoros em sequência em lugares diferentes, deixando fogo (2,5, 3,7 e 4,9 s / 65) |
-| Combo | `Combo` | 3 golpes, o último atrasado (0,8, 1,4 e 2,3 s) | 4 golpes, o último atrasado (0,8, 1,3, 1,8 e 2,8 s) |
-| Golpe atrasado | `Delayed` | arma, congela e acerta em 1,8 s | arma, congela e acerta em 2,0 s |
-| Exposto (brecha) | `Exposed` | 2,0 s sem agir | 2,0 s sem agir |
+| Fase 1 | Clipe | Área |
+|---|---|---|
+| Lança de energia | `WarLance` | linha reta (1,0 s / 40) |
+| Terremoto | `Earthquake` | anéis em volta (2,0 s / 30) |
+| Teleporte | `Flicker` | círculo no destino + 3 marcas (1,5 s / 25) |
+| **Seis Estandartes** (assinatura) | `SixBanners` | 6 bandeiras caem em círculos, e depois linhas de fogo ligam uma à outra (2,0 s e 3,4 s / 50) |
 
-**Meteoros Gêmeos:** Ele puxa um meteoro do céu. Quando o jogador acha que escapou, vem o segundo.
+| Fase 2 | Clipe | Área |
+|---|---|---|
+| Tremor Divino | `GodQuake` | evolução do terremoto: anel + rachaduras de fogo que ficam no chão (2,0 s / 35) |
+| Gancho de Corrente | `ChainHook` | NOVO: linha longa que puxa o jogador; logo depois vem o machado na frente (1,0 s e 2,0 s / 20 e 45) |
+| Martelo do Trovão | `ThunderHammer` | NOVO: salta e cai no jogador, com anel depois do impacto (1,6 s e 2,1 s / 45) |
+| Roda de Lâminas | `BladeWheel` | NOVO: 4 setores giram como hélice; seguir o vão entre eles (1,2, 1,8, 2,4 e 3,0 s / 30) |
+| **A Última Guerra** (assinatura) | `LastWar` | chuva de lanças em faixas, 4 ondas; a faixa segura muda de lugar a cada onda (2,5, 3,5, 4,5 e 5,5 s / 60) |
+
+Nas duas fases, com movimentos diferentes: `Combo` (3 golpes na fase 1; 4 na fase 2; o último atrasado), `Delayed` (arma, congela, acerta) e
+`Exposed` (2 s de brecha).
 
 ## Transformação (6 s; começa quando a vida da fase 1 acaba; chefe invulnerável)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
 |---|---|---|---|
-| 0,0–0,8 s | `Transform` | A placa do peito se parte e cai; ele olha a armadura quebrada e começa a rir. | Som de metal quebrando. |
-| 0,8–1,6 s | `Transform` | Abre os braços e ri alto, cabeça para trás; a foice e o leque caem no chão. | O céu fica vermelho e a lua aparece enorme. |
-| 1,6–2,3 s | `Transform` | O corpo se arqueia no ar, puxado pelo peito; as placas da armadura se soltam uma a uma e o cabelo se levanta todo. | Dez fios grossos de energia escura giram e o envolvem. |
-| 2,3–3,0 s | `Transform` | Se fecha em posição fetal e afunda no chão até sumir. | Um casulo negro fecha e esconde a troca; escuridão quase total. |
-| 3,0–3,6 s | `Emerge` | Totalmente escondido debaixo do chão. | Só a lua ilumina o vale. |
-| 3,6–4,2 s | `Emerge` | As dez caudas saem do chão em círculo, uma atrás da outra, como pilares. | Terra e pedras sobem a cada cauda. |
-| 4,2–4,9 s | `Emerge` | As caudas se abrem como uma flor e ele sobe do centro, encolhido. | Energia negra escorre para o chão. |
-| 4,9–5,6 s | `Emerge` | Se abre no ar, ergue a cabeça e o terceiro olho se abre; as esferas entram em círculo e o cajado chega na mão. | Clarão branco em anel, a lua fica vermelha; câmera treme. |
+| 0,0–0,8 s | `Transform` | Leva o golpe final e a alabarda se parte; ele olha os pedaços e começa a gargalhar. | Som de metal quebrando. |
+| 0,8–1,6 s | `Transform` | Finca as duas metades no chão, abre os braços, e as bandeiras pegam fogo dourado uma por uma. | Fogo dourado sobe das bandeiras. |
+| 1,6–2,3 s | `Transform` | A armadura se solta em placas, a tatuagem de tigre brilha, e ele sobe no ar de peito aberto. | O céu fica cor de brasa; tambores de guerra tocam. |
+| 2,3–3,0 s | `Transform` | Cruza os braços, fecha os olhos e desce reto pelo chão, em chamas, até sumir. | Uma coluna de fogo esconde a troca; os tambores param. |
+| 3,0–3,6 s | `Emerge` | Totalmente escondido debaixo do chão. | Silêncio e brasas no ar. |
+| 3,6–4,4 s | `Emerge` | As seis mãos saem uma a uma em volta, no ritmo de tambores, e se apoiam no chão. | Uma batida de tambor por mão. |
+| 4,4–5,0 s | `Emerge` | Empurra e ergue o corpo inteiro para fora de uma vez. | Pedras e fogo voam. |
+| 5,0–5,6 s | `Emerge` | As armas aparecem em cada mão, a roda de fogo acende atrás e ele gargalha para o céu. | Roda de fogo explode em anel dourado; câmera treme. |
 | 5,6–6,0 s | `Emerge` | Assenta exatamente na primeira pose do Idle. | A vida da fase 2 enche. |
 
 ---
@@ -37,29 +43,21 @@ Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de 
 ## Prompt 1 — fase 1 (conversa nova no Claude Design, com o Forgetful_Monk anexado)
 
 ```
-Crie um personagem 3D para o meu jogo de Roblox, um chefe inspirado no gênero de anime ninja: "Magoro, Lord of the Endless War". Nome do arquivo: Magoro_Fase1.
+Crie um personagem 3D original para o meu jogo de Roblox, um chefe com tema de anime ninja: "Magoro, Lord of the Endless War". Nome do arquivo: Magoro_Fase1.
 
 ESTILO
 - Blocky, estilo avatar R6 do Roblox, igual ao Forgetful_Monk anexado: cabeça, tronco, 2 braços e 2 pernas em blocos
   retangulares, cores chapadas em textura-paleta, detalhes como peças de geometria (não pintados).
-- É um NINJA HUMANO de anime shonen: não transforme em robô, animal, estátua nem cavaleiro. Cabelo, roupa e arma são o mais
-  importante; siga o VISUAL à risca.
-- Jogo para todas as idades: sem sangue, sem ferimentos e sem violência gráfica. Os golpes são de fantasia, com poses exageradas.
+- Jogo para todas as idades: sem sangue e sem violência gráfica. Golpes de fantasia, com poses exageradas.
 
 QUEM É
-Lenda da guerra entre clãs, o ninja mais forte que o vale já viu. Orgulhoso, luta sorrindo e só se anima com adversário à altura.
+General ninja que venceu seis clãs e guarda a bandeira de cada um nas costas. A guerra acabou há décadas; ele se recusa a parar.
 
 VISUAL
-- Homem alto e imponente, cerca de 3,2 m de altura, peito aberto, sorriso de desprezo. Pele clara (#E3C9B0).
-- CABELO PRETO muito comprido e espetado (#15151B), até a cintura, em blocos grossos, com uma franja cobrindo o olho direito.
-- Olhos vermelhos (#D11F2A) com três luas crescentes pretas, olheiras marcadas.
-- ARMADURA VERMELHA DE SAMURAI (#9E1F24): placas em camadas no peito, nos ombros e nas coxas, por cima de roupa azul-escura (#1E2238) de manga comprida; luvas pretas e sandálias ninja.
-- LEQUE DE GUERRA gigante nas costas, em forma de cabaça achatada, de madeira clara com borda roxa e uma lua crescente preta; preso por uma corrente. Foice de cabo longo na mão direita.
-
-MARCAS PRÓPRIAS DO PERSONAGEM (mantenha exatamente estas; não use nomes, logos nem símbolos de nenhuma obra)
-- Três luas crescentes nos olhos.
-- Lua crescente no leque, no manto e no cajado.
-- Nenhum símbolo de clã.
+- Veterano enorme, cerca de 3,3 m, uns 60 anos, peito largo. Pele queimada de sol, cabelo grisalho raspado dos lados com coque alto, barba trançada com anéis de ouro, cicatriz atravessando o nariz. Olhos verdes e sorriso de quem gosta de lutar.
+- Armadura de laca preta (#1A1A1F) com ouro envelhecido (#C59A3A) e cordões verde-jade (#2E8B74), um ombro de fora com tatuagem de tigre, pele de tigre branco na cintura.
+- SEIS BANDEIRAS DE GUERRA rasgadas presas nas costas, abertas em leque, cada uma de uma cor e com um desenho geométrico próprio.
+- Alabarda gigante de duas mãos, lâmina larga dourada com dentes e um cordão jade no cabo.
 
 LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
 - Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
@@ -69,24 +67,24 @@ LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora 
 - O corpo inteiro participa do golpe: pés, quadril, tronco e só então o braço. Nada de mexer só o braço.
 
 ANIMAÇÕES (um clipe separado e nomeado para cada)
-- Idle (loop, 3 s): braços cruzados, queixo erguido, cabelo balançando ao vento.
-- Walk (loop, cerca de 1,1 s): caminha com calma e desprezo, foice no ombro.
-- Hit (0,4 s): o rosto vira com o golpe; ele volta sorrindo.
-- EnergyLance (1,6 s, impacto em 1,0 s): gira a foice, recua o braço e lança a energia numa estocada em 1,0 s.
-- Earthquake (2,7 s, impacto em 2,0 s): puxa o leque das costas, ergue com as duas mãos e bate no chão em 2,0 s.
-- Flicker (2,2 s, impacto em 1,5 s): some afundando no chão (0 a 0,4 s), fica oculto, e sai com um chute giratório em 1,5 s.
-- TwinMeteors (5,0 s, impactos em 3,0 s e 4,2 s), ATAQUE DE ASSINATURA: faz um sinal com as duas mãos (0 a 0,8 s); ergue os braços ao céu como quem puxa algo pesado (0,8 a 2,6 s); baixa os braços em 3,0 s; ri, ergue uma mão só e baixa em 4,2 s.
-- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): corte de foice (0,8 s), chute alto (1,4 s), pula girando o leque, segura no ar, e bate no chão (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
-- Delayed (2,4 s, impacto em 1,8 s): encosta a foice no ombro e chama o jogador com a mão, sorrindo; para; o corte sai em 1,8 s.
-- Exposed (2,0 s), a brecha para o jogador bater: cai sobre um joelho, a mão cobrindo o olho direito, a armadura rachada, respirando com raiva. Volta à pose do Idle no fim.
+- Idle (loop, 3 s): alabarda apoiada no chão, bandeiras ao vento, peito cheio.
+- Walk (loop, cerca de 1,1 s): marcha pesada de general, alabarda no ombro.
+- Hit (0,4 s): o tronco recua com o golpe e volta.
+- WarLance (1,6 s, impacto em 1,0 s): gira a alabarda, recua o braço e estoca, lançando a energia em 1,0 s.
+- Earthquake (2,7 s, impacto em 2,0 s): ergue a alabarda com as duas mãos, segura no alto e racha o chão em 2,0 s.
+- Flicker (2,2 s, impacto em 1,5 s): se enrola numa bandeira e afunda (0 a 0,4 s), fica oculto, e sai girando a alabarda em 1,5 s.
+- SixBanners (4,4 s, impactos em 2,0 s e 3,4 s), ATAQUE DE ASSINATURA: arranca as seis bandeiras das costas num gesto só, joga para o alto e baixa o braço em 2,0 s; bate a alabarda no chão em 3,4 s; as bandeiras voltam às costas.
+- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): corte da direita (0,8 s), pancada com o cabo (1,4 s), gira a alabarda acima da cabeça, segura, e desce com tudo (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,4 s, impacto em 1,8 s): apoia a alabarda no ombro e chama o jogador com a mão, rindo; para; o corte sai em 1,8 s.
+- Exposed (2,0 s), a brecha para o jogador bater: se apoia na alabarda, um joelho no chão, rindo sem fôlego. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
-  0,0 a 0,8 s: a placa do peito se parte e cai; ele olha a armadura quebrada e começa a rir.
-  0,8 a 1,6 s: abre os braços e ri alto, cabeça para trás; a foice e o leque caem no chão.
-  1,6 a 2,3 s: o corpo se arqueia no ar, puxado pelo peito; as placas da armadura se soltam uma a uma e o cabelo se levanta todo.
-  2,3 a 3,0 s: se fecha em posição fetal e afunda no chão até sumir.
+  0,0 a 0,8 s: leva o golpe final e a alabarda se parte; ele olha os pedaços e começa a gargalhar.
+  0,8 a 1,6 s: finca as duas metades no chão, abre os braços, e as bandeiras pegam fogo dourado uma por uma.
+  1,6 a 2,3 s: a armadura se solta em placas, a tatuagem de tigre brilha, e ele sobe no ar de peito aberto.
+  2,3 a 3,0 s: cruza os braços, fecha os olhos e desce reto pelo chão, em chamas, até sumir.
 
 OSSOS
-Root, Body (filho do Root), Torso, ChestPlate, Head, Hair_01 a Hair_05, Arm_L, Arm_R, Hand_L, Hand_R, Shoulder_L, Shoulder_R, Leg_L, Leg_R, Scythe, Fan. A placa do peito, as ombreiras, a foice e o leque precisam se soltar.
+Root, Body (filho do Root), Torso, ChestPlate, Head, Beard, Arm_L, Arm_R, Hand_L, Hand_R, Shoulder_L, Leg_L, Leg_R, Pelt, Halberd, HalberdBlade e Banner_01 a Banner_06. As bandeiras, a placa do peito e a lâmina precisam se soltar.
 
 REGRAS TÉCNICAS (se alguma não for possível, me avise qual e por quê, em vez de adaptar em silêncio)
 - GLB com textura embutida: um Magoro_Fase1_Base.glb (malha + esqueleto em repouso) e um Magoro_Fase1_<Animacao>.glb por animação.
@@ -105,40 +103,39 @@ REGRAS TÉCNICAS (se alguma não for possível, me avise qual e por quê, em vez
 ## Prompt 2 — fase 2 (colar na MESMA conversa, depois do prompt 1)
 
 ```
-Agora crie a segunda forma do mesmo chefe: a forma divina: ele absorveu a besta de dez caudas e virou um deus pálido que flutua. Nome do arquivo: Magoro_Fase2.
+Agora crie a segunda forma do mesmo chefe: o deus da guerra: um colosso de seis braços feito de laca preta e fogo dourado, com a arma de cada clã que ele venceu. Nome do arquivo: Magoro_Fase2.
 Siga o mesmo estilo e TODAS as regras técnicas do Magoro_Fase1 (mude só o limite: até 12.000 triângulos).
 
 VISUAL
-- O mesmo homem, agora divino, cerca de 4 m, flutuando a 1 m do chão. Pele branca-acinzentada (#DAD8DC).
-- CABELO BRANCO comprido e espetado (#F1F0EC), dois CHIFRES grandes saindo da testa, e um terceiro olho vermelho aberto no meio da testa.
-- Manto branco comprido e aberto (#EFEBE0) com desenhos pretos em lua crescente e gola alta; peito com marcas pretas em espiral.
-- Um disco de ESFERAS NEGRAS (dez) flutuando atrás das costas, em círculo.
-- Cajado preto comprido com uma lua crescente em cada ponta.
-- DEZ CAUDAS de energia, grossas e em blocos, cinza-escuras (#3A3440) com pontas claras, abertas em leque atrás dele. Largura total de cerca de 7 m.
-- Tem que dar para reconhecer na hora que é o personagem da fase 1.
+- Gigante divino, cerca de 6 m, corpo de laca preta (#1A1A1F) com veias de ouro derretido (#F0B93A). Ainda é o mesmo homem: coque, barba trançada (agora de fogo dourado) e a cicatriz.
+- SEIS BRAÇOS, cada um com uma arma e um pano da cor de uma das bandeiras: martelo, corrente com gancho, espada larga, lança, machado e escudo.
+- Dois rostos de tigre em metal dourado nos ombros. Tatuagem de tigre acesa em jade no peito.
+- Atrás dele, uma roda de fogo com as seis bandeiras como raios. Pele de tigre branco na cintura.
 
 LUTA
-- Valem as mesmas regras de LUTA da fase 1, agora com mais peso e violência.
+- Valem as mesmas regras de LUTA da fase 1, com mais peso e força. Os golpes desta fase são NOVOS: não reaproveite as animações
+  da fase 1.
 
 ANIMAÇÕES
-- Idle (loop, cerca de 3 s): flutua subindo e descendo, caudas ondulando, esferas girando devagar.
-- Walk (loop, cerca de 1,2 s): desliza no ar inclinado para a frente, caudas para trás.
+- Idle (loop, cerca de 3 s): os seis braços se movem como ondas, a roda de fogo girando devagar.
+- Walk (loop, cerca de 1,2 s): passos que fazem o chão tremer, braços armados em guarda.
 - Hit (0,4 s): a cabeça recua e volta.
-- EnergyLance (1,6 s, impacto em 1,0 s): três esferas vão para a frente da mão, e ele aponta.
-- Earthquake (2,7 s, impacto em 2,0 s): ergue as dez caudas e crava todas no chão em 2,0 s.
-- Flicker (1,7 s, impacto em 1,0 s): some afundando e reaparece girando o cajado.
-- TwinMeteors (5,7 s, impactos em 2,5 s, 3,7 s e 4,9 s), ATAQUE DE ASSINATURA: sobe de braços abertos na frente da lua; puxa com a direita (2,5 s), com a esquerda (3,7 s) e com as duas juntas e as caudas (4,9 s).
-- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): corte com uma ponta do cajado (0,8 s), corte com a outra (1,3 s), caudas varrem de lado (1,8 s), sobe com o cajado erguido, segura no ar, e desce em mergulho (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
-- Delayed (2,6 s, impacto em 2,0 s): aponta o cajado para o jogador e as dez caudas se armam como escorpião; tudo congela; atacam em 2,0 s.
-- Exposed (2,0 s), a brecha para o jogador bater: as esferas caem no chão e as caudas murcham; ele desce até tocar o chão com um joelho, uma mão no terceiro olho. Volta à pose do Idle no fim.
+- GodQuake (2,7 s, impacto em 2,0 s): ergue os seis braços juntos e bate todas as armas no chão.
+- ChainHook (2,7 s, impactos em 1,0 s e 2,0 s): lança a corrente com o braço de baixo, puxa com o corpo todo, e desce o machado em 2,0 s.
+- ThunderHammer (3,0 s, impactos em 1,6 s e 2,1 s): agacha, salta alto com o martelo, cai batendo em 1,6 s, e o escudo bate no chão em 2,1 s.
+- BladeWheel (3,8 s, impactos em 1,2 s, 1,8 s, 2,4 s e 3,0 s): abre os seis braços e gira o tronco, um quarto de volta a cada golpe.
+- LastWar (6,5 s, impactos em 2,5 s, 3,5 s, 4,5 s e 5,5 s), ATAQUE DE ASSINATURA: ergue as seis armas ao céu e ruge (0 a 2,0 s); baixa um par de braços a cada onda, e na última baixa todos juntos.
+- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): espada (0,8 s), lança (1,3 s), escudada (1,8 s), ergue martelo e machado juntos, segura, e desce com os dois (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,6 s, impacto em 2,0 s): os seis braços se armam para trás e a roda de fogo para de girar; tudo congela; ataca com todos em 2,0 s.
+- Exposed (2,0 s), a brecha para o jogador bater: a roda de fogo apaga e os braços caem pesados; ele se apoia nas armas, de joelhos; a roda acende no fim. Volta à pose do Idle no fim.
 - Death (2,5 s, não é loop): se ergue, cambaleia e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,6 s: totalmente escondido debaixo do chão.
-  0,6 a 1,2 s: as dez caudas saem do chão em círculo, uma atrás da outra, como pilares.
-  1,2 a 1,9 s: as caudas se abrem como uma flor e ele sobe do centro, encolhido.
-  1,9 a 2,6 s: se abre no ar, ergue a cabeça e o terceiro olho se abre; as esferas entram em círculo e o cajado chega na mão.
+  0,6 a 1,4 s: as seis mãos saem uma a uma em volta, no ritmo de tambores, e se apoiam no chão.
+  1,4 a 2,0 s: empurra e ergue o corpo inteiro para fora de uma vez.
+  2,0 a 2,6 s: as armas aparecem em cada mão, a roda de fogo acende atrás e ele gargalha para o céu.
   2,6 a 3,0 s: assenta exatamente na primeira pose do Idle.
 
 OSSOS
-Root, Body (filho do Root), Torso, Head, ThirdEye, Hair_01 a Hair_04, Arm_L, Arm_R, Hand_L, Hand_R, Leg_L, Leg_R, Robe_01 a Robe_04, Staff, OrbRing, Orb_01 a Orb_10 e Tail_01 a Tail_10 com 2 ossos cada.
+Root, Body (filho do Root), Hips, Torso, Head, Beard, seis braços com 2 ossos cada (Arm_01 a Arm_06), Hammer, Chain_01 a Chain_03, Sword, Spear, Axe, Shield, FireWheel, Leg_L, Leg_R, Foot_L, Foot_R e Pelt.
 ```

@@ -1,65 +1,64 @@
-# Sunaro, Vessel of the Sand — chefe da Fase 1 (referência: Gaara)
+# Sunaro, Vessel of the Sand — chefe da Fase 1
 
-Mapa 3, Vila da Areia (`VilaDaAreia`). **Status (2026-12-28):** 2ª versão dos prompts; aguardando os modelos do Diego. Nada feito no Studio.
-Pedido do Diego: o mais perto possível da referência da planilha; se vier advertência do Roblox, ele troca.
-**O que muda em relação à referência:** nome; marca da testa é uma espiral de areia no lugar do kanji; adulto; na fera, espirais de bronze no lugar das marcas originais.
+Mapa 3, Vila da Areia (`VilaDaAreia`). **Status (2026-12-28):** 3ª versão, com visual próprio; aguardando os modelos do Diego. Nada feito no Studio. 
+Ideia de partida: ninja da areia com uma fera selada (linha do Gaara). Visual original do jogo: não voltar ao desenho do personagem da referência (o Claude Design recusa).
 
-## Números e ataques (planilha `Bosses_AnimeBonk.xlsx`)
-Vida 1500 / 2500, velocidade 4. Todo ataque tem aviso no chão. Entre parênteses: aviso / dano. Regras de luta em `combate.md`.
+## Golpes
+Vida 1500 / 2500, velocidade 4. Os 3 primeiros da fase 1 vêm da planilha; **os outros são proposta minha, ajustar no teste.** Entre parênteses: aviso / dano.
+Pedido do Diego: a transformação muda as skills; só uma é reaproveitada, evoluída. Regras de luta em `combate.md`.
 
-| Ataque | Clipe | Fase 1 | Fase 2 |
-|---|---|---|---|
-| Tsunami de areia | `SandTsunami` | faixa na frente (1,5 s / 25) | duas faixas maiores; o jogo repete o clipe (1,2 s / 30) |
-| Armadura de areia | `SandArmor` | escudo que explode em volta (2,0 s / 20) | explosão maior (2,0 s / 35) |
-| Chuva de areia | `SandRain` | 3 círculos no jogador (1,5 s / 12) | 6 círculos pelo mapa (1,2 s / 15) |
-| **Caixão de Areia** (assinatura, números meus) | `SandCoffin` | círculo que segue o jogador e fecha; quem fica dentro é preso e esmagado (2,5 s / 35) | três caixões em sequência no jogador (1,6, 2,4 e 3,2 s / 40) |
-| Combo | `Combo` | 3 golpes, o último atrasado (0,8, 1,4 e 2,3 s) | 4 golpes, o último atrasado (0,8, 1,3, 1,8 e 2,8 s) |
-| Golpe atrasado | `Delayed` | arma, congela e acerta em 1,8 s | arma, congela e acerta em 2,0 s |
-| Exposto (brecha) | `Exposed` | 2,0 s sem agir | 2,0 s sem agir |
+| Fase 1 | Clipe | Área |
+|---|---|---|
+| Tsunami de areia | `SandTsunami` | faixa na frente (1,5 s / 25) |
+| Armadura de areia | `SandArmor` | escudo que explode em volta (2,0 s / 20) |
+| Chuva de areia | `SandRain` | 3 círculos no jogador (1,5 s / 12) |
+| **Palmas do Deserto** (assinatura) | `DesertClap` | duas faixas largas vêm dos lados e se fecham no meio; seguro na frente ou atrás (2,5 s / 35) |
 
-**Caixão de Areia:** Ele estende a mão, a areia sobe em volta do alvo, e ele fecha o punho.
+| Fase 2 | Clipe | Área |
+|---|---|---|
+| Tsunami Duplo | `TwinTsunami` | evolução do tsunami: duas faixas cruzadas em X (1,2 s / 30) |
+| Mergulho na Areia | `DuneDive` | NOVO: some no chão e sai em 3 pontos seguidos, sempre onde o jogador está (1,2, 2,2 e 3,2 s / 30) |
+| Rugido do Deserto | `DesertRoar` | NOVO: cone largo que empurra longe (1,3 s / 25) |
+| Areia Movediça | `QuickSand` | NOVO: 3 poças que ficam no chão, prendem o passo e dão dano (1,5 s / 15) |
+| **Olho da Tempestade** (assinatura) | `EyeOfTheStorm` | a arena inteira, menos um círculo seguro que muda de lugar 3 vezes (2,5, 3,9 e 5,3 s / 40) |
+
+Nas duas fases, com movimentos diferentes: `Combo` (3 golpes na fase 1; 4 na fase 2; o último atrasado), `Delayed` (arma, congela, acerta) e
+`Exposed` (2 s de brecha).
 
 ## Transformação (6 s; começa quando a vida da fase 1 acaba; chefe invulnerável)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
 |---|---|---|---|
-| 0,0–0,8 s | `Transform` | A armadura de areia do rosto racha; ele toca a rachadura e olha para a própria mão, assustado. | Pedaços de areia caem do rosto. |
-| 0,8–1,6 s | `Transform` | Agarra a cabeça com as duas mãos e se dobra, gritando. | O chão da arena treme em ondas. |
-| 1,6–2,3 s | `Transform` | O braço direito se ergue sozinho, grande, coberto de areia; o olho direito fica dourado e ele ri. | A areia sobe pelo braço em forma de garra. |
-| 2,3–3,0 s | `Transform` | A cabaça se desfaz e cai em volta dele; ele fecha os olhos, amolece e afunda na areia até sumir. | Uma onda de areia cobre tudo e esconde a troca; silêncio. |
-| 3,0–3,6 s | `Emerge` | Totalmente escondida debaixo da areia. | A areia da arena afunda e gira. |
-| 3,6–4,2 s | `Emerge` | Só a cauda sai do chão, bem alta, e balança. | Cascata de areia cai da cauda. |
-| 4,2–4,9 s | `Emerge` | Um braço sai, depois o outro, e eles puxam o corpo para fora. | Areia voa para os lados. |
-| 4,9–5,6 s | `Emerge` | Ergue os braços, bate no peito e solta uma gargalhada para o céu, com a boca toda aberta. | Tempestade de areia em anel; câmera treme. |
-| 5,6–6,0 s | `Emerge` | Senta com peso e assenta exatamente na primeira pose do Idle. | Baque com poeira; a vida da fase 2 enche. |
+| 0,0–0,8 s | `Transform` | Leva um golpe e um dos jarros racha; ele olha para o cinto, assustado. | Areia dourada escapa pela rachadura. |
+| 0,8–1,6 s | `Transform` | Tenta segurar os jarros com as mãos, mas eles quebram um por um, no ritmo. | Uma cor de areia sai de cada jarro. |
+| 1,6–2,3 s | `Transform` | Arranca o lenço do rosto, abre os braços e aceita, com um sorriso; as mãos gigantes o cobrem. | O vento muda; a areia da arena começa a girar. |
+| 2,3–3,0 s | `Transform` | As mãos se fecham em volta dele e afundam juntas na areia até sumir. | Redemoinho cobre tudo e esconde a troca; silêncio. |
+| 3,0–3,6 s | `Emerge` | Totalmente escondida debaixo da areia. | A areia da arena afunda. |
+| 3,6–4,2 s | `Emerge` | Só as duas orelhas saem e giram, como se escutassem. | Dois rastros correm pela areia. |
+| 4,2–4,9 s | `Emerge` | Salta para fora inteira, em arco, espalhando areia. | Chuva de areia. |
+| 4,9–5,6 s | `Emerge` | Pousa, a juba explode em volta do pescoço, e ela uiva para o céu. | Tempestade de quatro cores em anel; câmera treme. |
+| 5,6–6,0 s | `Emerge` | Abaixa a cabeça e assenta exatamente na primeira pose do Idle. | A vida da fase 2 enche. |
 
 ---
 
 ## Prompt 1 — fase 1 (conversa nova no Claude Design, com o Forgetful_Monk anexado)
 
 ```
-Crie um personagem 3D para o meu jogo de Roblox, um chefe inspirado no gênero de anime ninja: "Sunaro, Vessel of the Sand". Nome do arquivo: Sunaro_Fase1.
+Crie um personagem 3D original para o meu jogo de Roblox, um chefe com tema de anime ninja: "Sunaro, Vessel of the Sand". Nome do arquivo: Sunaro_Fase1.
 
 ESTILO
 - Blocky, estilo avatar R6 do Roblox, igual ao Forgetful_Monk anexado: cabeça, tronco, 2 braços e 2 pernas em blocos
   retangulares, cores chapadas em textura-paleta, detalhes como peças de geometria (não pintados).
-- É um NINJA HUMANO de anime shonen: não transforme em robô, animal, estátua nem cavaleiro. Cabelo, roupa e arma são o mais
-  importante; siga o VISUAL à risca.
-- Jogo para todas as idades: sem sangue, sem ferimentos e sem violência gráfica. Os golpes são de fantasia, com poses exageradas.
+- Jogo para todas as idades: sem sangue e sem violência gráfica. Golpes de fantasia, com poses exageradas.
 
 QUEM É
-Ninja da areia, frio e solitário, com uma fera selada dentro dele. A areia o protege sozinha, e ele quase nunca precisa se mexer.
+Guardião nômade do deserto. Selou a tempestade viva que destruiu sua vila dentro de quatro jarros, e carrega os quatro no cinto.
 
 VISUAL
-- Homem adulto e magro, cerca de 2,8 m de altura, sempre de braços cruzados. Pele muito clara (#EAD9C8).
-- Cabelo vermelho curto e espetado (#A8321F). Olhos verde-água claros (#9FD6C6) com contorno preto grosso, sem sobrancelhas, expressão vazia.
-- Marca vermelha na testa, do lado esquerdo, em forma de espiral.
-- Casaco comprido vinho (#7A2323) aberto embaixo, com correias de couro cruzadas no peito e uma faixa branca no ombro; calça escura e sandálias ninja.
-- CABAÇA GIGANTE DE AREIA nas costas, a marca dele: quase da altura do tronco, cor de areia (#D2A86A) com rachaduras e tampa, presa por uma faixa. Um fio grosso de areia sai dela e flutua em volta dos ombros.
-
-MARCAS PRÓPRIAS DO PERSONAGEM (mantenha exatamente estas; não use nomes, logos nem símbolos de nenhuma obra)
-- Marca da testa em forma de espiral de areia.
-- Espirais de bronze no corpo da fera.
-- É um homem adulto.
+- Homem adulto, esguio, cerca de 2,8 m. Pele bronzeada escura (#8A5634), olhos dourados, barba curta. Uma trança loira-areia comprida saindo do turbante.
+- Turbante e lenço comprido azul-índigo (#2A3C7A) cobrindo a boca, com as pontas flutuando para trás.
+- Túnica ocre curta (#C98F3C) com faixas cruzadas brancas, calça larga presa nas canelas, ombreira de bronze em um ombro só, tatuagens geométricas brancas nos braços.
+- QUATRO JARROS de barro no cinto, cada um de uma cor, lacrados com corda e lacre de cera.
+- DUAS MÃOS GIGANTES DE AREIA (#D9B06A) flutuando dos lados dele, com anéis de bronze nos dedos: elas lutam por ele e copiam seus gestos.
 
 LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
 - Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
@@ -69,24 +68,24 @@ LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora 
 - O corpo inteiro participa do golpe: pés, quadril, tronco e só então o braço. Nada de mexer só o braço.
 
 ANIMAÇÕES (um clipe separado e nomeado para cada)
-- Idle (loop, 3 s): imóvel de braços cruzados, casaco balançando, areia flutuando em volta.
-- Walk (loop, cerca de 1,2 s): anda devagar, braços cruzados, quase sem mexer o tronco.
-- Hit (0,4 s): uma placa de areia sobe na frente dele; só a cabeça vira de leve.
-- SandTsunami (2,2 s, impacto em 1,5 s): descruza os braços, ergue as duas mãos devagar e empurra para a frente em 1,5 s.
-- SandArmor (2,7 s, impacto em 2,0 s): se fecha com os braços na frente do rosto; em 2,0 s abre tudo com força.
-- SandRain (2,1 s, impacto em 1,5 s): aponta a mão para o céu com os dedos abertos e puxa para baixo em 1,5 s.
-- SandCoffin (3,2 s, impacto em 2,5 s), ATAQUE DE ASSINATURA: estende o braço direito para a frente com a palma aberta, bem devagar (0 a 1,2 s); os dedos vão se curvando com esforço (1,2 a 2,3 s); fecha o punho com violência em 2,5 s e deixa o braço cair.
-- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): gesto de tapa com a mão direita, que comanda a areia (0,8 s), tapa com a esquerda (1,4 s), junta as mãos acima da cabeça, segura, e bate para baixo (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
-- Delayed (2,4 s, impacto em 1,8 s): ergue um dedo só, e para, olhando fixo; nada se mexe além da areia; abaixa o dedo em 1,8 s.
-- Exposed (2,0 s), a brecha para o jogador bater: segura a cabeça com uma mão, curvado de dor; a areia em volta cai toda no chão e a armadura racha. Volta à pose do Idle no fim.
+- Idle (loop, 3 s): de pé, lenço ao vento, as mãos de areia abrem e fecham os dedos devagar.
+- Walk (loop, cerca de 1 s): passos leves; as mãos de areia deslizam ao lado.
+- Hit (0,4 s): o tronco recua com o golpe e volta.
+- SandTsunami (2,2 s, impacto em 1,5 s): recua os dois braços e empurra; as mãos gigantes varrem a areia para a frente em 1,5 s.
+- SandArmor (2,7 s, impacto em 2,0 s): as mãos gigantes se fecham em volta dele como uma concha; em 2,0 s abrem de uma vez.
+- SandRain (2,1 s, impacto em 1,5 s): as mãos pegam um punhado do chão, jogam para o alto, e ele puxa para baixo em 1,5 s.
+- DesertClap (3,2 s, impacto em 2,5 s), ATAQUE DE ASSINATURA: abre os braços devagar o máximo que dá, e as mãos gigantes se afastam (0 a 1,8 s); segura; bate palma com o corpo inteiro em 2,5 s.
+- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): soco com a mão gigante direita (0,8 s), soco com a esquerda (1,4 s), as duas se juntam em punho no alto, seguram, e martelam o chão (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,4 s, impacto em 1,8 s): a mão gigante arma um peteleco, e para, com o dedo tremendo; dispara em 1,8 s.
+- Exposed (2,0 s), a brecha para o jogador bater: as mãos de areia desmoronam; ele cai sobre um joelho segurando os jarros para não quebrarem. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
-  0,0 a 0,8 s: a armadura de areia do rosto racha; ele toca a rachadura e olha para a própria mão, assustado.
-  0,8 a 1,6 s: agarra a cabeça com as duas mãos e se dobra, gritando.
-  1,6 a 2,3 s: o braço direito se ergue sozinho, grande, coberto de areia; o olho direito fica dourado e ele ri.
-  2,3 a 3,0 s: a cabaça se desfaz e cai em volta dele; ele fecha os olhos, amolece e afunda na areia até sumir.
+  0,0 a 0,8 s: leva um golpe e um dos jarros racha; ele olha para o cinto, assustado.
+  0,8 a 1,6 s: tenta segurar os jarros com as mãos, mas eles quebram um por um, no ritmo.
+  1,6 a 2,3 s: arranca o lenço do rosto, abre os braços e aceita, com um sorriso; as mãos gigantes o cobrem.
+  2,3 a 3,0 s: as mãos se fecham em volta dele e afundam juntas na areia até sumir.
 
 OSSOS
-Root, Body (filho do Root), Torso, Head, Arm_L, Arm_R, Hand_L, Hand_R, SandArm (garra de areia, escondida dentro da cabaça no repouso), Leg_L, Leg_R, Gourd, GourdCap, Coat_L, Coat_R e SandTrail_01 a SandTrail_03.
+Root, Body (filho do Root), Torso, Head, Braid_01 a Braid_03, Scarf_01 a Scarf_03, Arm_L, Arm_R, Leg_L, Leg_R, Jar_01 a Jar_04, BigHand_L, BigHand_R e, em cada mão gigante, um osso de dedos e um de polegar.
 
 REGRAS TÉCNICAS (se alguma não for possível, me avise qual e por quê, em vez de adaptar em silêncio)
 - GLB com textura embutida: um Sunaro_Fase1_Base.glb (malha + esqueleto em repouso) e um Sunaro_Fase1_<Animacao>.glb por animação.
@@ -105,39 +104,39 @@ REGRAS TÉCNICAS (se alguma não for possível, me avise qual e por quê, em vez
 ## Prompt 2 — fase 2 (colar na MESMA conversa, depois do prompt 1)
 
 ```
-Agora crie a segunda forma do mesmo chefe: a fera de areia que estava selada dentro dele, gigante, com ele adormecido na testa dela. Nome do arquivo: Sunaro_Fase2.
+Agora crie a segunda forma do mesmo chefe: a tempestade viva que estava nos jarros: um leão-chacal gigante de areia. Nome do arquivo: Sunaro_Fase2.
 Siga o mesmo estilo e TODAS as regras técnicas do Sunaro_Fase1 (mude só o limite: até 9.000 triângulos).
 
 VISUAL
-- Fera gigante de areia parecida com um tanuki/guaxinim, cerca de 6 m de altura, sentada e barriguda, braços enormes e pernas curtas. Cor de areia (#D2A86A) com barriga mais clara (#E8CFA0).
-- Orelhas pontudas, focinho curto, boca larga com dentes em blocos, olhos pretos com íris dourada em forma de cruz de quatro pontas (#F2C230).
-- UMA CAUDA enorme e grossa, feita de placas de areia encaixadas, quase do tamanho do corpo.
-- Desenhos em espiral cor de bronze (#8A5A2B) pelo corpo, braços e cauda. Areia escorrendo pelas frestas.
-- No meio da testa, o ninja da fase 1 da cintura para cima, adormecido, braços caídos, com o cabelo vermelho bem visível.
-- Tem que dar para reconhecer na hora que é o personagem da fase 1.
+- Fera quadrúpede de areia, corpo de leão e cabeça de chacal, cerca de 5 m de altura e 7 m de comprimento, peito largo e patas enormes. Areia dourada (#D9B06A) com barriga escura (#A9763A).
+- JUBA de tempestade em blocos que giram em volta do pescoço, em quatro tons, um de cada jarro quebrado.
+- Orelhas compridas e pontudas, olhos dourados sem pupila, dentes em blocos. Rabo curto com tufo.
+- O lenço índigo dele amarrado no pescoço da fera, a ombreira de bronze numa pata e os cacos dos quatro jarros flutuando como coroa.
 
 LUTA
-- Valem as mesmas regras de LUTA da fase 1, agora com mais peso e violência.
+- Valem as mesmas regras de LUTA da fase 1, com mais peso e força. Os golpes desta fase são NOVOS: não reaproveite as animações
+  da fase 1.
 
 ANIMAÇÕES
-- Idle (loop, cerca de 3 s): barriga sobe e desce, cauda balançando, cabeça inclinando com um sorriso maldoso.
-- Walk (loop, cerca de 1,4 s): passos pesados que balançam a barriga, braços apoiando no chão.
+- Idle (loop, cerca de 3 s): peito sobe e desce, juba girando, orelhas mexendo.
+- Walk (loop, cerca de 1 s): anda como leão caçando, cabeça baixa e olhar fixo.
 - Hit (0,4 s): a cabeça recua e volta.
-- SandTsunami (1,9 s, impacto em 1,2 s): varre a areia para a frente com o braço inteiro.
-- SandArmor (2,7 s, impacto em 2,0 s): se encolhe como uma bola, cauda em volta; em 2,0 s abre tudo.
-- SandRain (1,9 s, impacto em 1,2 s): enche a barriga, bate nela com a mão e cospe para o alto.
-- SandCoffin (3,9 s, impactos em 1,6 s, 2,4 s e 3,2 s), ATAQUE DE ASSINATURA: o ninja da testa ergue o braço ainda dormindo, e a fera copia; fecha a garra direita (1,6 s), a esquerda (2,4 s) e as duas juntas (3,2 s).
-- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): garra direita (0,8 s), garra esquerda (1,3 s), gira e bate a cauda (1,8 s), salta com a barriga, segura no ar, e cai no chão (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
-- Delayed (2,6 s, impacto em 2,0 s): ergue a cauda inteira acima da cabeça, e para, rindo sem se mexer; a cauda desce em 2,0 s.
-- Exposed (2,0 s), a brecha para o jogador bater: o ninja da testa quase acorda; a fera cambaleia, segura a cabeça com as duas mãos e senta no chão com tudo. Volta à pose do Idle no fim.
+- TwinTsunami (1,9 s, impacto em 1,2 s): ergue as patas da frente e risca o chão com as duas, cruzando.
+- DuneDive (4,0 s, impactos em 1,2 s, 2,2 s e 3,2 s): mergulha de cabeça (0 a 0,4 s); em cada impacto sai de baixo com a boca aberta e mergulha de novo; no último fica de pé.
+- DesertRoar (2,3 s, impacto em 1,3 s): enche o peito, a juba dobra de rotação, e ruge para a frente em 1,3 s.
+- QuickSand (2,2 s, impacto em 1,5 s): bate a pata direita, a esquerda, e as duas juntas em 1,5 s.
+- EyeOfTheStorm (6,0 s, impactos em 2,5 s, 3,9 s e 5,3 s), ATAQUE DE ASSINATURA: senta, ergue o focinho e uiva; a juba se abre e gira; em cada impacto bate as patas da frente no chão.
+- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): patada direita (0,8 s), patada esquerda (1,3 s), mordida (1,8 s), salta, segura no ar, e cai com as quatro patas (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,6 s, impacto em 2,0 s): abaixa como felino pronto para o bote, o traseiro balançando, e para; o bote sai em 2,0 s.
+- Exposed (2,0 s), a brecha para o jogador bater: a juba se desfaz em areia e a fera deita de lado, ofegante; a juba volta a girar no fim. Volta à pose do Idle no fim.
 - Death (2,5 s, não é loop): se ergue, cambaleia e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,6 s: totalmente escondida debaixo da areia.
-  0,6 a 1,2 s: só a cauda sai do chão, bem alta, e balança.
-  1,2 a 1,9 s: um braço sai, depois o outro, e eles puxam o corpo para fora.
-  1,9 a 2,6 s: ergue os braços, bate no peito e solta uma gargalhada para o céu, com a boca toda aberta.
-  2,6 a 3,0 s: senta com peso e assenta exatamente na primeira pose do Idle.
+  0,6 a 1,2 s: só as duas orelhas saem e giram, como se escutassem.
+  1,2 a 1,9 s: salta para fora inteira, em arco, espalhando areia.
+  1,9 a 2,6 s: pousa, a juba explode em volta do pescoço, e ela uiva para o céu.
+  2,6 a 3,0 s: abaixa a cabeça e assenta exatamente na primeira pose do Idle.
 
 OSSOS
-Root, Body (filho do Root), Torso, Belly, Head, Jaw, Ear_L, Ear_R, UpperArm_L, UpperArm_R, Claw_L, Claw_R, Leg_L, Leg_R, Tail_01 a Tail_06, Sleeper e Sleeper_Arm.
+Root, Body (filho do Root), Chest, Hips, Neck, Head, Jaw, Ear_L, Ear_R, Mane_01 a Mane_04, Crown, Scarf_01 e Scarf_02, Tail e quatro patas com 2 ossos cada.
 ```
