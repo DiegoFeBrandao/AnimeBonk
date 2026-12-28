@@ -1922,8 +1922,8 @@ sem uso.
 ### Mapas novos por saga (2026-12-19, plano do Diego)
 - Fonte: planilha `Downloads/Bosses_AnimeBonk.xlsx` (fora do repo): 15 chefes, 2 fases, 3 ataques cada, todos com aviso no chão que se
   preenche de vermelho e só acerta cheio. Vida e dano da planilha ainda precisam ser ajustados à escala do jogo.
-- `Workspace/Mapa/{Naruto, Dragon Ball, One Piece}` (Partida): uma pasta por saga com 5 mapas (Mapa 2 a 5 + Fase Final), **todos montados** em 2026-12-20.
-  O Diego renomeia a pasta da saga quando separar os places. O Mapa 1 não está na planilha: o Diego vai pensar (não perguntar).
+- `Workspace/Mapa/{Naruto, Dragon Ball, One Piece}` (Partida): uma pasta por saga com 5 mapas (Mapa 1 a 4 + Fase Final; renumerados em 2026-12-28, antes eram 2 a 5), **todos montados** em 2026-12-20.
+  O Diego renomeia a pasta da saga quando separar os places. **Decidido em 2026-12-28:** são só esses 5 por saga, sem mapa extra no começo. O antigo Mapa 2 é o Mapa 1 e abre a fase (dificuldade de entrada). A planilha ainda usa a numeração antiga.
 - **Backlog:** os 12 mapas atuais. Continuam em `Workspace/Mapa/Zonas` porque o código lê dali; sair só quando houver mapa novo jogável.
 - Decidido: mapas primeiro, chefes depois; não apagar mapas em runtime; separar em places fica pra depois.
 
@@ -2007,7 +2007,7 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - Volta atrás: versão 170 do place Partida é a de antes deste acabamento.
 
 #### Vila dos Fundadores / Founders' Village (2026-12-21; no lugar da Floresta da Morte)
-- `Workspace/Mapa/Naruto/Mapa 2 - Vila dos Fundadores` (X -4000, 1272×1272), 49 baús, 131 casas, 3157 peças (1539 com sombra).
+- `Workspace/Mapa/Naruto/Mapa 1 - Vila dos Fundadores` (X -4000, 1272×1272), 49 baús, 131 casas, 3157 peças (1539 com sombra).
   **Não ligada ao jogo nem testada em Play.** Substitui a "Vila de Konoha"; **desenho nosso**, aprovado pelo Diego: não voltar ao visual do anime.
 - Tema: povoado de sineiros e astrônomos, em azul, índigo e bronze. Portão circular, avenida, torre-observatório com sino e anéis de bronze,
   encosta em três terraços com duas cachoeiras, quatro fundadores originais em pedestais atrás da arena, rosa dos ventos no chão da arena,
@@ -2019,7 +2019,7 @@ Pedido do Diego: fazer todos e melhorar depois conforme ele apontar. Normais 127
 - **Chefe:** `XamaBrejo` (Mirewood Hexer) continua com o mapa `FlorestaDaMorte` em `ChefesSagas`; decidir com o Diego quem é o chefe da vila antes de ligar.
 
 #### Ordem dos mapas e separação em places (conferido em Edit em 2026-12-21)
-Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 2, 3, 4, 5 e Fase Final nessa ordem. Todo mapa tem as mesmas 13 peças-base
+Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 1, 2, 3, 4 e Fase Final nessa ordem. Todo mapa tem as mesmas 13 peças-base
 (Spawn, Mercador, Altar, Portal, Baus, 4 paredes, Chao, Decoracao, modelos do altar e do mercador) e o atributo `Id`.
 
 | Place futuro | Pasta | Faixa de X dos centros |
