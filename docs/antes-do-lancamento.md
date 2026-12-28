@@ -31,4 +31,5 @@ e os textos da `Localizacao`, e marcar o item aqui como feito.
 | Outros 4 mapas de `Mapa/Naruto`: estátuas do Vale do Fim, estátua e mantos de nuvem vermelha da Akatsuki, vila da areia, ponte das Ondas | cenários do Naruto; trocar nome e descaracterizar | ☐ |
 | 5 mapas de `Mapa/Dragon Ball`: nave em disco, sete esferas laranja com estrelas, cápsulas, casa do Buu, nave com "M", palácio, estátua do lendário | cenários do Dragon Ball; trocar nome e descaracterizar | ☐ |
 | 5 mapas de `Mapa/One Piece`: palácio Ryugu, Impel Down, Dressrosa (gaiola, flamingos, brinquedos), Marineford, crânio e dragão azul de Wano | cenários do One Piece; trocar nome e descaracterizar | ☐ |
+| Chefes da Fase 1: Kurogiri (Zabuza), Sunaro (Gaara), Reigan (Pain), Magoro (Madara) | visual e golpes muito próximos dos personagens do Naruto, decisão do Diego em 2026-12-28; se vier advertência, descaracterizar ou usar os de `docs/chefes/guardados/` | ☐ |
 | Pastas de `ServerStorage/MoldesCenario` e módulos `Cfg*`/`Dec*` do `GeradorZonas` com nomes de anime | não aparecem pro jogador, mas vão no place; renomear | ☐ |

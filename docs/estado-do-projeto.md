@@ -2046,7 +2046,7 @@ Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 1, 2, 3, 4 e Fase Final nes
 
 ### Chefes dos 15 mapas novos (2026-12-20)
 
-- **Chefes da Fase 1 em 2 formas (2026-12-28):** fichas, transformação e prompts dos 5 em `docs/chefes/`. Por enquanto o Diego quer só a Fase 1; aguardando os modelos.
+- **Chefes da Fase 1 em 2 formas (2026-12-28):** fichas, transformação e prompts em `docs/chefes/`: Shirozu, Kurogiri, Sunaro, Reigan e Magoro. O Diego quis os 4 últimos o mais perto possível da referência da planilha (Zabuza, Gaara, Pain, Madara); a 1ª versão (Dredge, Sahrun, Iron Conductor, Umbrael) está em `docs/chefes/guardados/`. Só a Fase 1 por enquanto; aguardando os modelos.
 
 - Base: planilha `Bosses_AnimeBonk.xlsx` do Diego (vida por fase, velocidade, dano, tempo e área de aviso). **Personagens originais
   nossos** (nome, visual e cores), no lugar dos personagens de anime da planilha.

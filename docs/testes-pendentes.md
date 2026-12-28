@@ -16,7 +16,7 @@ Em Play (só os 12 mapas antigos estão ligados ao jogo):
 - [ ] Se algo piscar: print + nome do mapa (suspeito: modelos 3D encostados, que a busca não pega)
 
 Decidir:
-- [ ] Gerar no Claude Design os chefes da Fase 1 que faltam, 2 modelos cada (prompts em `docs/chefes/`): Shirozu, Sahrun, Iron Conductor, Umbrael. O Dredge já foi feito
+- [ ] Gerar no Claude Design os 4 chefes da Fase 1 refeitos, 2 modelos cada (prompts em `docs/chefes/`): Kurogiri, Sunaro, Reigan, Magoro. O Shirozu já foi feito
 - [ ] Dar identidade própria a Dressrosa e aos outros mapas das sagas
 - [ ] Depois: ligar a Fase 1 ao jogo e só então separar um place por fase
 

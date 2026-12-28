@@ -10,5 +10,5 @@ Ele aprovou atualizar os prompts e criar o botão de rolar. **Os números são p
 - **Brecha:** depois do combo, do golpe atrasado ou da assinatura, 2 s exposto e recebendo mais dano.
 - **Punição:** 3 ou 4 erros derrubam o jogador; a assinatura tira quase toda a vida.
 - **Contra build forte:** o chefe não pode morrer antes de lutar; a esquiva por sorte (itens) não deveria valer contra os golpes dele.
-- **Dredge:** o modelo foi feito antes disso; combos montados com os clipes que ele já tem.
-- **Ordem:** prompts, rolar, Dredge como teste da dificuldade, depois os outros.
+- **1º a testar:** o Dredge saiu da lista; usar o primeiro chefe novo que o Diego enviar.
+- **Ordem:** prompts, rolar, um chefe como teste da dificuldade, depois os outros.
