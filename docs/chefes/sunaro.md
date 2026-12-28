@@ -23,7 +23,7 @@ Vida 1500 / 2500, velocidade 4. Todo ataque tem aviso no chão. Entre parêntese
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
 |---|---|---|---|
 | 0,0–0,8 s | `Transform` | A armadura de areia do rosto racha; ele toca a rachadura e olha para a própria mão, assustado. | Pedaços de areia caem do rosto. |
-| 0,8–1,6 s | `Transform` | Agarra a cabeça com as duas mãos e se dobra de dor, gritando. | O chão da arena treme em ondas. |
+| 0,8–1,6 s | `Transform` | Agarra a cabeça com as duas mãos e se dobra, gritando. | O chão da arena treme em ondas. |
 | 1,6–2,3 s | `Transform` | O braço direito se ergue sozinho, grande, coberto de areia; o olho direito fica dourado e ele ri. | A areia sobe pelo braço em forma de garra. |
 | 2,3–3,0 s | `Transform` | A cabaça se desfaz e cai em volta dele; ele fecha os olhos, amolece e afunda na areia até sumir. | Uma onda de areia cobre tudo e esconde a troca; silêncio. |
 | 3,0–3,6 s | `Emerge` | Totalmente escondida debaixo da areia. | A areia da arena afunda e gira. |
@@ -37,13 +37,14 @@ Vida 1500 / 2500, velocidade 4. Todo ataque tem aviso no chão. Entre parêntese
 ## Prompt 1 — fase 1 (conversa nova no Claude Design, com o Forgetful_Monk anexado)
 
 ```
-Crie um personagem 3D de anime ninja, chefe de um jogo Roblox: "Sunaro, Vessel of the Sand". Nome do arquivo: Sunaro_Fase1.
+Crie um personagem 3D para o meu jogo de Roblox, um chefe inspirado no gênero de anime ninja: "Sunaro, Vessel of the Sand". Nome do arquivo: Sunaro_Fase1.
 
 ESTILO
 - Blocky, estilo avatar R6 do Roblox, igual ao Forgetful_Monk anexado: cabeça, tronco, 2 braços e 2 pernas em blocos
   retangulares, cores chapadas em textura-paleta, detalhes como peças de geometria (não pintados).
-- É um NINJA HUMANO de anime shonen. Não transforme em robô, animal, estátua nem cavaleiro. Siga o VISUAL à risca: cabelo, roupa e
-  arma são o que faz o personagem ser reconhecido.
+- É um NINJA HUMANO de anime shonen: não transforme em robô, animal, estátua nem cavaleiro. Cabelo, roupa e arma são o mais
+  importante; siga o VISUAL à risca.
+- Jogo para todas as idades: sem sangue, sem ferimentos e sem violência gráfica. Os golpes são de fantasia, com poses exageradas.
 
 QUEM É
 Ninja da areia, frio e solitário, com uma fera selada dentro dele. A areia o protege sozinha, e ele quase nunca precisa se mexer.
@@ -54,6 +55,11 @@ VISUAL
 - Marca vermelha na testa, do lado esquerdo, em forma de espiral.
 - Casaco comprido vinho (#7A2323) aberto embaixo, com correias de couro cruzadas no peito e uma faixa branca no ombro; calça escura e sandálias ninja.
 - CABAÇA GIGANTE DE AREIA nas costas, a marca dele: quase da altura do tronco, cor de areia (#D2A86A) com rachaduras e tampa, presa por uma faixa. Um fio grosso de areia sai dela e flutua em volta dos ombros.
+
+MARCAS PRÓPRIAS DO PERSONAGEM (mantenha exatamente estas; não use nomes, logos nem símbolos de nenhuma obra)
+- Marca da testa em forma de espiral de areia.
+- Espirais de bronze no corpo da fera.
+- É um homem adulto.
 
 LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
 - Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
@@ -75,7 +81,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Exposed (2,0 s), a brecha para o jogador bater: segura a cabeça com uma mão, curvado de dor; a areia em volta cai toda no chão e a armadura racha. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: a armadura de areia do rosto racha; ele toca a rachadura e olha para a própria mão, assustado.
-  0,8 a 1,6 s: agarra a cabeça com as duas mãos e se dobra de dor, gritando.
+  0,8 a 1,6 s: agarra a cabeça com as duas mãos e se dobra, gritando.
   1,6 a 2,3 s: o braço direito se ergue sozinho, grande, coberto de areia; o olho direito fica dourado e ele ri.
   2,3 a 3,0 s: a cabaça se desfaz e cai em volta dele; ele fecha os olhos, amolece e afunda na areia até sumir.
 

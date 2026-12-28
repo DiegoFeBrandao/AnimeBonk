@@ -22,7 +22,7 @@ Vida 1600 / 2600, velocidade 4. Todo ataque tem aviso no chão. Entre parêntese
 ## Transformação (6 s; começa quando a vida da fase 1 acaba; chefe invulnerável)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
 |---|---|---|---|
-| 0,0–0,8 s | `Transform` | Leva o golpe e cai para trás; fica um instante imóvel no chão, como morto. | A chuva para no ar. |
+| 0,0–0,8 s | `Transform` | Leva o golpe e cai para trás; fica um instante imóvel no chão. | A chuva para no ar. |
 | 0,8–1,6 s | `Transform` | Se levanta sem usar as mãos, reto, como puxado por um fio. | As gotas começam a subir. |
 | 1,6–2,3 s | `Transform` | Sobe no ar de braços abertos, capa esvoaçando, cabeça baixa olhando para o jogador. | Pedras flutuam em volta da arena; olhos roxos acendem. |
 | 2,3–3,0 s | `Transform` | Junta as palmas, fecha os olhos e desce reto pelo chão até sumir. | Clarão branco e chuva pesada escondem a troca; silêncio. |
@@ -37,13 +37,14 @@ Vida 1600 / 2600, velocidade 4. Todo ataque tem aviso no chão. Entre parêntese
 ## Prompt 1 — fase 1 (conversa nova no Claude Design, com o Forgetful_Monk anexado)
 
 ```
-Crie um personagem 3D de anime ninja, chefe de um jogo Roblox: "Reigan, Voice of the Six". Nome do arquivo: Reigan_Fase1.
+Crie um personagem 3D para o meu jogo de Roblox, um chefe inspirado no gênero de anime ninja: "Reigan, Voice of the Six". Nome do arquivo: Reigan_Fase1.
 
 ESTILO
 - Blocky, estilo avatar R6 do Roblox, igual ao Forgetful_Monk anexado: cabeça, tronco, 2 braços e 2 pernas em blocos
   retangulares, cores chapadas em textura-paleta, detalhes como peças de geometria (não pintados).
-- É um NINJA HUMANO de anime shonen. Não transforme em robô, animal, estátua nem cavaleiro. Siga o VISUAL à risca: cabelo, roupa e
-  arma são o que faz o personagem ser reconhecido.
+- É um NINJA HUMANO de anime shonen: não transforme em robô, animal, estátua nem cavaleiro. Cabelo, roupa e arma são o mais
+  importante; siga o VISUAL à risca.
+- Jogo para todas as idades: sem sangue, sem ferimentos e sem violência gráfica. Os golpes são de fantasia, com poses exageradas.
 
 QUEM É
 Líder de uma organização de ninjas renegados, na cidade da chuva. Fala como um deus, controla a gravidade e comanda seis corpos como se fossem um.
@@ -54,6 +55,11 @@ VISUAL
 - Olhos roxos-claros (#B9A3D6) com uma espiral escura que toma o olho inteiro.
 - Faixa preta na testa com placa de metal, com uma gota gravada e um risco atravessando.
 - CAPA PRETA comprida (#17161C) de gola alta que cobre o queixo, forro vermelho, com grandes gotas de chuva vermelhas (#B3202A) de contorno branco. Unhas escuras, sandálias ninja. Barras pretas de metal saem da manga direita.
+
+MARCAS PRÓPRIAS DO PERSONAGEM (mantenha exatamente estas; não use nomes, logos nem símbolos de nenhuma obra)
+- Capa preta com gotas de chuva vermelhas.
+- Placa da testa com uma gota gravada.
+- Olhos roxos em espiral.
 
 LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
 - Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
@@ -74,7 +80,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Delayed (2,4 s, impacto em 1,8 s): ergue a mão aberta na direção do jogador, e para, sem piscar; só a capa se mexe; fecha em 1,8 s.
 - Exposed (2,0 s), a brecha para o jogador bater: leva a mão ao rosto, os olhos falhando; cai sobre um joelho com a outra mão no chão. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
-  0,0 a 0,8 s: leva o golpe e cai para trás; fica um instante imóvel no chão, como morto.
+  0,0 a 0,8 s: leva o golpe e cai para trás; fica um instante imóvel no chão.
   0,8 a 1,6 s: se levanta sem usar as mãos, reto, como puxado por um fio.
   1,6 a 2,3 s: sobe no ar de braços abertos, capa esvoaçando, cabeça baixa olhando para o jogador.
   2,3 a 3,0 s: junta as palmas, fecha os olhos e desce reto pelo chão até sumir.

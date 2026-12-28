@@ -22,7 +22,7 @@ Vida 1400 / 2300, velocidade 5. Todo ataque tem aviso no chão. Entre parêntese
 ## Transformação (6 s; começa quando a vida da fase 1 acaba; chefe invulnerável)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
 |---|---|---|---|
-| 0,0–0,8 s | `Transform` | Leva um corte no rosto e as bandagens se rasgam; ele cobre a boca com a mão, de cabeça baixa. | Bandagens brancas voam em tiras. |
+| 0,0–0,8 s | `Transform` | Leva um golpe no rosto e as bandagens se rasgam; ele cobre a boca com a mão, de cabeça baixa. | Bandagens brancas voam em tiras. |
 | 0,8–1,6 s | `Transform` | Começa a rir, os ombros tremendo; arranca o resto das bandagens e mostra os dentes de tubarão. | Aura azul-escura começa a sair do corpo. |
 | 1,6–2,3 s | `Transform` | Finca a espada, abre os braços, joga a cabeça para trás e grita para o céu. | Coluna de aura sobe e forma um rosto de demônio na névoa. |
 | 2,3–3,0 s | `Transform` | Afunda reto no chão, dentro da névoa, até sumir; os olhos são a última coisa a desaparecer. | Névoa fecha tudo e esconde a troca; só dois olhos brancos ficam. |
@@ -37,16 +37,17 @@ Vida 1400 / 2300, velocidade 5. Todo ataque tem aviso no chão. Entre parêntese
 ## Prompt 1 — fase 1 (conversa nova no Claude Design, com o Forgetful_Monk anexado)
 
 ```
-Crie um personagem 3D de anime ninja, chefe de um jogo Roblox: "Kurogiri, Butcher of the Mist". Nome do arquivo: Kurogiri_Fase1.
+Crie um personagem 3D para o meu jogo de Roblox, um chefe inspirado no gênero de anime ninja: "Kurogiri, Butcher of the Mist". Nome do arquivo: Kurogiri_Fase1.
 
 ESTILO
 - Blocky, estilo avatar R6 do Roblox, igual ao Forgetful_Monk anexado: cabeça, tronco, 2 braços e 2 pernas em blocos
   retangulares, cores chapadas em textura-paleta, detalhes como peças de geometria (não pintados).
-- É um NINJA HUMANO de anime shonen. Não transforme em robô, animal, estátua nem cavaleiro. Siga o VISUAL à risca: cabelo, roupa e
-  arma são o que faz o personagem ser reconhecido.
+- É um NINJA HUMANO de anime shonen: não transforme em robô, animal, estátua nem cavaleiro. Cabelo, roupa e arma são o mais
+  importante; siga o VISUAL à risca.
+- Jogo para todas as idades: sem sangue, sem ferimentos e sem violência gráfica. Os golpes são de fantasia, com poses exageradas.
 
 QUEM É
-Espadachim ninja renegado da névoa, matador silencioso que luta escondido no nevoeiro com uma espada maior que ele.
+Espadachim ninja renegado da névoa, guerreiro silencioso que luta escondido no nevoeiro com uma espada maior que ele.
 
 VISUAL
 - Homem alto e musculoso, cerca de 3 m de altura, postura relaxada e perigosa. Pele acinzentada (#C9B8A8).
@@ -54,6 +55,11 @@ VISUAL
 - Faixa com placa de metal usada torta, de lado na cabeça, com três ondas gravadas.
 - Peito nu com uma correia de couro cruzada; calça larga cinza com listras (#5B6470); polainas e mangas soltas de estampa camuflada azul-cinza (#7D8FA0) nos braços e nas canelas.
 - ESPADA GIGANTE, a marca dele: lâmina reta e larga como um cutelo de açougueiro, quase da altura dele, de aço (#AEB6BF), com um furo perto da ponta e um recorte perto do cabo, ambos em forma de onda. Cabo comprido enfaixado. Fica apoiada no ombro.
+
+MARCAS PRÓPRIAS DO PERSONAGEM (mantenha exatamente estas; não use nomes, logos nem símbolos de nenhuma obra)
+- Placa da testa com três ondas gravadas.
+- Furo e recorte da lâmina em forma de onda.
+- Demônio de névoa azul nas costas na fase 2.
 
 LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
 - Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
@@ -74,7 +80,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Delayed (2,4 s, impacto em 1,8 s): ergue a espada com um braço só acima da cabeça, e para, encarando; só as bandagens se mexem; desce em 1,8 s.
 - Exposed (2,0 s), a brecha para o jogador bater: a espada escorrega e crava no chão; ele se apoia nela, ofegante, com um joelho no chão. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
-  0,0 a 0,8 s: leva um corte no rosto e as bandagens se rasgam; ele cobre a boca com a mão, de cabeça baixa.
+  0,0 a 0,8 s: leva um golpe no rosto e as bandagens se rasgam; ele cobre a boca com a mão, de cabeça baixa.
   0,8 a 1,6 s: começa a rir, os ombros tremendo; arranca o resto das bandagens e mostra os dentes de tubarão.
   1,6 a 2,3 s: finca a espada, abre os braços, joga a cabeça para trás e grita para o céu.
   2,3 a 3,0 s: afunda reto no chão, dentro da névoa, até sumir; os olhos são a última coisa a desaparecer.

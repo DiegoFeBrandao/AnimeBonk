@@ -22,7 +22,7 @@ Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de 
 ## Transformação (6 s; começa quando a vida da fase 1 acaba; chefe invulnerável)
 | Tempo | Clipe | O que acontece | Efeitos (feitos no Roblox) |
 |---|---|---|---|
-| 0,0–0,8 s | `Transform` | A placa do peito se parte e cai; ele olha o ferimento e começa a rir. | Som de metal quebrando. |
+| 0,0–0,8 s | `Transform` | A placa do peito se parte e cai; ele olha a armadura quebrada e começa a rir. | Som de metal quebrando. |
 | 0,8–1,6 s | `Transform` | Abre os braços e ri alto, cabeça para trás; a foice e o leque caem no chão. | O céu fica vermelho e a lua aparece enorme. |
 | 1,6–2,3 s | `Transform` | O corpo se arqueia no ar, puxado pelo peito; as placas da armadura se soltam uma a uma e o cabelo se levanta todo. | Dez fios grossos de energia escura giram e o envolvem. |
 | 2,3–3,0 s | `Transform` | Se fecha em posição fetal e afunda no chão até sumir. | Um casulo negro fecha e esconde a troca; escuridão quase total. |
@@ -37,13 +37,14 @@ Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de 
 ## Prompt 1 — fase 1 (conversa nova no Claude Design, com o Forgetful_Monk anexado)
 
 ```
-Crie um personagem 3D de anime ninja, chefe de um jogo Roblox: "Magoro, Lord of the Endless War". Nome do arquivo: Magoro_Fase1.
+Crie um personagem 3D para o meu jogo de Roblox, um chefe inspirado no gênero de anime ninja: "Magoro, Lord of the Endless War". Nome do arquivo: Magoro_Fase1.
 
 ESTILO
 - Blocky, estilo avatar R6 do Roblox, igual ao Forgetful_Monk anexado: cabeça, tronco, 2 braços e 2 pernas em blocos
   retangulares, cores chapadas em textura-paleta, detalhes como peças de geometria (não pintados).
-- É um NINJA HUMANO de anime shonen. Não transforme em robô, animal, estátua nem cavaleiro. Siga o VISUAL à risca: cabelo, roupa e
-  arma são o que faz o personagem ser reconhecido.
+- É um NINJA HUMANO de anime shonen: não transforme em robô, animal, estátua nem cavaleiro. Cabelo, roupa e arma são o mais
+  importante; siga o VISUAL à risca.
+- Jogo para todas as idades: sem sangue, sem ferimentos e sem violência gráfica. Os golpes são de fantasia, com poses exageradas.
 
 QUEM É
 Lenda da guerra entre clãs, o ninja mais forte que o vale já viu. Orgulhoso, luta sorrindo e só se anima com adversário à altura.
@@ -54,6 +55,11 @@ VISUAL
 - Olhos vermelhos (#D11F2A) com três luas crescentes pretas, olheiras marcadas.
 - ARMADURA VERMELHA DE SAMURAI (#9E1F24): placas em camadas no peito, nos ombros e nas coxas, por cima de roupa azul-escura (#1E2238) de manga comprida; luvas pretas e sandálias ninja.
 - LEQUE DE GUERRA gigante nas costas, em forma de cabaça achatada, de madeira clara com borda roxa e uma lua crescente preta; preso por uma corrente. Foice de cabo longo na mão direita.
+
+MARCAS PRÓPRIAS DO PERSONAGEM (mantenha exatamente estas; não use nomes, logos nem símbolos de nenhuma obra)
+- Três luas crescentes nos olhos.
+- Lua crescente no leque, no manto e no cajado.
+- Nenhum símbolo de clã.
 
 LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
 - Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
@@ -74,7 +80,7 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Delayed (2,4 s, impacto em 1,8 s): encosta a foice no ombro e chama o jogador com a mão, sorrindo; para; o corte sai em 1,8 s.
 - Exposed (2,0 s), a brecha para o jogador bater: cai sobre um joelho, a mão cobrindo o olho direito, a armadura rachada, respirando com raiva. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
-  0,0 a 0,8 s: a placa do peito se parte e cai; ele olha o ferimento e começa a rir.
+  0,0 a 0,8 s: a placa do peito se parte e cai; ele olha a armadura quebrada e começa a rir.
   0,8 a 1,6 s: abre os braços e ri alto, cabeça para trás; a foice e o leque caem no chão.
   1,6 a 2,3 s: o corpo se arqueia no ar, puxado pelo peito; as placas da armadura se soltam uma a uma e o cabelo se levanta todo.
   2,3 a 3,0 s: se fecha em posição fetal e afunda no chão até sumir.
