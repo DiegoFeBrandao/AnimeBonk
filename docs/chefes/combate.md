@@ -1,0 +1,14 @@
+# Combate dos chefes: difícil, no estilo Elden Ring
+
+Direção do Diego (2026-12-28): os chefes devem ser difíceis, com o jogador aprendendo o padrão e desviando na hora certa.
+Ele aprovou atualizar os prompts e criar o botão de rolar. **Os números são proposta minha, ajustar no teste.**
+
+- **Aviso no chão continua obrigatório** (regra da planilha): mostra onde e quando o golpe acerta. A dificuldade vem do ritmo e dos combos.
+- **Rolar:** 0,6 s de rolamento, 0,35 s sem levar dano, 1 s de recarga.
+- **Escolha do ataque pela distância**, no lugar do rodízio fixo: perto, combo; longe, investida ou golpe à distância.
+- **Combo** de 3 golpes na forma 1 e 4 na forma 2, com o último atrasado. **Golpe atrasado:** arma, congela e pega quem rola cedo.
+- **Brecha:** depois do combo, do golpe atrasado ou da assinatura, 2 s exposto e recebendo mais dano.
+- **Punição:** 3 ou 4 erros derrubam o jogador; a assinatura tira quase toda a vida.
+- **Contra build forte:** o chefe não pode morrer antes de lutar; a esquiva por sorte (itens) não deveria valer contra os golpes dele.
+- **Dredge:** o modelo foi feito antes disso; combos montados com os clipes que ele já tem.
+- **Ordem:** prompts, rolar, Dredge como teste da dificuldade, depois os outros.

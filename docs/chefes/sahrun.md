@@ -16,6 +16,11 @@ Vida 1500 / 2500, velocidade 4. Todo ataque tem aviso no chão e só acerta com 
 | Armadura de areia | `SandArmor` | escudo que explode em volta (2,0 s / 20) | explosão maior (2,0 s / 35) |
 | Chuva de areia | `SandRain` | 3 círculos no jogador (1,5 s / 12) | 6 círculos pelo mapa (1,2 s / 15) |
 | **Sol de Areia** (assinatura) | `SandSun` | círculo enorme onde o sol cai (2,5 s / 35) | faixa larga atravessando a arena + círculo no fim, onde o sol explode (2,2 s / 45) |
+| Combo | `Combo` | 3 golpes, o último atrasado (impactos em 0,8, 1,4 e 2,3 s) | 4 golpes, o último atrasado (0,8, 1,3, 1,8 e 2,8 s) |
+| Golpe atrasado | `Delayed` | arma, congela e acerta em 1,8 s | arma, congela e acerta em 2,0 s |
+| Exposto (brecha, não é ataque) | `Exposed` | 2,0 s sem agir | 2,0 s sem agir |
+
+Combo, golpe atrasado e brecha: regras em `combate.md`; dano a definir no teste.
 
 ### Ataque de assinatura: Sol de Areia
 Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
@@ -60,6 +65,13 @@ VISUAL
 - Nas costas, um grande casco de escaravelho azul-esverdeado (#1F6F78) que lembra um manto fechado.
 - Colar largo, braceletes de ouro e saiote de placas de barro. Mãos vazias, com dedos grossos.
 
+LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
+- Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
+- Preparação lenta e clara, golpe muito rápido (no máximo 0,15 s da pose armada até o impacto) e recuperação pesada depois
+  (0,4 s ou mais), em que ele ainda não consegue agir.
+- Os segundos de impacto indicados abaixo são exatos: o jogo usa esses tempos para acertar o jogador.
+- O corpo inteiro participa do golpe: pés, quadril, tronco e só então o braço. Nada de mexer só o braço.
+
 ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Idle (loop, 3 s): quase parado como estátua, mãos à frente do peito, areia escorrendo; a cabeça vira em pequenos trancos.
 - Walk (loop, cerca de 1,3 s): passos duros de estátua, tronco reto.
@@ -68,6 +80,9 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - SandArmor (2,7 s, impacto em 2,0 s): cruza os braços e se encolhe; em 2,0 s abre tudo de uma vez.
 - SandRain (2,1 s, impacto em 1,5 s): aponta as duas mãos para o céu e puxa para baixo em 1,5 s.
 - SandSun (3,3 s, impacto em 2,5 s), ATAQUE DE ASSINATURA: junta as mãos na frente do peito e vai afastando, como se uma bola crescesse entre elas (0 a 1,0 s); ergue a bola acima da cabeça com esforço, joelhos dobrando com o peso (1,0 a 1,9 s); arremessa para a frente e a bola cai em 2,5 s. Deixe espaço de 2 m de largura para a bola, mas NÃO a modele.
+- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): tapa com a mão direita aberta (0,8 s), tapa com a esquerda (1,4 s), junta as duas mãos no alto, segura, e martela o chão (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,4 s, impacto em 1,8 s): ergue um pé bem alto para pisar, e vira estátua, imóvel, com areia escorrendo; o pisão desce em 1,8 s.
+- Exposed (2,0 s), a brecha para o jogador bater: o barro racha, ele cai sobre um joelho e segura o rosto da máscara para não cair. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva um golpe e o braço esquerdo se solta e cai no chão; ele olha para o ombro vazio.
   0,8 a 1,6 s: a máscara racha ao meio e as duas metades se abrem; o corpo treme em trancos.
@@ -106,6 +121,9 @@ VISUAL
 - Seis pernas grossas em segmentos retangulares, com espinhos.
 - Pedaços do ídolo presos nele: a máscara rachada no meio da testa, o colar em volta do pescoço e placas de barro no casco. Tem que dar para ver que é o mesmo personagem.
 
+LUTA
+- Valem as mesmas regras de LUTA da fase 1, agora com mais peso e violência.
+
 ANIMAÇÕES
 - Idle (loop, cerca de 3 s): o corpo sobe e desce, mandíbulas abrindo e fechando, casco vibrando de leve.
 - Walk (loop, cerca de 1 s): seis pernas alternadas de três em três, corpo estável.
@@ -114,6 +132,9 @@ ANIMAÇÕES
 - SandArmor (2,7 s, impacto em 2,0 s): recolhe as pernas e fecha o casco; em 2,0 s abre o casco de uma vez.
 - SandRain (1,9 s, impacto em 1,2 s): fica de pé nas patas de trás, abre o casco e bate as asas.
 - SandSun (3,0 s, impacto em 2,2 s), ATAQUE DE ASSINATURA: vira de costas, apoia as patas da frente no chão e gira as de trás no ar, como se moldasse uma bola (0 a 1,4 s); recua o corpo e chuta com as duas patas de trás em 2,2 s; vira de frente de novo. Deixe espaço de 3 m de largura para a bola, mas NÃO a modele.
+- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): chifrada para cima (0,8 s), pata esquerda (1,3 s), pata direita (1,8 s), fica de pé nas patas de trás, segura, e cai com o corpo (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,6 s, impacto em 2,0 s): abaixa a cabeça com o chifre apontado e raspa a pata no chão; congela com o casco entreaberto; a chifrada sai em 2,0 s.
+- Exposed (2,0 s), a brecha para o jogador bater: tomba de lado com as pernas se mexendo no ar, casco aberto mostrando as asas, e se vira de volta. Volta à pose do Idle no fim.
 - Death (2,5 s, não é loop): se ergue, se contorce e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,6 s: totalmente escondido debaixo da areia.

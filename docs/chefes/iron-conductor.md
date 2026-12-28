@@ -16,6 +16,11 @@ Vida 1600 / 2600, velocidade 4. Todo ataque tem aviso no chão e só acerta com 
 | Empurrão magnético | `MagnetPush` | anel que empurra (1,5 s / 15) | dois anéis; o jogo repete o clipe (1,2 s / 20) |
 | Mísseis de sucata | `ScrapMissile` | 2 linhas (1,0 s / 20) | 4 linhas (1,0 s / 25) |
 | **Grande Finale** (assinatura) | `GrandFinale` | 5 faixas paralelas, como uma pauta musical: caem 3, depois as 2 do meio (2,4 s e 3,2 s / 30) | as faixas vêm em duas direções, primeiro de um lado e depois do outro; seguro nos vãos (2,2 s e 3,0 s / 40) |
+| Combo | `Combo` | 3 golpes, o último atrasado (impactos em 0,8, 1,4 e 2,3 s) | 4 golpes, o último atrasado (0,8, 1,3, 1,8 e 2,8 s) |
+| Golpe atrasado | `Delayed` | arma, congela e acerta em 1,8 s | arma, congela e acerta em 2,0 s |
+| Exposto (brecha, não é ataque) | `Exposed` | 2,0 s sem agir | 2,0 s sem agir |
+
+Combo, golpe atrasado e brecha: regras em `combate.md`; dano a definir no teste.
 
 ### Ataque de assinatura: Grande Finale
 Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
@@ -60,6 +65,13 @@ VISUAL
 - Luvas brancas e uma batuta de aço na mão direita. Engrenagem de dar corda girando nas costas.
 - Três peças de sucata flutuando em volta dos ombros (porca, engrenagem, placa).
 
+LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
+- Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
+- Preparação lenta e clara, golpe muito rápido (no máximo 0,15 s da pose armada até o impacto) e recuperação pesada depois
+  (0,4 s ou mais), em que ele ainda não consegue agir.
+- Os segundos de impacto indicados abaixo são exatos: o jogo usa esses tempos para acertar o jogador.
+- O corpo inteiro participa do golpe: pés, quadril, tronco e só então o braço. Nada de mexer só o braço.
+
 ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Idle (loop, 3 s): marca o compasso com a batuta, sucata girando devagar, corda das costas rodando.
 - Walk (loop, cerca de 1 s): anda como maestro no palco, uma mão atrás das costas, passos exatos.
@@ -68,6 +80,9 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - MagnetPush (2,1 s, impacto em 1,5 s): fecha os braços no peito e abre com violência em 1,5 s.
 - ScrapMissile (1,6 s, impacto em 1,0 s): ergue a batuta e aponta para a frente em 1,0 s, lançando a sucata.
 - GrandFinale (4,0 s, impactos em 2,4 s e 3,2 s), ATAQUE DE ASSINATURA: bate a batuta duas vezes no ar pedindo silêncio (0,3 e 0,6 s); rege em gestos cada vez maiores (0,6 a 2,0 s); corta para baixo com o braço direito em 2,4 s e com o esquerdo em 3,2 s; termina com um giro de mão fechando o punho.
+- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): estocada de batuta (0,8 s), corte de batuta na volta (1,4 s), gira o corpo com as abas do fraque voando, segura, e chuta alto (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,4 s, impacto em 1,8 s): ergue a batuta como quem vai dar a entrada da orquestra, e para; só um dedo da outra mão conta o compasso; corta em 1,8 s.
+- Exposed (2,0 s), a brecha para o jogador bater: a corda das costas acaba: ele se curva travado, braços pendurados, a cabeça dando pequenos trancos; a corda volta a girar no fim. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva um golpe, a batuta voa da mão e se parte; ele cai sobre um joelho, em trancos.
   0,8 a 1,6 s: ergue a cabeça devagar, levanta e ajeita o fraque, com calma assustadora.
@@ -106,6 +121,9 @@ VISUAL
 - No peito, atrás de uma grade, o maestro da fase 1 visto da cintura para cima, regendo; a cabeça de ímã vermelho dele aparece bem.
 - O braço direito termina num ímã gigante, o esquerdo num punho de engrenagens. Dois tubos de órgão nas costas. Tem que dar para ver que é o mesmo personagem.
 
+LUTA
+- Valem as mesmas regras de LUTA da fase 1, agora com mais peso e violência.
+
 ANIMAÇÕES
 - Idle (loop, cerca de 3 s): peças se afastam e se juntam como respiração; o maestro no peito rege.
 - Walk (loop, cerca de 1,4 s): passos enormes e pesados, engrenagens girando.
@@ -114,6 +132,9 @@ ANIMAÇÕES
 - MagnetPush (1,9 s, impacto em 1,2 s): ergue os dois braços e bate no chão.
 - ScrapMissile (1,6 s, impacto em 1,0 s): inclina o tronco e dispara dos tubos das costas.
 - GrandFinale (3,8 s, impactos em 2,2 s e 3,0 s), ATAQUE DE ASSINATURA: o maestro no peito rege com fúria e o colosso copia os gestos com atraso; ergue os dois braços, crava o ímã no chão em 2,2 s e o punho em 3,0 s; termina de braços abertos.
+- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): soco com o punho (0,8 s), golpe com o ímã (1,3 s), soco de novo (1,8 s), junta os dois braços no alto, segura, e esmaga o chão (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,6 s, impacto em 2,0 s): puxa o punho para trás e as engrenagens travam com um tranco; congela tremendo; o soco dispara em 2,0 s.
+- Exposed (2,0 s), a brecha para o jogador bater: as peças se soltam um pouco e o corpo cede; a grade do peito se abre e o maestro fica à mostra, atordoado; tudo se encaixa de novo no fim. Volta à pose do Idle no fim.
 - Death (2,5 s, não é loop): se ergue, se contorce e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,5 s: todas as peças escondidas debaixo do chão.

@@ -21,6 +21,11 @@ Vida 1200 / 2000 (o jogo multiplica por `Config.ChefeHpMult`), velocidade 4. Tod
 | Leque de serpentes | `SerpentFan` | 3 serpentes de energia (1,0 s / 15) | 5, perseguindo mais (1,0 s / 20) |
 | Constrição | `Constrict` | círculo em volta, prende 2 s (2,0 s / 10) | prende com dano contínuo (1,5 s / 8) |
 | **A Quinta Badalada** (assinatura) | `FifthBell` | 5 círculos: 4 marcados um a um + 1 no jogador; todos estouram juntos (2,5 s / 35) | 5 anéis em volta do chefe, com vãos seguros entre eles (2,3 s / 45) |
+| Combo | `Combo` | 3 golpes, o último atrasado (impactos em 0,8, 1,4 e 2,3 s) | 4 golpes, o último atrasado (0,8, 1,3, 1,8 e 2,8 s) |
+| Golpe atrasado | `Delayed` | arma, congela e acerta em 1,8 s | arma, congela e acerta em 2,0 s |
+| Exposto (brecha, não é ataque) | `Exposed` | 2,0 s sem agir | 2,0 s sem agir |
+
+Combo, golpe atrasado e brecha: regras em `combate.md`; dano a definir no teste.
 
 ### Ataque de assinatura: A Quinta Badalada
 Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
@@ -74,6 +79,13 @@ VISUAL
 - No peito, uma rosa dos ventos de bronze riscada ao meio.
 - Na mão direita, um cajado de madeira escura com um sino de bronze rachado na ponta e uma serpente branca esculpida enrolada nele.
 
+LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
+- Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
+- Preparação lenta e clara, golpe muito rápido (no máximo 0,15 s da pose armada até o impacto) e recuperação pesada depois
+  (0,4 s ou mais), em que ele ainda não consegue agir.
+- Os segundos de impacto indicados abaixo são exatos: o jogo usa esses tempos para acertar o jogador.
+- O corpo inteiro participa do golpe: pés, quadril, tronco e só então o braço. Nada de mexer só o braço.
+
 ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Idle (loop, 2 a 3 s): parado, ombros respirando, cabeça inclinando devagar como uma cobra, sino balançando.
 - Walk (loop, cerca de 1 s): desliza com passos curtos, tronco quase imóvel, manto ondulando.
@@ -83,6 +95,9 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - SerpentFan (1,6 s, impacto em 1,0 s): puxa o cajado para trás e varre da direita para a esquerda, soltando em 1,0 s.
 - Constrict (2,6 s, impacto em 2,0 s): crava o cajado, abre os braços devagar e fecha as mãos com força em 2,0 s, como se apertasse algo.
 - FifthBell (3,2 s, impacto em 2,5 s), ATAQUE DE ASSINATURA: bate o cajado no chão quatro vezes, no ritmo (0,4, 0,8, 1,2 e 1,6 s), cada batida mais forte, com o sino balançando; ergue o cajado bem alto com as duas mãos, segura, e dá a quinta batida com o corpo inteiro em 2,5 s.
+- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): estocada com a ponta do cajado (0,8 s), volta girando com o cajado na horizontal (1,4 s), segura o cajado no alto e desce de cima para baixo (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,4 s, impacto em 1,8 s): ergue o cajado para trás como se fosse bater já, e para; só a cabeça se inclina e o sino balança em silêncio; o golpe desce seco em 1,8 s.
+- Exposed (2,0 s), a brecha para o jogador bater: apoia todo o peso no cajado, cabeça baixa, máscara torta, respirando com dificuldade. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva um golpe, crava o cajado no chão e cai sobre um joelho.
   0,8 a 1,6 s: leva as mãos ao rosto, o corpo treme cada vez mais, e a meia máscara se solta e cai no chão.
@@ -124,6 +139,9 @@ VISUAL
 - Olhos dourados (#F2C230), presas grandes, boca que abre bem. A metade esquerda do rosto lembra a máscara da fase 1.
 - O sino rachado pendurado no pescoço por tiras do manto índigo rasgado. Tem que dar para ver que é o mesmo personagem.
 
+LUTA
+- Valem as mesmas regras de LUTA da fase 1, agora com mais peso e violência.
+
 ANIMAÇÕES
 - Idle (loop, cerca de 3 s): o corpo ondula, a cabeça balança devagar, o sino se move com atraso.
 - Walk (loop, cerca de 1,2 s): rasteja em S, cabeça estável olhando para a frente.
@@ -132,6 +150,9 @@ ANIMAÇÕES
 - SerpentFan (1,6 s, impacto em 1,0 s): recua a cabeça, abre a boca e lança para a frente em 1,0 s, varrendo de um lado a outro.
 - Constrict (2,1 s, impacto em 1,5 s): o corpo se abre num círculo largo e aperta de uma vez em 1,5 s.
 - FifthBell (3,0 s, impacto em 2,3 s), ATAQUE DE ASSINATURA: ergue o pescoço e joga a cabeça de um lado a outro quatro vezes, tocando o sino (0,4, 0,8, 1,2 e 1,6 s); sobe ao máximo, com a coroa aberta, e desce batendo o sino no chão em 2,3 s.
+- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): bote curto (0,8 s), cabeçada para a esquerda (1,3 s), cabeçada para a direita (1,8 s), recua o pescoço todo, segura, e dá um bote longo (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,6 s, impacto em 2,0 s): recua a cabeça em S e abre a boca; congela com as presas à mostra e a coroa tremendo; o bote sai em 2,0 s.
+- Exposed (2,0 s), a brecha para o jogador bater: a cabeça cai no chão com a boca entreaberta e a coroa fechada; o sino bate no chão; tenta se erguer e escorrega. Volta à pose do Idle no fim.
 - Death (2,5 s, não é loop): ergue a cabeça, se contorce, a coroa fecha e o corpo desaba; termina caída no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,5 s: totalmente escondida debaixo do chão.

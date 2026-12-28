@@ -16,6 +16,11 @@ Vida 3000 / 5000, velocidade 6. É o chefe final da Fase 1: o mais imponente de 
 | Terremoto | `Earthquake` | anéis em volta (2,0 s / 30) | anel + rachaduras com dano (2,0 s / 30) |
 | Passo das sombras | `ShadowStep` | círculo no destino + 3 marcas (1,5 s / 25) | destino + clone (1,0 s / 25) |
 | **Último Eclipse** (assinatura) | `LastEclipse` | a arena inteira, menos 3 círculos de sombra seguros (3,0 s / 55) | dois clarões seguidos; em cada um, 1 só sombra segura, em lugar diferente (2,5 s e 5,0 s / 65) |
+| Combo | `Combo` | 3 golpes, o último atrasado (impactos em 0,8, 1,4 e 2,3 s) | 4 golpes, o último atrasado (0,8, 1,3, 1,8 e 2,8 s) |
+| Golpe atrasado | `Delayed` | arma, congela e acerta em 1,8 s | arma, congela e acerta em 2,0 s |
+| Exposto (brecha, não é ataque) | `Exposed` | 2,0 s sem agir | 2,0 s sem agir |
+
+Combo, golpe atrasado e brecha: regras em `combate.md`; dano a definir no teste.
 
 ### Ataque de assinatura: Último Eclipse
 Pedido do Diego em 2026-12-28; não está na planilha. **Tempos, dano e área são proposta minha, ajustar no teste.**
@@ -61,6 +66,13 @@ VISUAL
 - Capa violeta-escura (#3B2560) dividida em quatro tiras, forrada de estrelas douradas.
 - Na mão direita, uma lança comprida com lâmina em meia-lua. No peito, um disco negro com borda dourada.
 
+LUTA (o combate é difícil e baseado em ler o corpo do chefe e desviar na hora certa; vale para TODOS os ataques)
+- Cada ataque tem uma preparação com silhueta própria: só de olhar a pose, de longe e de cima, dá para saber qual golpe vem.
+- Preparação lenta e clara, golpe muito rápido (no máximo 0,15 s da pose armada até o impacto) e recuperação pesada depois
+  (0,4 s ou mais), em que ele ainda não consegue agir.
+- Os segundos de impacto indicados abaixo são exatos: o jogo usa esses tempos para acertar o jogador.
+- O corpo inteiro participa do golpe: pés, quadril, tronco e só então o braço. Nada de mexer só o braço.
+
 ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Idle (loop, 3 s): imóvel e nobre, lança ao lado, capa flutuando devagar, anel girando.
 - Walk (loop, cerca de 1,1 s): marcha firme e lenta de quem não tem pressa.
@@ -69,6 +81,9 @@ ANIMAÇÕES (um clipe separado e nomeado para cada)
 - Earthquake (2,7 s, impacto em 2,0 s): ergue a lança com as duas mãos, segura no alto e crava no chão em 2,0 s.
 - ShadowStep (2,2 s, impacto em 1,5 s): afunda na própria sombra (0 a 0,5 s), fica oculto e sai de baixo cortando em 1,5 s.
 - LastEclipse (3,8 s, impacto em 3,0 s), ATAQUE DE ASSINATURA: crava a lança no chão ao lado (0,5 s); sobe devagar no ar, a capa se abrindo em quatro pontas e o anel girando cada vez mais rápido (0,5 a 2,2 s); ergue a mão, segura o sol e fecha o punho com força em 3,0 s; desce e pega a lança.
+- Combo (3,0 s, impactos em 0,8 s, 1,4 s e 2,3 s): estocada de lança (0,8 s), corte largo da direita para a esquerda (1,4 s), gira a lança por cima da cabeça, segura, e desce em meia-lua (2,3 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,4 s, impacto em 1,8 s): leva a lança para trás do corpo com calma, e para, encarando o jogador; só a capa e o anel se mexem; o corte sai em 1,8 s.
+- Exposed (2,0 s), a brecha para o jogador bater: crava a lança no chão e cai sobre um joelho, a luz do elmo falhando, uma mão no disco do peito. Volta à pose do Idle no fim.
 - Transform (3,0 s, não é loop), a cena mais importante:
   0,0 a 0,8 s: leva o golpe final e a lança se parte ao meio; ele fica em pé, olhando a metade quebrada.
   0,8 a 1,6 s: solta a lança, ergue o rosto para o céu e levanta a mão, fechando o punho sobre o sol.
@@ -107,6 +122,9 @@ VISUAL
 - Elmo aberto em coroa de cinco pontas; no lugar do rosto, só a luz do eclipse. Nas costas, um sol negro enorme com borda dourada, no lugar do anel.
 - Lança dupla refeita com luz âmbar unindo as duas metades quebradas. Disco aberto no peito e restos da capa. Tem que dar para ver que é o mesmo personagem.
 
+LUTA
+- Valem as mesmas regras de LUTA da fase 1, agora com mais peso e violência.
+
 ANIMAÇÕES
 - Idle (loop, cerca de 3 s): um casco raspa o chão, crina flutuando, sol negro girando devagar.
 - Walk (loop, cerca de 1 s): trote pesado de quatro patas, tronco firme.
@@ -115,6 +133,9 @@ ANIMAÇÕES
 - Earthquake (2,7 s, impacto em 2,0 s): empina, segura no alto e desce os dois cascos no chão em 2,0 s.
 - ShadowStep (1,7 s, impacto em 1,0 s): mergulha na sombra e salta para fora atacando.
 - LastEclipse (5,8 s, impactos em 2,5 s e 5,0 s), ATAQUE DE ASSINATURA: empina com o sol negro subindo acima da cabeça (0 a 1,5 s); cruza a lança dupla na frente dele e a abre com força em 2,5 s; gira a lança por trás do corpo, empina mais alto e repete o golpe em 5,0 s.
+- Combo (3,5 s, impactos em 0,8 s, 1,3 s, 1,8 s e 2,8 s): estocada com uma ponta da lança (0,8 s), corte com a outra ponta (1,3 s), coice de lado (1,8 s), empina girando a lança, segura, e desce com os cascos e a lâmina juntos (2,8 s). A pausa antes do último golpe tem que enganar quem desvia cedo.
+- Delayed (2,6 s, impacto em 2,0 s): empina devagar com a lança armada, e para no ponto mais alto, imóvel como estátua; desce em 2,0 s.
+- Exposed (2,0 s), a brecha para o jogador bater: as patas da frente cedem e ele se apoia na lança; o disco do peito fica aberto e brilhando; se levanta com esforço. Volta à pose do Idle no fim.
 - Death (2,5 s, não é loop): se ergue, se contorce e desaba; termina caído no chão.
 - Emerge (3,0 s, não é loop), a continuação do Transform da fase 1:
   0,0 a 0,6 s: totalmente escondido dentro da sombra.
