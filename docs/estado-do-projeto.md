@@ -2046,7 +2046,7 @@ Cada saga é uma pasta em `Workspace/Mapa`, com Mapa 1, 2, 3, 4 e Fase Final nes
 
 ### Chefes dos 15 mapas novos (2026-12-20)
 
-- **Inimigos comuns da Fase 1 (2026-12-29):** 20 modelos (4 por mapa) em `docs/inimigos/fase-1.md`, com o prompt único; aguardando os GLBs. Hoje o comum é MeshPart rígido sem animação: usar os clipes exige mudar o `InimigoRenderController` e medir o custo.
+- **Inimigos comuns da Fase 1 (2026-12-29):** 16 modelos (mapas 2 a 5, 4 por mapa; os do Mapa 1 o Diego já tem) em `docs/inimigos/fase-1.md`, com o prompt único; aguardando os GLBs. Hoje o comum é MeshPart rígido sem animação: usar os clipes exige mudar o `InimigoRenderController` e medir o custo.
 - **Chefes da Fase 1 em 2 formas (2026-12-28):** fichas, transformação e prompts em `docs/chefes/`: Shirozu, Kurogiri, Sunaro, Reigan e Magoro. Os 4 últimos partem da referência da planilha com visual próprio, e a fase 2 tem golpes novos (só 1 reaproveitado, evoluído). Outra versão guardada em `docs/chefes/guardados/`. Só a Fase 1 por enquanto; aguardando os modelos.
 
 - Base: planilha `Bosses_AnimeBonk.xlsx` do Diego (vida por fase, velocidade, dano, tempo e área de aviso). **Personagens originais
